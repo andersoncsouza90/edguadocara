@@ -8,7 +8,9 @@
  "cargos": [
   "Auditor de Controle Interno"
  ],
- "aliases": [],
+ "aliases": [
+  "CGE-AP-2027"
+ ],
  "banca_anterior": null,
  "pci_ids": [],
  "encerrado": false,
@@ -52,6 +54,16 @@
    "data": "2026-11-23",
    "registrado_em": "2026-11-24",
    "nota": "Folha diz que a comissão (CGE, Sead, PGE) saiu no DOE-AP de 23/11; o Diário do Amapá trata a comissão como próximo passo. Fica como sinal até conferir no DOE-AP."
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-cge-ap/",
+   "data": "2026-11-23",
+   "registrado_em": "2026-11-28",
+   "nota": "Notícia 'Concurso CGE AP: comissão formada!'; resumo da busca cita o Decreto nº 7.932, de 23/11/2026, que constitui a Comissão Organizadora vinculada à CGE-AP (página não aberta: domínio bloqueado na sessão)"
   }
  ]
 }

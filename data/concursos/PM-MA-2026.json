@@ -1,0 +1,40 @@
+{
+ "id": "PM-MA-2026",
+ "orgao": "Polícia Militar do Maranhão",
+ "sigla": "PM-MA",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "MA",
+ "cargos": [
+  "Soldado PM (QP)",
+  "Soldado PM Músico (QPMus)"
+ ],
+ "aliases": [
+  "PMMA"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/pm_ma_26",
+   "data": "2026-07-10",
+   "registrado_em": "2026-11-28",
+   "nota": "Concurso organizado pelo Cebraspe"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/pm_ma_26",
+   "data": "2026-07-10",
+   "registrado_em": "2026-11-28",
+   "nota": "Edital nº 1 – PMMA, de 10/07/2026 (Soldado QP e QPMus); Edital nº 8 de 09/11/2026 consta nos resultados"
+  }
+ ]
+}

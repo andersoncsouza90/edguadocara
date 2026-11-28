@@ -317,6 +317,26 @@
    "data": "2026-11-25",
    "registrado_em": "2026-11-25",
    "nota": "Data da verificação; lido só no trecho do buscador (site bloqueado na sessão). Valor de ~R$ 4,6 mi da dispensa não confirmado em outra fonte"
+  },
+  {
+   "campo": "nota",
+   "valor": "Receita Federal divulgou em 27/11/2026 conteúdos programáticos provisórios da 1ª etapa (AFRFB e ATRFB)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-receita-federal-2026-conteudo-programatico",
+   "data": "2026-11-27",
+   "registrado_em": "2026-11-28",
+   "nota": "Material informativo, sujeito a mudança; conteúdo oficial só no edital, que a matéria prevê para dezembro/2026; contrato com a FGV ainda não noticiado como assinado"
+  },
+  {
+   "campo": "nota",
+   "valor": "Receita Federal divulgou em 27/11/2026 conteúdos programáticos provisórios da 1ª etapa (AFRFB e ATRFB)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-receita-federal-conteudos-provisorios-divulgados/",
+   "data": "2026-11-27",
+   "registrado_em": "2026-11-28",
+   "nota": "Lido só no trecho do buscador. Conteúdos provisórios (básicos incluem Fluência em Dados); edital previsto para dezembro/2026"
   }
  ]
 }

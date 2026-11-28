@@ -97,6 +97,138 @@
    "nota": "Escolha da banca tramita em processo da Seplag aberto no SEI em 09/10 (estudo técnico preliminar); autorização formal ainda não citada"
   },
   {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-pc-mg-3-mil-vagas-autorizadas",
+   "data": "2026-10-16",
+   "registrado_em": "2026-11-28",
+   "nota": "Cofin/MG aprovou o concurso em reunião extraordinária de 16/10/2026 (até 3 mil vagas), comunicado à PCMG por ofício; edital e banca ainda pendentes"
+  },
+  {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-pc-mg-autorizado-3-mil-vagas/",
+   "data": "2026-10-16",
+   "registrado_em": "2026-11-28",
+   "nota": "Matéria noticia concurso PC-MG autorizado para 3 mil vagas (aprovação do Cofin em 16/10/2026); banca e edital não definidos"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Investigador de Polícia",
+    "vagas": 2403,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-pc-mg-3-mil-vagas-autorizadas",
+   "data": "2026-10-16",
+   "registrado_em": "2026-11-28",
+   "nota": "Distribuição das 3 mil vagas autorizadas segundo documento do Cofin/MG (ofício à PCMG); não é edital"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Investigador de Polícia",
+    "vagas": 2403,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-pc-mg-veja-possivel-distribuicao-de-3-mil-vagas-para-proxima-selecao-146779",
+   "data": "2026-10-16",
+   "registrado_em": "2026-11-28",
+   "nota": "JC apresenta como 'possível distribuição' das 3 mil vagas (2.403/420/144/33), com base no documento do Cofin; não é edital"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Delegado de Polícia",
+    "vagas": 420,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-pc-mg-3-mil-vagas-autorizadas",
+   "data": "2026-10-16",
+   "registrado_em": "2026-11-28",
+   "nota": "Distribuição das 3 mil vagas autorizadas segundo documento do Cofin/MG (ofício à PCMG); não é edital"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Delegado de Polícia",
+    "vagas": 420,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-pc-mg-veja-possivel-distribuicao-de-3-mil-vagas-para-proxima-selecao-146779",
+   "data": "2026-10-16",
+   "registrado_em": "2026-11-28",
+   "nota": "JC apresenta como 'possível distribuição' das 3 mil vagas (2.403/420/144/33), com base no documento do Cofin; não é edital"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Criminal",
+    "vagas": 144,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-pc-mg-3-mil-vagas-autorizadas",
+   "data": "2026-10-16",
+   "registrado_em": "2026-11-28",
+   "nota": "Distribuição das 3 mil vagas autorizadas segundo documento do Cofin/MG (ofício à PCMG); não é edital"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Criminal",
+    "vagas": 144,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-pc-mg-veja-possivel-distribuicao-de-3-mil-vagas-para-proxima-selecao-146779",
+   "data": "2026-10-16",
+   "registrado_em": "2026-11-28",
+   "nota": "JC apresenta como 'possível distribuição' das 3 mil vagas (2.403/420/144/33), com base no documento do Cofin; não é edital"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Médico-Legista",
+    "vagas": 33,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-pc-mg-3-mil-vagas-autorizadas",
+   "data": "2026-10-16",
+   "registrado_em": "2026-11-28",
+   "nota": "Distribuição das 3 mil vagas autorizadas segundo documento do Cofin/MG (ofício à PCMG); não é edital"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Médico-Legista",
+    "vagas": 33,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-pc-mg-veja-possivel-distribuicao-de-3-mil-vagas-para-proxima-selecao-146779",
+   "data": "2026-10-16",
+   "registrado_em": "2026-11-28",
+   "nota": "JC apresenta como 'possível distribuição' das 3 mil vagas (2.403/420/144/33), com base no documento do Cofin; não é edital"
+  },
+  {
    "campo": "nota",
    "valor": "Distribuição de vagas por cargo ainda não divulgada; cargos listados são as carreiras do concurso de 2024 (expectativa, não confirmada)",
    "fonte_tipo": "imprensa",

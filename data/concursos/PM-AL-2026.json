@@ -1,0 +1,50 @@
+{
+ "id": "PM-AL-2026",
+ "orgao": "Polícia Militar de Alagoas",
+ "sigla": "PM-AL",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "AL",
+ "cargos": [
+  "Oficial PM (CFO)",
+  "Soldado PM (CFP)"
+ ],
+ "aliases": [
+  "PMAL"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "nota",
+   "valor": "Editais nº 17 (04/11/2026) e nº 18 (10/11/2026) retificam subitens 12.1, 12.1.1, 13.1.1, 13.1.2 e 14.1.1 do Edital nº 1",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/pm_al_26",
+   "data": "2026-11-10",
+   "registrado_em": "2026-11-28",
+   "nota": "Conteúdo exato das retificações não verificado (PDFs do CDN do Cebraspe inacessíveis na sessão)"
+  },
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/pm_al_26",
+   "data": "2026-11-28",
+   "registrado_em": "2026-11-28",
+   "nota": "Data da verificação. Concurso organizado pelo Cebraspe"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/pm_al_26",
+   "data": "2026-11-28",
+   "registrado_em": "2026-11-28",
+   "nota": "Data da verificação. Edital nº 1 – PMAL (mar/2026, CFO e CFP); página lista Editais nº 17 (04/11/2026) e nº 18 (10/11/2026) retificando o Edital nº 1"
+  }
+ ]
+}

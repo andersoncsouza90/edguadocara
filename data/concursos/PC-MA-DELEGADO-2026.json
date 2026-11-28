@@ -1,0 +1,49 @@
+{
+ "id": "PC-MA-DELEGADO-2026",
+ "orgao": "Polícia Civil do Maranhão",
+ "sigla": "PC-MA",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "MA",
+ "cargos": [
+  "Delegado de Polícia Civil – 3ª Classe"
+ ],
+ "aliases": [
+  "PCMA Delegado"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/pc_ma_26_delegado",
+   "data": "2026-07-13",
+   "registrado_em": "2026-11-28",
+   "nota": "Concurso organizado pelo Cebraspe"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/pc_ma_26_delegado",
+   "data": "2026-07-13",
+   "registrado_em": "2026-11-28",
+   "nota": "Edital nº 1 – PCMA Delegado, de 13/07/2026; página do concurso traz Edital nº 3 de 26/11/2026"
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital nº 3 (26/11/2026): resultado final na prova objetiva e convocação para a prova discursiva em 13/12/2026",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://cdn.cebraspe.org.br/concursos/pc_ma_26_delegado/arquivos/EFDB82F2BC4D85E2890C408FAC97465CE87CEF1B7F0808613C328BCE48FE8782.pdf",
+   "data": "2026-11-26",
+   "registrado_em": "2026-11-28",
+   "nota": "Resultado provisório da discursiva previsto para 13/01/2027 (lido no trecho do buscador)"
+  }
+ ]
+}
