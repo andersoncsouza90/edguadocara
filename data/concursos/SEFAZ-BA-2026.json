@@ -135,6 +135,54 @@
    "data": "2026-11-27",
    "registrado_em": "2026-11-28",
    "nota": "Lido só no trecho do buscador. Estratégia: próximos passos são assinar o contrato e concluir os editais; Gran ('Cesgranrio contratada') e Folha Dirigida dizem contrato assinado — divergência mantida; sinal 'contratada' segue sem extrato no DOE-BA"
+  },
+  {
+   "campo": "nota",
+   "valor": "Dispensa de Licitação nº 027/2026 com a Cesgranrio publicada no DOE-BA em 27/11/2026: valor global estimado de ~R$ 3,46 milhões, vigência de 12 meses; contrato ainda sem extrato",
+   "fonte_tipo": "imprensa",
+   "veiculo": "TV Sim Brasil",
+   "url": "https://tvsimbrasil.com.br/ba/salvador/concursos/noticia/2026/11/28/sefaz-ba-cesgranrio-187-vagas-auditor-fiscal",
+   "data": "2026-11-27",
+   "registrado_em": "2026-11-29",
+   "nota": "Lido só no trecho do buscador (site bloqueado na sessão). Matéria de 28/11 fala em 187 vagas; assinatura do contrato segue divergente (Gran: assinado em 27/11; Magistrar/Estratégia: pendente)"
+  },
+  {
+   "campo": "vagas",
+   "valor": 187,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-sefaz-ba-saiu-o-resumo-da-dispensa/",
+   "data": "2026-11-27",
+   "registrado_em": "2026-11-29",
+   "nota": "Lido só no trecho do buscador. Resumo da dispensa nº 027/2026 prevê 187 vagas (100 AF + 87 ATE), igual à autorização de 24/03/2026; Folha Dirigida fala em 200 (100+100) — divergência, fonte única até o edital"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal",
+    "vagas": 100,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-sefaz-ba-saiu-o-resumo-da-dispensa/",
+   "data": "2026-11-27",
+   "registrado_em": "2026-11-29",
+   "nota": "Resumo da dispensa nº 027/2026 (lido só no trecho do buscador)"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Agente de Tributos Estaduais",
+    "vagas": 87,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-sefaz-ba-saiu-o-resumo-da-dispensa/",
+   "data": "2026-11-27",
+   "registrado_em": "2026-11-29",
+   "nota": "Resumo da dispensa nº 027/2026 e autorização de 24/03/2026 citam 87; Folha Dirigida cita 100 — divergência até o edital (lido só no trecho do buscador)"
   }
  ]
 }

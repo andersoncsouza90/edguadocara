@@ -90,6 +90,72 @@
   },
   {
    "campo": "nota",
+   "valor": "Provas objetiva e discursiva em 13/12/2026 em Brasília e nas 26 capitais; consulta aos locais de prova prevista para 02/12/2026; até 368 aprovados no resultado final (incluindo CR)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-cgu-controladoria-geral-da-uniao",
+   "data": "2026-11-06",
+   "registrado_em": "2026-11-29",
+   "nota": "Resultado final previsto para 15/04/2027"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor federal de finanças e controle - auditoria",
+    "vagas": 30,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-cgu-controladoria-geral-da-uniao",
+   "data": "2026-11-06",
+   "registrado_em": "2026-11-29",
+   "nota": "20 no DF + 10 (2 em cada: AC, AP, MT, RO, RR)"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor federal de finanças e controle - ciência de dados",
+    "vagas": 10,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-cgu-controladoria-geral-da-uniao",
+   "data": "2026-11-06",
+   "registrado_em": "2026-11-29",
+   "nota": "10 vagas no DF"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor federal de finanças e controle - desenvolvimento de sistemas",
+    "vagas": 10,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-cgu-controladoria-geral-da-uniao",
+   "data": "2026-11-06",
+   "registrado_em": "2026-11-29",
+   "nota": "10 vagas no DF"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor federal de finanças e controle - infraestrutura de ti",
+    "vagas": 10,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-cgu-controladoria-geral-da-uniao",
+   "data": "2026-11-06",
+   "registrado_em": "2026-11-29",
+   "nota": "10 vagas no DF"
+  },
+  {
+   "campo": "nota",
    "valor": "Edital nº 4/2026 (25/11/2026) convoca candidatos do Cargo 1 para opção de lotação de 30/11 a 04/12/2026; provas em 13/12/2026",
    "fonte_tipo": "oficial",
    "veiculo": "Cebraspe (site da banca)",

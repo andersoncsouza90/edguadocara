@@ -1,0 +1,51 @@
+{
+ "id": "TCE-AP-2026",
+ "orgao": "Tribunal de Contas do Estado do Amapá",
+ "sigla": "TCE-AP",
+ "area": "controle",
+ "esfera": "estadual",
+ "uf": "AP",
+ "cargos": [
+  "Auditor de Controle Externo"
+ ],
+ "aliases": [],
+ "banca_anterior": {
+  "nome": "FCC",
+  "ano": 2011,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "nota",
+   "valor": "Coordenador-geral designado em junho/2026; próximo passo é o projeto básico/termo de referência para contratar a banca; comissão completa ainda não formalizada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tce-ap-novo-edital-coordenador-2026",
+   "data": "2026-06-12",
+   "registrado_em": "2026-11-29",
+   "nota": "Último concurso em 2011 (FCC, 40 vagas); cargos do novo edital ainda não divulgados"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tce-ap-novo-edital-coordenador-2026",
+   "data": "2026-06-12",
+   "registrado_em": "2026-11-29",
+   "nota": "Portaria (nº 419/2026-TCE/AP, segundo outras fontes) publicada no DOE do TCE-AP em 12/06/2026 designa o conselheiro Regildo Wanderley Salomão coordenador-geral do novo concurso; cargos, vagas e banca ainda não definidos"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-tce-ap",
+   "data": "2026-08-17",
+   "registrado_em": "2026-11-29",
+   "nota": "Documento da Presidência alterou o QDD 2026 incluindo dotação (R$ 50 mil) para o concurso; DOE eletrônico do TCE-AP nº 2.286 de 17/08/2026 (informação via resumo de busca, página não aberta)"
+  }
+ ]
+}

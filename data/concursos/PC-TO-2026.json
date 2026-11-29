@@ -208,6 +208,16 @@
    "nota": "Citado como Oficial Investigador."
   },
   {
+   "campo": "nota",
+   "valor": "Assembleia Legislativa do TO aprovou em 24/11/2026 a LDO 2027, que contempla o concurso da PC; edital ainda não publicado (prazo do governador: até 04/12).",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-to-2026-ldo-2027-aprovada",
+   "data": "2026-11-24",
+   "registrado_em": "2026-11-29",
+   "nota": "LDO 2027 aprovada reforça edital de 452 vagas."
+  },
+  {
    "campo": "previsao",
    "valor": "Edital até 04/12/2026 (prazo anunciado pelo governador)",
    "fonte_tipo": "imprensa",

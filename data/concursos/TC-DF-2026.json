@@ -16,6 +16,60 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "inscricoes_fim",
+   "valor": "2026-09-17",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tc-df-2026-edital",
+   "data": "2026-07-09",
+   "registrado_em": "2026-11-29",
+   "nota": "Inscrições de 26/08 a 17/09/2026; pagamento até 21/09"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-08-26",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tc-df-2026-edital",
+   "data": "2026-07-09",
+   "registrado_em": "2026-11-29",
+   "nota": "Inscrições de 26/08 a 17/09/2026 no site do Cebraspe; taxa R$ 148"
+  },
+  {
+   "campo": "salario_max",
+   "valor": 14990.41,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tc-df-2026-edital",
+   "data": "2026-07-09",
+   "registrado_em": "2026-11-29",
+   "nota": "Remuneração inicial informada no edital"
+  },
+  {
+   "campo": "vagas",
+   "valor": 10,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tc-df-2026-edital",
+   "data": "2026-07-09",
+   "registrado_em": "2026-11-29",
+   "nota": "Edital nº 1 TCDF/ANACE: 10 vagas imediatas (5 AC, 2 PcD, 2 negros, 1 hipossuficiente) + cadastro de reserva"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Analista Administrativo de Controle Externo",
+    "vagas": 10,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tc-df-2026-edital",
+   "data": "2026-07-09",
+   "registrado_em": "2026-11-29",
+   "nota": "10 imediatas + CR"
+  },
+  {
    "campo": "banca",
    "valor": "Cebraspe",
    "fonte_tipo": "oficial",

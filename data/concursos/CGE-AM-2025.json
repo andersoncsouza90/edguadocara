@@ -68,6 +68,16 @@
    "data": "2026-11-26",
    "registrado_em": "2026-11-26",
    "nota": "data da verificação"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_em_definicao",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/?p=79971073",
+   "data": "2026-11-29",
+   "registrado_em": "2026-11-29",
+   "nota": "data da verificação; Gran teve acesso exclusivo ao documento de pesquisa de mercado para contratar a banca (dois modelos: banca assume risco da arrecadação ou pagamento de valor global); propostas pedidas até 14/09/2026"
   }
  ]
 }

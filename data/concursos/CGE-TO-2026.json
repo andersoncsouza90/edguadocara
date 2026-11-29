@@ -1,0 +1,81 @@
+{
+ "id": "CGE-TO-2026",
+ "orgao": "Controladoria-Geral do Estado do Tocantins",
+ "sigla": "CGE-TO",
+ "area": "controle",
+ "esfera": "estadual",
+ "uf": "TO",
+ "cargos": [
+  "Analista de Controle Interno"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-cge-to-2026-autorizado",
+   "data": "2026-05-28",
+   "registrado_em": "2026-11-29",
+   "nota": "Governador Wanderlei Barbosa autorizou em 28/05/2026 o primeiro concurso para analista de controle interno (lotação na CGE-TO), 30 vagas imediatas + 10 CR; banca não contratada"
+  },
+  {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Conexão Tocantins",
+   "url": "https://www.conexaoto.com.br/2026/05/29/governador-wanderlei-autoriza-concurso-publico-para-analista-de-controle-interno-do-quadro-geral",
+   "data": "2026-05-28",
+   "registrado_em": "2026-11-29",
+   "nota": "Governador Wanderlei autoriza concurso público para analista de controle interno do quadro geral (título da matéria de 29/05/2026)"
+  },
+  {
+   "campo": "vagas",
+   "valor": 30,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-cge-to-2026-autorizado",
+   "data": "2026-05-28",
+   "registrado_em": "2026-11-29",
+   "nota": "30 vagas imediatas + 10 de cadastro de reserva; cargo único"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Analista de Controle Interno",
+    "vagas": 30,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-cge-to-2026-autorizado",
+   "data": "2026-05-28",
+   "registrado_em": "2026-11-29",
+   "nota": "30 imediatas + 10 cadastro de reserva (40 no total)"
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-cge-comissao-2026",
+   "data": "2026-06-11",
+   "registrado_em": "2026-11-29",
+   "nota": "Portaria da comissão organizadora publicada no DOE-TO em 11/06/2026 (número não informado); 1ª reunião em 15/06/2026; banca a definir"
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-cge-to-formada-comissao-para-40-vagas-de-analista-de-controle-externo-143229",
+   "data": "2026-06-11",
+   "registrado_em": "2026-11-29",
+   "nota": "Formada comissão para concurso com 40 vagas de analista (título da matéria)"
+  }
+ ]
+}

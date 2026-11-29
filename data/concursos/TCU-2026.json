@@ -18,6 +18,16 @@
  "fatos": [
   {
    "campo": "nota",
+   "valor": "PLOA 2027 prevê 43 provimentos para o TCU somando técnico e auditor; quantitativo do concurso de auditor não definido",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tcu-auditor-previsto-no-ploa-2027",
+   "data": "2026-09-22",
+   "registrado_em": "2026-11-29",
+   "nota": "Não registrado como vagas: número é de provimentos orçamentários para mais de um cargo; PLOA ainda tramita no Congresso"
+  },
+  {
+   "campo": "nota",
    "valor": "TCU avalia concurso exclusivo para mulheres, dependente de autorização legislativa",
    "fonte_tipo": "imprensa",
    "veiculo": "Folha Dirigida/Qconcursos",

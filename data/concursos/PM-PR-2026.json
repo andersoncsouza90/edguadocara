@@ -1,0 +1,112 @@
+{
+ "id": "PM-PR-2026",
+ "orgao": "Polícia Militar do Paraná",
+ "sigla": "PM-PR",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "PR",
+ "cargos": [
+  "Aluno-Soldado PM"
+ ],
+ "aliases": [
+  "PM-PR-2027",
+  "PMPR-2027"
+ ],
+ "banca_anterior": {
+  "nome": "IBFC",
+  "ano": 2025,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "FGV",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-pr-banca-definida-2027",
+   "data": "2026-11-27",
+   "registrado_em": "2026-11-29",
+   "nota": "PMPR anunciou a FGV como banca (provas objetiva e discursiva)."
+  },
+  {
+   "campo": "banca",
+   "valor": "FGV",
+   "fonte_tipo": "oficial",
+   "veiculo": "AEN-PR (Agência Estadual de Notícias)",
+   "url": "https://www.parana.pr.gov.br/aen/Noticia/PMPR-define-banca-examinadora-para-concurso-com-previsao-de-mil-vagas-para-soldado",
+   "data": "2026-11-27",
+   "registrado_em": "2026-11-29",
+   "nota": "FGV aplica provas objetiva e discursiva; Fundaseg demais etapas; investigação social pela PMPR."
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital em janeiro de 2027; provas no 1º semestre de 2027 (Curitiba, Londrina e Foz do Iguaçu)",
+   "fonte_tipo": "oficial",
+   "veiculo": "AEN-PR (Agência Estadual de Notícias)",
+   "url": "https://www.parana.pr.gov.br/aen/Noticia/PMPR-define-banca-examinadora-para-concurso-com-previsao-de-mil-vagas-para-soldado",
+   "data": "2026-11-27",
+   "registrado_em": "2026-11-29",
+   "nota": "Previsão anunciada pelo governo do PR."
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital em janeiro de 2027",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-pr-banca-definida-2027",
+   "data": "2026-11-27",
+   "registrado_em": "2026-11-29",
+   "nota": "Previsão de publicação em janeiro de 2027."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_definida",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-pr-banca-definida-2027",
+   "data": "2026-11-27",
+   "registrado_em": "2026-11-29",
+   "nota": "Segundo informações divulgadas pela própria PMPR, a FGV fará o concurso de soldado (mil vagas); edital previsto para janeiro de 2027."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_definida",
+   "fonte_tipo": "oficial",
+   "veiculo": "AEN-PR (Agência Estadual de Notícias)",
+   "url": "https://www.parana.pr.gov.br/aen/Noticia/PMPR-define-banca-examinadora-para-concurso-com-previsao-de-mil-vagas-para-soldado",
+   "data": "2026-11-27",
+   "registrado_em": "2026-11-29",
+   "nota": "Governo do PR: PMPR define FGV como banca após consulta a outras cinco instituições (capacidade técnica e menor preço); Fundaseg fará TAF, sanidade e psicológico."
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Aluno-Soldado PM",
+    "vagas": 1000,
+    "cr": false
+   },
+   "fonte_tipo": "oficial",
+   "veiculo": "AEN-PR (Agência Estadual de Notícias)",
+   "url": "https://www.parana.pr.gov.br/aen/Noticia/PMPR-define-banca-examinadora-para-concurso-com-previsao-de-mil-vagas-para-soldado",
+   "data": "2026-11-27",
+   "registrado_em": "2026-11-29",
+   "nota": "Previsão de mil vagas para soldado, além das que surgirem durante o certame."
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Aluno-Soldado PM",
+    "vagas": 1000,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-pr-banca-definida-2027",
+   "data": "2026-11-27",
+   "registrado_em": "2026-11-29",
+   "nota": "Edital oferecerá mil vagas para a carreira de soldado."
+  }
+ ]
+}
