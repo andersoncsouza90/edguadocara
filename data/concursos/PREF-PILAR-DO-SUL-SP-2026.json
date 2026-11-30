@@ -24,6 +24,20 @@
    "nota": "Inscrições pelo site www.aplicativa.net.br, conforme Edital nº 02/2026"
   },
   {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Agente de Fiscalização Tributária",
+    "vagas": 0,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-de-pilar-do-sul-sp-abre-concurso-com-5-vagas-e-cadastro-de-reserva",
+   "data": "2026-11-17",
+   "registrado_em": "2026-11-30",
+   "nota": ""
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2026-12-28",
    "fonte_tipo": "agregador",
