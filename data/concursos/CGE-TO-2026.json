@@ -44,6 +44,16 @@
    "nota": "30 vagas imediatas + 10 de cadastro de reserva; cargo único"
   },
   {
+   "campo": "vagas",
+   "valor": 30,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-cge-to-autorizado",
+   "data": "2026-05-28",
+   "registrado_em": "2026-11-30",
+   "nota": "Autorização do governador (28/05/2026) prevê 40 vagas de Analista de Controle Interno: 30 de ingresso imediato e 10 de cadastro de reserva."
+  },
+  {
    "campo": "vagas_cargo",
    "valor": {
     "cargo": "Analista de Controle Interno",
