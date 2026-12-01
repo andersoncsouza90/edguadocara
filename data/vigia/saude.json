@@ -1,7 +1,7 @@
 {
  "dou": {
   "erro": "a página respondeu, mas nenhum item foi lido (layout mudou?)",
-  "falhou_em": "2026-12-01T10:58Z",
+  "falhou_em": "2026-12-01T17:32Z",
   "lidos": 0,
   "nome": "Diário Oficial da União (seções 1 e 3)",
   "ok": false,
@@ -14,7 +14,7 @@
   "nome": "Fundação Carlos Chagas (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-01T10:58Z"
+  "ultima_ok": "2026-12-01T17:32Z"
  },
  "fgv": {
   "erro": "",
@@ -22,14 +22,14 @@
   "nome": "FGV Conhecimento (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-01T10:58Z"
+  "ultima_ok": "2026-12-01T17:32Z"
  },
  "ibgp": {
   "erro": "",
-  "lidos": 20,
+  "lidos": 23,
   "nome": "IBGP (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-01T10:58Z"
+  "ultima_ok": "2026-12-01T17:32Z"
  }
 }
