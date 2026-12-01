@@ -1,0 +1,74 @@
+{
+ "id": "PP-RS-2026",
+ "orgao": "Polícia Penal do Estado do Rio Grande do Sul",
+ "sigla": "PP-RS",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "RS",
+ "cargos": [
+  "Policial Penal"
+ ],
+ "aliases": [
+  "SUSEPE-RS",
+  "PPRS"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Fundatec",
+   "fonte_tipo": "oficial",
+   "veiculo": "Fundatec (site da banca)",
+   "url": "https://www.fundatec.org.br/portal/concursos/index_concursos.php?concurso=1092",
+   "data": "2026-05-12",
+   "registrado_em": "2026-12-01",
+   "nota": "Página do Concurso Público nº 01/2026 da Polícia Penal/RS no site da Fundatec"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-05-12",
+   "fonte_tipo": "oficial",
+   "veiculo": "Fundatec (site da banca)",
+   "url": "https://www.fundatec.org.br/portal/concursos/index_concursos.php?concurso=1092",
+   "data": "2026-05-12",
+   "registrado_em": "2026-12-01",
+   "nota": "Inscrições abertas em 12/05/2026"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "Governo do RS (estado.rs.gov.br)",
+   "url": "https://estado.rs.gov.br/governo-do-estado-publica-edital-de-concurso-da-policia-penal-nesta-terca-feira-12",
+   "data": "2026-05-12",
+   "registrado_em": "2026-12-01",
+   "nota": "Governo do RS publica edital do concurso da Polícia Penal (Fundatec) em 12/05/2026"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Policial Penal",
+    "vagas": 84,
+    "cr": false
+   },
+   "fonte_tipo": "oficial",
+   "veiculo": "Governo do RS (estado.rs.gov.br)",
+   "url": "https://estado.rs.gov.br/governo-do-estado-publica-edital-de-concurso-da-policia-penal-nesta-terca-feira-12",
+   "data": "2026-05-12",
+   "registrado_em": "2026-12-01",
+   "nota": "Edital: 213 vagas no total, sendo 84 de policial penal (121 analista e 8 técnico administrativo, fora da área)"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-06-19",
+   "fonte_tipo": "oficial",
+   "veiculo": "Polícia Penal RS (site do órgão)",
+   "url": "https://policiapenal.rs.gov.br/inscricoes-para-o-concurso-da-policia-penal-sao-prorrogadas-e-encerram-na-sexta-feira-19-6",
+   "data": "2026-06-19",
+   "registrado_em": "2026-12-01",
+   "nota": "Inscrições prorrogadas, encerradas em 19/06/2026; prova objetiva em 09/08/2026; TAF em nov/2026"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "PP-RN-2026",
+ "orgao": "Polícia Penal do Rio Grande do Norte (SEAD/SEAP-RN)",
+ "sigla": "PP-RN",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "RN",
+ "cargos": [
+  "Policial Penal"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Instituto Avalia",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-penal-rn-2026-banca",
+   "data": "2026-05-15",
+   "registrado_em": "2026-12-01",
+   "nota": "SEAD-RN formalizou em 15/05/2026 o Contrato nº 32/2026 com o Instituto Avalia"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/rs/2026/06/18/concurso-policia-penal-rn-abre-260-vagas-com-salarios-de-ate-r-56-mil/",
+   "data": "2026-06-18",
+   "registrado_em": "2026-12-01",
+   "nota": "Edital publicado com 260 vagas imediatas e CR no total (Policial Penal e Especialista em Assistência Penitenciária); prova em 13/09/2026"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-penal-rn-2026-edital",
+   "data": "2026-06-18",
+   "registrado_em": "2026-12-01",
+   "nota": "Concurso Penal RN tem edital publicado com 260 vagas (total do edital, vários cargos)"
+  },
+  {
+   "campo": "nota",
+   "valor": "Prova em 13/09/2026; TAF adiado; MP-RN apura possível anulação",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-policia-penal-rn-taf-adiado",
+   "data": "2026-12-01",
+   "registrado_em": "2026-12-01",
+   "nota": "TAF adiado por decisão judicial e falta de local; MP-RN abriu inquérito (data da verificação). Vagas por cargo de Policial Penal ainda não confirmadas (260 é o total do edital)."
+  }
+ ]
+}

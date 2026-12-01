@@ -19,6 +19,44 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "vagas",
+   "valor": 2700,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-ba-2026-autorizado",
+   "data": "2026-07-23",
+   "registrado_em": "2026-12-01",
+   "nota": "Governador autorizou 2.700 vagas (2.500 Soldado e 200 CFO); nº do ato não informado; banca a contratar"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Soldado PM",
+    "vagas": 2500,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-ba-2026-autorizado",
+   "data": "2026-07-23",
+   "registrado_em": "2026-12-01",
+   "nota": "2.500 vagas de Soldado na autorização"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Oficial PM (CFO)",
+    "vagas": 200,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-ba-2026-autorizado",
+   "data": "2026-07-23",
+   "registrado_em": "2026-12-01",
+   "nota": "200 vagas de CFO na autorização"
+  },
+  {
    "campo": "nota",
    "valor": "Governador (26/10/2026): edital até fevereiro de 2027; banca ainda em escolha; 2.500 Soldado e 200 Oficial",
    "fonte_tipo": "imprensa",
