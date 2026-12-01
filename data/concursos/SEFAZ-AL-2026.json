@@ -91,6 +91,16 @@
    "nota": "Edital com 100 vagas (40 imediatas + CR) para auditor fiscal, banca Cebraspe."
   },
   {
+   "campo": "edital_url",
+   "valor": "https://www.cebraspe.org.br/concursos/SEFAZ_AL_26",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/SEFAZ_AL_26",
+   "data": "2026-11-09",
+   "registrado_em": "2026-12-01",
+   "nota": "Página oficial do concurso na banca (último item: relação provisória de PcD de 09/11/2026)."
+  },
+  {
    "campo": "nota",
    "valor": "Relação provisória de candidatos com inscrição deferida como PcD publicada em 09/11/2026",
    "fonte_tipo": "oficial",
