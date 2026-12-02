@@ -72,6 +72,16 @@
    "data": "2026-11-24",
    "registrado_em": "2026-11-24",
    "nota": "Data da verificação. Declaração de deputado distrital; Magistrar informa que a PMDF não confirmou os 3 mil e que o pedido de 2 mil será reformulado. Fase segue Solicitado."
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "Cebraspe",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-pmdf/",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": "Estratégia aponta o Cebraspe como banca com base no contrato sob demanda de 2025 com a PMDF; vagas ainda sem autorização formal (data da verificação)"
   }
  ]
 }

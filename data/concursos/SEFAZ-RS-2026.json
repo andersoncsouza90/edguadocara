@@ -167,6 +167,16 @@
    "data": "2026-11-10",
    "registrado_em": "2026-11-13",
    "nota": "Número do veículo, ainda sem edital"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital listado entre os previstos para dezembro/2026 (sem data oficial)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/editais-concursos-previstos-dezembro-2026/",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": "Estratégia inclui a Sefaz RS (FCC) entre os editais previstos para dezembro/2026; não há data oficial (data da verificação)"
   }
  ]
 }
