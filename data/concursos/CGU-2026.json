@@ -163,6 +163,16 @@
    "data": "2026-11-25",
    "registrado_em": "2026-11-28",
    "nota": "Lido no trecho do buscador"
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital CGU nº 6/2026 (DOU 02/12/2026) divulga os locais de aplicação das provas objetiva e discursiva de 13/12/2026",
+   "fonte_tipo": "oficial",
+   "veiculo": "DOU",
+   "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=530&pagina=205",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": "Edital nº 6, de 1º/12/2026, lido pelo vigia (INLABS)"
   }
  ]
 }
