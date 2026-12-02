@@ -193,6 +193,16 @@
    "data": "2026-12-02",
    "registrado_em": "2026-12-02",
    "nota": "Data da verificação. 7Fontes afirma contrato assinado em 27/11/2026 (R$ 3,46 mi, 12 meses); Estratégia diz que os próximos passos incluem a assinatura. Divergente: não confirmar sem extrato no DOE/PNCP."
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital previsto para dezembro/2026",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-sefaz-ba/",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": "Gran prevê edital este mês após a Dispensa nº 027/2026 com a Cesgranrio; data da verificação (data da matéria não visível); assinatura do contrato segue divergente"
   }
  ]
 }
