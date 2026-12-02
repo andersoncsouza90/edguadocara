@@ -1,12 +1,12 @@
 {
  "dou": {
-  "erro": "sessão do INLABS expirou",
-  "falhou_em": "2026-12-02T11:46Z",
-  "lidos": 0,
+  "erro": "",
+  "lidos": 6533,
   "nome": "Diário Oficial da União (seções 1 e 3)",
-  "ok": false,
-  "relevantes": 0,
-  "ultima_ok": "2026-11-26T19:58Z"
+  "ok": true,
+  "relevantes": 1,
+  "ultima_ok": "2026-12-02T11:54Z",
+  "via": "INLABS"
  },
  "fcc": {
   "erro": "",
@@ -14,7 +14,7 @@
   "nome": "Fundação Carlos Chagas (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-02T11:46Z"
+  "ultima_ok": "2026-12-02T11:54Z"
  },
  "fgv": {
   "erro": "",
@@ -22,7 +22,7 @@
   "nome": "FGV Conhecimento (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-02T11:46Z"
+  "ultima_ok": "2026-12-02T11:54Z"
  },
  "ibgp": {
   "erro": "",
@@ -30,6 +30,6 @@
   "nome": "IBGP (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-02T11:46Z"
+  "ultima_ok": "2026-12-02T11:54Z"
  }
 }
