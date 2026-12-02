@@ -69,9 +69,21 @@ def para_publicacao(item: dict, dia: date, texto: str | None = None) -> Publicac
 
 
 def coletar(dia: date, secoes=SECOES, integra: bool = True) -> list[Publicacao]:
+    """Atos do dia que citam concurso. Usa o INLABS quando há credenciais."""
+    from . import inlabs
+
+    try:
+        cliente = inlabs.Cliente(*inlabs.credenciais())
+    except inlabs.NaoConfigurado:
+        cliente = None
+    if cliente:
+        todos = inlabs.coletar(dia, [s.upper() for s in secoes] + [s.upper() + "E" for s in secoes], cliente)
+        return [p for p in todos if _PRE_FILTRO.search(f"{p.titulo} {p.texto} {getattr(p, 'tipo_ato', '')}")]
     pubs: list[Publicacao] = []
     for secao in secoes:
         pagina = http_get(f"{BASE}/leiturajornal", {"data": f"{dia:%d-%m-%Y}", "secao": secao})
+        if "Request Rejected" in pagina[:2000]:
+            raise RuntimeError("www.in.gov.br recusou o acesso automatizado (firewall); configure INLABS_EMAIL/INLABS_SENHA")
         for item in parse_leitura(pagina):
             resumo = f"{item.get('title', '')} {item.get('content', '')} {item.get('artType', '')}"
             if not _PRE_FILTRO.search(resumo):

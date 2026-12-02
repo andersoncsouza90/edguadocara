@@ -1,7 +1,7 @@
 {
  "dou": {
-  "erro": "a página respondeu, mas nenhum item foi lido (layout mudou?)",
-  "falhou_em": "2026-12-02T10:58Z",
+  "erro": "www.in.gov.br recusou o acesso automatizado (firewall: Request Rejected). Configure INLABS_EMAIL/INLABS_SENHA para ler o DOU pelo INLABS",
+  "falhou_em": "2026-12-02T11:34Z",
   "lidos": 0,
   "nome": "Diário Oficial da União (seções 1 e 3)",
   "ok": false,

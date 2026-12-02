@@ -48,13 +48,21 @@ Acompanha cada concurso **do pedido à homologação**, com **ID único** e a
 
 | Camada | Fontes | Frequência | Quem roda |
 |---|---|---|---|
-| **Vigia** (sem IA) | Sites da FGV, FCC e IBGP; DOU seções 1 e 3 (íntegra dos atos de RFB, PF, PRF, TCU, CGU...) | 6 vezes ao dia | GitHub Actions (`vigia.yml`) |
+| **Vigia** (sem IA) | Sites da FGV, FCC e IBGP; DOU seções 1 e 3 e edições extras, pelo **INLABS** (XML oficial com o texto integral) | 6 vezes ao dia | GitHub Actions (`vigia.yml`) |
 | **Curadoria** (agente) | Fila do vigia; PCI Concursos; notícias; busca em domínios oficiais de bancas com bloqueio (Cebraspe, Vunesp, Cesgranrio, AOCP, Consulplan...) e de diários estaduais | 2 vezes ao dia (07:57 e 16:57) | Tarefa agendada no Claude |
 
 O vigia grava em `data/vigia/`: `detectados.json` (itens das três áreas),
 `saude.json` (cada fonte: leu ou falhou, e quando) e a curadoria grava
 `tratados.json`. O site mostra a fila na aba **"Direto das fontes"**, com o
 aviso de que ainda não foi conferida, e a saúde das fontes no rodapé.
+
+**DOU pelo INLABS.** Desde 26/11/2026 o www.in.gov.br recusa acessos vindos
+de servidores em nuvem (página "Request Rejected" do firewall), inclusive do
+GitHub Actions. O canal oficial para acesso automatizado é o INLABS, da
+Imprensa Nacional: cadastro gratuito em https://inlabs.in.gov.br e, no
+repositório, os secrets `INLABS_EMAIL` e `INLABS_SENHA` (*Settings → Secrets
+and variables → Actions*). Sem eles, o vigia tenta o in.gov.br e registra o
+bloqueio na saúde da fonte.
 
 Para incluir uma fonte, adicione um item em `data/fontes.json` (`html_links`
 para página com lista de links, `json` para API) e rode

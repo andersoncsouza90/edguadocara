@@ -66,6 +66,14 @@ python -m radar novidades
 Se `vigiar` mostrar `ERRO` em alguma fonte, cite no relatório final (a
 leitura do GitHub Actions pode ter funcionado mesmo que a daqui falhe).
 
+**DOU:** o www.in.gov.br recusa acessos de servidores em nuvem ("Request
+Rejected" do firewall). O DOU é lido pelo **INLABS** no GitHub Actions, com os
+secrets INLABS_EMAIL/INLABS_SENHA. Nas sessões de curadoria, sem essas
+credenciais, o vigia mantém a última leitura do INLABS. Não tente contornar o
+bloqueio do in.gov.br (outro User-Agent, outro endereço etc.). Se a saúde do
+`dou` mostrar erro por mais de um dia, avise no relatório que os secrets do
+INLABS precisam ser conferidos.
+
 Para **cada** novidade da fila:
 
 1. Abra a URL e confira o que é. Uma página antiga no site da banca (ex.:

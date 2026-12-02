@@ -126,46 +126,84 @@ def _json_lista(f: dict) -> list[tuple[str, str, str]]:
 _DOU_TIPOS = re.compile(r"edital|extrato de contrato|dispensa|inexigibilidade|contratacao direta|homologa")
 
 
+class Bloqueado(RuntimeError):
+    """O site devolveu a página de bloqueio do firewall em vez do conteúdo."""
+
+
+def _sem_bloqueio(pagina: str, onde: str) -> str:
+    if "Request Rejected" in pagina[:2000] and len(pagina) < 5000:
+        raise Bloqueado(f"{onde} recusou o acesso automatizado (firewall: Request Rejected). "
+                        "Configure INLABS_EMAIL/INLABS_SENHA para ler o DOU pelo INLABS")
+    return pagina
+
+
+def _dou_publicacoes(f: dict, hoje: date):
+    """(origem, publicações com íntegra?, lista de (Publicacao, tipo do ato)).
+
+    Preferência: INLABS (oficial para robôs, XML com texto integral). Sem
+    credenciais, tenta a página "Leitura do Jornal" do in.gov.br.
+    """
+    from .fontes import dou, inlabs
+
+    dias = (hoje - timedelta(days=1), hoje)
+    try:
+        cliente = inlabs.Cliente(*inlabs.credenciais())
+    except inlabs.NaoConfigurado:
+        cliente = None
+    if cliente:
+        secoes = [s.upper() for s in f.get("secoes", ("do1", "do3"))]
+        secoes += [s + "E" for s in secoes]                       # edições extras
+        pubs = [p for dia in dias for p in inlabs.coletar(dia, secoes, cliente)]
+        return "INLABS", True, [(p, getattr(p, "tipo_ato", "")) for p in pubs]
+    pubs = []
+    for dia in dias:
+        for secao in f.get("secoes", ("do1", "do3")):
+            pagina = _sem_bloqueio(http_get(f"{dou.BASE}/leiturajornal", {"data": f"{dia:%d-%m-%Y}", "secao": secao},
+                                            tentativas=2), "www.in.gov.br")
+            for ato in dou.parse_leitura(pagina):
+                pub = dou.para_publicacao(ato, dia)
+                pub._ato = ato
+                pubs.append((pub, ato.get("artType", "")))
+    return "in.gov.br", False, pubs
+
+
 def _dou(f: dict, hoje: date) -> list[Item]:
     """Atos de fase de concurso no DOU.
 
-    O resumo da listagem tem ~400 caracteres e quase nunca cita "concurso".
-    Então: (a) classifica pelo resumo os atos que citam concurso; (b) baixa a
-    íntegra só dos atos de órgãos do catálogo (RFB, PF, PRF, TCU, CGU...) cujo
-    tipo interessa (edital, contrato, dispensa), uma única vez por ato.
+    Filtra: (a) atos que citam concurso; (b) atos de órgãos do catálogo (RFB,
+    PF, PRF, TCU, CGU...) cujo tipo interessa (edital, contrato, dispensa).
+    Pelo INLABS o texto já vem integral; pelo in.gov.br o resumo tem ~400
+    caracteres e a íntegra é baixada uma única vez por ato.
     """
     from .fontes import dou
-    from .modelos import Publicacao
 
+    origem, integral, pubs = _dou_publicacoes(f, hoje)
     lidos = _ler("dou_lidos.json")
-    itens, total = [], 0
-    for dia in (hoje - timedelta(days=1), hoje):
-        for secao in f.get("secoes", ("do1", "do3")):
-            pagina = http_get(f"{dou.BASE}/leiturajornal", {"data": f"{dia:%d-%m-%Y}", "secao": secao}, tentativas=2)
-            for ato in dou.parse_leitura(pagina):
-                total += 1
-                pub = dou.para_publicacao(ato, dia)
-                cab = normalizar(f"{pub.titulo} {ato.get('artType', '')}")
-                do_catalogo = identificar_orgao(normalizar(f"{pub.titulo} {pub.hierarquia}")) is not None
-                cita = "concurso" in normalizar(pub.texto) or "concurso" in cab
-                if not cita and not (do_catalogo and _DOU_TIPOS.search(cab)):
-                    continue
-                if do_catalogo and ato.get("urlTitle"):
-                    if pub.url in lidos:            # íntegra já lida em execução anterior
-                        continue
-                    try:
-                        pub = dou.para_publicacao(ato, dia, dou.parse_integra(http_get(pub.url, tentativas=2)))
-                    except Exception:  # noqa: BLE001 - fica com o resumo
-                        pass
-                    lidos[pub.url] = dia.isoformat()
-                ev = classificar(pub)
-                if ev is None or ev.orgao.sigla == ev.orgao.nome:   # só órgãos do catálogo
-                    continue
-                itens.append(Item(f["id"], f["veiculo"], ev.titulo, ev.url, ev.area.value, ev.orgao.sigla,
-                                  ev.tipo.value, re.sub(r"\s+", " ", pub.texto)[:300]))
+    itens = []
+    for pub, tipo_ato in pubs:
+        cab = normalizar(f"{pub.titulo} {tipo_ato}")
+        do_catalogo = identificar_orgao(normalizar(f"{pub.titulo} {pub.hierarquia}")) is not None
+        cita = "concurso" in normalizar(pub.texto) or "concurso" in cab
+        if not cita and not (do_catalogo and _DOU_TIPOS.search(cab)):
+            continue
+        ato = getattr(pub, "_ato", None)
+        if not integral and do_catalogo and ato and ato.get("urlTitle"):
+            if pub.url in lidos:                    # íntegra já lida em execução anterior
+                continue
+            try:
+                pub = dou.para_publicacao(ato, date.fromisoformat(pub.data),
+                                          dou.parse_integra(_sem_bloqueio(http_get(pub.url, tentativas=2), "www.in.gov.br")))
+            except Exception:  # noqa: BLE001 - fica com o resumo
+                pass
+            lidos[pub.url] = pub.data
+        ev = classificar(pub)
+        if ev is None or ev.orgao.sigla == ev.orgao.nome:   # só órgãos do catálogo
+            continue
+        itens.append(Item(f["id"], f["veiculo"], ev.titulo, ev.url, ev.area.value, ev.orgao.sigla,
+                          ev.tipo.value, re.sub(r"\s+", " ", pub.texto)[:300]))
     limite = (hoje - timedelta(days=10)).isoformat()
     _gravar("dou_lidos.json", {u: d for u, d in lidos.items() if d >= limite})
-    f["_total"] = total
+    f["_total"], f["_origem"] = len(pubs), origem
     return itens
 
 
@@ -211,7 +249,17 @@ def vigiar(hoje: date | None = None, so: list[str] | None = None) -> tuple[list[
             itens, total = coletar_fonte(f, hoje)
             if total == 0:
                 raise RuntimeError("a página respondeu, mas nenhum item foi lido (layout mudou?)")
-            saude[f["id"]] = {"nome": f["nome"], "ok": True, "ultima_ok": agora, "lidos": total, "relevantes": len(itens), "erro": ""}
+            saude[f["id"]] = {"nome": f["nome"], "ok": True, "ultima_ok": agora, "lidos": total, "relevantes": len(itens),
+                              "erro": "", **({"via": f.pop("_origem")} if "_origem" in f else {})}
+        except Bloqueado as e:
+            # Sem INLABS nesta máquina e o in.gov.br bloqueado: se o último registro
+            # veio do INLABS (GitHub Actions, com secrets), não o sobrescreve.
+            if anterior.get("via") == "INLABS" and anterior.get("ok"):
+                print(f"[{f['id']}] {e} — mantida a última leitura via INLABS ({anterior.get('ultima_ok')})")
+                continue
+            saude[f["id"]] = {"nome": f["nome"], "ok": False, "ultima_ok": anterior.get("ultima_ok", ""),
+                              "lidos": 0, "relevantes": 0, "erro": str(e)[:200], "falhou_em": agora}
+            continue
         except Exception as e:  # noqa: BLE001 - uma fonte fora do ar não derruba as outras
             saude[f["id"]] = {"nome": f["nome"], "ok": False, "ultima_ok": anterior.get("ultima_ok", ""),
                               "lidos": 0, "relevantes": 0, "erro": str(e)[:200], "falhou_em": agora}

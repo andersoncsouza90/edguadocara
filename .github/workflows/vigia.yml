@@ -24,6 +24,13 @@ jobs:
         with:
           python-version: "3.12"
       - name: Ler fontes
+        # O DOU é lido pelo INLABS (dados abertos da Imprensa Nacional): o
+        # www.in.gov.br recusa acessos de servidores em nuvem desde 26/11/2026.
+        # Cadastre-se em https://inlabs.in.gov.br e crie os secrets
+        # INLABS_EMAIL e INLABS_SENHA em Settings > Secrets and variables > Actions.
+        env:
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
         run: python -m radar vigiar
       - name: Publicar
         run: |
