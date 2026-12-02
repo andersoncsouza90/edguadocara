@@ -1,0 +1,70 @@
+{
+ "id": "PP-MA-2026",
+ "orgao": "Secretaria de Estado de Administração Penitenciária do Maranhão (SEAP-MA)",
+ "sigla": "PP-MA",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "MA",
+ "cargos": [
+  "Inspetor de Polícia Penal"
+ ],
+ "aliases": [
+  "SEAP-MA-2026",
+  "POLICIA-PENAL-MA-2026"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR",
+   "data": "2026-07-21",
+   "registrado_em": "2026-12-02",
+   "nota": "Concurso organizado pelo Cebraspe (página oficial do certame)."
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-08-31",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-seap-ma-abre-755-vagas-imediatas-para-niveis-medio-e-superior",
+   "data": "2026-07-21",
+   "registrado_em": "2026-12-02",
+   "nota": "Inscrições de 30/07 a 31/08/2026 (vagas divergem entre veículos: 755, 1.041 e 1.059 — não registradas)."
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-07-30",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-seap-ma-abre-755-vagas-imediatas-para-niveis-medio-e-superior",
+   "data": "2026-07-21",
+   "registrado_em": "2026-12-02",
+   "nota": "Inscrições de 30/07 a 31/08/2026; provas previstas para 13/12/2026 em São Luís."
+  },
+  {
+   "campo": "salario_max",
+   "valor": 8638.77,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-penal-ma-2026-editais",
+   "data": "2026-07-21",
+   "registrado_em": "2026-12-02",
+   "nota": "Salário inicial de Inspetor de Polícia Penal R$ 8.638,77."
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR",
+   "data": "2026-07-21",
+   "registrado_em": "2026-12-02",
+   "nota": "Página do concurso no Cebraspe: Edital nº 1 SEAP/MA Inspetor e Monitor de 21/07/2026, retificado pelo Edital nº 2 de 24/09/2026."
+  }
+ ]
+}
