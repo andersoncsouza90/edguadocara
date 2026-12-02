@@ -1,0 +1,41 @@
+{
+ "id": "TCE-BA-2026",
+ "orgao": "Tribunal de Contas do Estado da Bahia",
+ "sigla": "TCE-BA",
+ "area": "controle",
+ "esfera": "estadual",
+ "uf": "BA",
+ "cargos": [
+  "Auditor Estadual de Controle Externo"
+ ],
+ "aliases": [],
+ "banca_anterior": {
+  "nome": "FGV",
+  "ano": 2023,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tce-ba-2026-comissao-formada",
+   "data": "2026-03-26",
+   "registrado_em": "2026-12-02",
+   "nota": "Ato publicado no Diário Oficial do TCE-BA em 26/03/2026 criou a comissão do concurso de Auditor; vagas e banca não definidas."
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-tce-ba-formada-comissao-para-novo-certame-de-auditor-141517",
+   "data": "2026-03-26",
+   "registrado_em": "2026-12-02",
+   "nota": "Formada comissão para novo concurso de Auditor do TCE-BA (Ato nº 115/2026, segundo a notícia)."
+  }
+ ]
+}

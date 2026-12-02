@@ -1,0 +1,37 @@
+{
+ "id": "PC-PA-2026",
+ "orgao": "Polícia Civil do Estado do Pará",
+ "sigla": "PC-PA",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "PA",
+ "cargos": [
+  "Escrivão de Polícia"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-pa-2026-comissao-seplad",
+   "data": "2026-08-05",
+   "registrado_em": "2026-12-02",
+   "nota": "Portaria da SEPLAD publicada no DOE-PA de 05/08/2026 criou a comissão organizadora; previstas 100 vagas de Escrivão e 137 administrativas; banca não escolhida."
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-pc-pa-formada-comissao-organizadora-para-237-vagas-143519",
+   "data": "2026-08-05",
+   "registrado_em": "2026-12-02",
+   "nota": "Comissão organizadora formada para concurso com 237 vagas (Portaria SEPLAD nº 0210/2026, segundo a notícia)."
+  }
+ ]
+}
