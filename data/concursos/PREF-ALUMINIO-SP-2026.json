@@ -1,0 +1,63 @@
+{
+ "id": "PREF-ALUMINIO-SP-2026",
+ "orgao": "Prefeitura de Alumínio/SP",
+ "sigla": "PREF-ALUMINIO-SP",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "SP",
+ "cargos": [
+  "Fiscal de rendas"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  297192
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-05",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aluminio-sp-abre-processo-seletivo-para-formacao-de-cadastro-reserva",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-01",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aluminio-sp-abre-processo-seletivo-para-formacao-de-cadastro-reserva",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aluminio-sp-abre-processo-seletivo-para-formacao-de-cadastro-reserva",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de Rendas",
+    "vagas": 0,
+    "cr": true
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aluminio-sp-abre-processo-seletivo-para-formacao-de-cadastro-reserva",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": "sem número na lista da notícia: cadastro de reserva"
+  }
+ ]
+}

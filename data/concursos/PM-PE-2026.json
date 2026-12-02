@@ -98,6 +98,56 @@
    "data": "2026-11-28",
    "registrado_em": "2026-11-28",
    "nota": "Aviso datado de 28/11/2026; prazo da reabertura não verificado (página com 403 na leitura direta)"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-12-10",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/pmpe-pe-abre-concurso-publico-com-1320-vagas-e-salarios-de-ate-12937",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-10-05",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/pmpe-pe-abre-concurso-publico-com-1320-vagas-e-salarios-de-ate-12937",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": ""
+  },
+  {
+   "campo": "salario_max",
+   "valor": 12937.33,
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/pmpe-pe-abre-concurso-publico-com-1320-vagas-e-salarios-de-ate-12937",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/pmpe-pe-abre-concurso-publico-com-1320-vagas-e-salarios-de-ate-12937",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": ""
+  },
+  {
+   "campo": "vagas",
+   "valor": 1320,
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/pmpe-pe-abre-concurso-publico-com-1320-vagas-e-salarios-de-ate-12937",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": ""
   }
  ]
 }

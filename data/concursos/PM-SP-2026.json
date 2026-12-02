@@ -84,6 +84,56 @@
    "data": "2026-11-09",
    "registrado_em": "2026-11-17",
    "nota": "Edital de Soldado PM 2ª classe com 2 mil vagas organizado pela Vunesp"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-07",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-11-09",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": ""
+  },
+  {
+   "campo": "salario_max",
+   "valor": 5482.51,
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": ""
+  },
+  {
+   "campo": "vagas",
+   "valor": 2000,
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": ""
   }
  ]
 }

@@ -83,6 +83,16 @@
    "data": "2026-11-10",
    "registrado_em": "2026-11-10",
    "nota": "sem número na lista da notícia: cadastro de reserva"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-11-19",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luzerna-sc-abre-concurso-publico-com-salarios-de-ate-14004",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-02",
+   "nota": ""
   }
  ]
 }
