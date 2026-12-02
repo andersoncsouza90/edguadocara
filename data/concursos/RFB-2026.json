@@ -319,6 +319,16 @@
    "nota": "Data da verificação; lido só no trecho do buscador (site bloqueado na sessão). Valor de ~R$ 4,6 mi da dispensa não confirmado em outra fonte"
   },
   {
+   "campo": "previsao",
+   "valor": "Edital previsto para dezembro/2026; contrato com a FGV ainda pendente de assinatura",
+   "fonte_tipo": "imprensa",
+   "veiculo": "OpiniãoCE",
+   "url": "https://www.opiniaoce.com.br/brasil/2026/11/25/fgv-e-confirmada-como-banca-do-novo-concurso-da-receita-federal-edital-deve-sair-em-dezembro/",
+   "data": "2026-11-25",
+   "registrado_em": "2026-12-02",
+   "nota": "FGV confirmada por dispensa no PNCP (23/11); edital esperado em dezembro, prazo da portaria MGI 03/01/2027."
+  },
+  {
    "campo": "nota",
    "valor": "Receita Federal divulgou em 27/11/2026 conteúdos programáticos provisórios da 1ª etapa (AFRFB e ATRFB)",
    "fonte_tipo": "imprensa",
