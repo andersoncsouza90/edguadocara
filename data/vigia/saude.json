@@ -14,7 +14,7 @@
   "nome": "Fundação Carlos Chagas (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-02T22:51Z"
+  "ultima_ok": "2026-12-03T10:57Z"
  },
  "fgv": {
   "erro": "",
@@ -22,7 +22,7 @@
   "nome": "FGV Conhecimento (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-02T22:51Z"
+  "ultima_ok": "2026-12-03T10:57Z"
  },
  "ibgp": {
   "erro": "",
@@ -30,6 +30,6 @@
   "nome": "IBGP (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-02T22:51Z"
+  "ultima_ok": "2026-12-03T10:57Z"
  }
 }
