@@ -1,0 +1,178 @@
+{
+ "id": "SEFAZ-CE-2026",
+ "orgao": "Secretaria da Fazenda do Estado do Ceará",
+ "sigla": "SEFAZ-CE",
+ "area": "fiscal",
+ "esfera": "estadual",
+ "uf": "CE",
+ "cargos": [
+  "Auditor Fiscal da Fazenda Estadual – Gestão Fazendária",
+  "Auditor Fiscal da Fazenda Estadual – Tecnologia da Informação"
+ ],
+ "aliases": [],
+ "banca_anterior": {
+  "nome": "Cebraspe",
+  "ano": 2021,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "FCC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-ceara-edital-2026",
+   "data": "2026-04-24",
+   "registrado_em": "2026-12-03",
+   "nota": "Edital publicado em 24-25/04/2026; lido só no trecho do buscador (site da Sefaz-CE bloqueado na sessão)"
+  },
+  {
+   "campo": "banca",
+   "valor": "FCC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-sefaz-ce-2026-edital-publicado/",
+   "data": "2026-04-24",
+   "registrado_em": "2026-12-03",
+   "nota": "Edital publicado em 24-25/04/2026; lido só no trecho do buscador (site da Sefaz-CE bloqueado na sessão)"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-06-01",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-ceara-edital-2026",
+   "data": "2026-04-24",
+   "registrado_em": "2026-12-03",
+   "nota": "Edital publicado em 24-25/04/2026; lido só no trecho do buscador (site da Sefaz-CE bloqueado na sessão)"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-06-01",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-sefaz-ce-2026-edital-publicado/",
+   "data": "2026-04-24",
+   "registrado_em": "2026-12-03",
+   "nota": "Edital publicado em 24-25/04/2026; lido só no trecho do buscador (site da Sefaz-CE bloqueado na sessão)"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-04-27",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-ceara-edital-2026",
+   "data": "2026-04-24",
+   "registrado_em": "2026-12-03",
+   "nota": "Edital publicado em 24-25/04/2026; lido só no trecho do buscador (site da Sefaz-CE bloqueado na sessão)"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-04-27",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-sefaz-ce-2026-edital-publicado/",
+   "data": "2026-04-24",
+   "registrado_em": "2026-12-03",
+   "nota": "Edital publicado em 24-25/04/2026; lido só no trecho do buscador (site da Sefaz-CE bloqueado na sessão)"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-ceara-edital-2026",
+   "data": "2026-04-24",
+   "registrado_em": "2026-12-03",
+   "nota": "Edital publicado em 24-25/04/2026; lido só no trecho do buscador (site da Sefaz-CE bloqueado na sessão)"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-sefaz-ce-2026-edital-publicado/",
+   "data": "2026-04-24",
+   "registrado_em": "2026-12-03",
+   "nota": "Edital publicado em 24-25/04/2026; lido só no trecho do buscador (site da Sefaz-CE bloqueado na sessão)"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal da Fazenda Estadual – Gestão Fazendária",
+    "vagas": 80,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-ceara-edital-2026",
+   "data": "2026-04-24",
+   "registrado_em": "2026-12-03",
+   "nota": "80 imediatas + 160 CR; Edital publicado em 24-25/04/2026; lido só no trecho do buscador (site da Sefaz-CE bloqueado na sessão)"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal da Fazenda Estadual – Tecnologia da Informação",
+    "vagas": 20,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-ceara-edital-2026",
+   "data": "2026-04-24",
+   "registrado_em": "2026-12-03",
+   "nota": "20 imediatas + 40 CR; Edital publicado em 24-25/04/2026; lido só no trecho do buscador (site da Sefaz-CE bloqueado na sessão)"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal da Fazenda Estadual – Gestão Fazendária",
+    "vagas": 80,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-sefaz-ce-2026-edital-publicado/",
+   "data": "2026-04-24",
+   "registrado_em": "2026-12-03",
+   "nota": "80 imediatas + 160 CR; Edital publicado em 24-25/04/2026; lido só no trecho do buscador (site da Sefaz-CE bloqueado na sessão)"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal da Fazenda Estadual – Tecnologia da Informação",
+    "vagas": 20,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-sefaz-ce-2026-edital-publicado/",
+   "data": "2026-04-24",
+   "registrado_em": "2026-12-03",
+   "nota": "20 imediatas + 40 CR; Edital publicado em 24-25/04/2026; lido só no trecho do buscador (site da Sefaz-CE bloqueado na sessão)"
+  },
+  {
+   "campo": "nota",
+   "valor": "Provas objetivas previstas para 1º e 2/8/2026; notícias de setembro citam retificação e novo cronograma até dezembro",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-sefaz-ce-edital-publicado-2026/amp/",
+   "data": "2026-12-03",
+   "registrado_em": "2026-12-03",
+   "nota": "Data da verificação; cronograma atual não conferido"
+  },
+  {
+   "campo": "nota",
+   "valor": "Notícia do PCI: SEFAZ-CE retifica concurso para Auditor-Fiscal",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/sefaz-ce-aberto-concurso-publico-para-auditor-fiscal-com-salario-de-16-1-mil",
+   "data": "2026-12-03",
+   "registrado_em": "2026-12-03",
+   "nota": "Data da verificação"
+  }
+ ]
+}

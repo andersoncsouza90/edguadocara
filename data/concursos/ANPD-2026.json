@@ -206,6 +206,50 @@
    "nota": "Data da verificação; valor e base legal lidos no trecho do resultado de busca"
   },
   {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-anpd-2026-banca-contratada-e-previsao-edital",
+   "data": "2026-12-01",
+   "registrado_em": "2026-12-03",
+   "nota": "Contrato assinado em 1º/12/2026"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-anpd-2026-banca-contratada-e-previsao-edital",
+   "data": "2026-12-01",
+   "registrado_em": "2026-12-03",
+   "nota": "Nota da ANPD confirma assinatura do contrato com o Cebraspe em 1º/12; formalização prevista no DOU de 2/12 (extrato não conferido). Edital esperado em dezembro."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Degrau Cultural",
+   "url": "https://degraucultural.com.br/noticia/concurso-anpd-cebraspe-e-contratado-e-edital-saira-este-mes",
+   "data": "2026-12-01",
+   "registrado_em": "2026-12-03",
+   "nota": "Lido só no trecho do buscador: Cebraspe contratado, edital sai este mês"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Especialista em Regulação de Proteção de Dados",
+    "vagas": 50,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-anpd-2026-banca-contratada-e-previsao-edital",
+   "data": "2026-12-01",
+   "registrado_em": "2026-12-03",
+   "nota": "50 imediatas (31 AC, 13 negros, 3 PcD, 2 indígenas, 1 quilombola) + 150 CR, conforme termo de referência"
+  },
+  {
    "campo": "previsao",
    "valor": "Edital previsto até 18/12/2026",
    "fonte_tipo": "imprensa",
