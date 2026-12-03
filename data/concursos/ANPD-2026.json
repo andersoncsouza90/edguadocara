@@ -204,6 +204,16 @@
    "data": "2026-11-20",
    "registrado_em": "2026-11-20",
    "nota": "Data da verificação; valor e base legal lidos no trecho do resultado de busca"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital previsto até 18/12/2026",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-anpd-cebraspe-2026",
+   "data": "2026-12-03",
+   "registrado_em": "2026-12-03",
+   "nota": "Data da verificação; lido só no trecho do buscador. Outra fonte fala em edital até 24/12; contrato com o Cebraspe ainda sem extrato publicado."
   }
  ]
 }
