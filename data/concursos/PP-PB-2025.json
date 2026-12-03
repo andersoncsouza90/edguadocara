@@ -1,0 +1,60 @@
+{
+ "id": "PP-PB-2025",
+ "orgao": "Polícia Penal da Paraíba (Secretaria de Estado da Administração Penitenciária)",
+ "sigla": "PP-PB",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "PB",
+ "cargos": [
+  "Policial Penal"
+ ],
+ "aliases": [
+  "POLICIA-PENAL-PB-2026",
+  "SEAP-PB-2026"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Idecan",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/?p=79806368",
+   "data": "2025-03-14",
+   "registrado_em": "2026-12-03",
+   "nota": "Contrato com o Idecan (extrato no PNCP em 14/03/2025, citado pela notícia). Divergência: portaldeprefeitura.com.br cita Instituto Access."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/?p=79806368",
+   "data": "2025-03-14",
+   "registrado_em": "2026-12-03",
+   "nota": "Extrato do contrato com o Idecan publicado no PNCP em 14/03/2025, segundo a notícia. Fonte única de propósito: um portal menor (portaldeprefeitura.com.br) cita o Instituto Access como escolhido; aguarda conferência do extrato no PNCP."
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital previsto até dezembro de 2026 (secretário de Administração)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-policia-penal-pb-edital-dezembro/amp/",
+   "data": "2026-03-24",
+   "registrado_em": "2026-12-03",
+   "nota": "Mesmo prazo já foi anunciado antes sem se cumprir; tratar como estimativa."
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital depende da aprovação da nova Lei Orgânica da Polícia Penal na ALPB e da revisão do PCCR; contrato do Idecan vale até fev/2027; 1.000 vagas previstas (500 imediatas + 500 CR), segundo a imprensa.",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-penal-pb-perfil-idecan",
+   "data": "2026-04-27",
+   "registrado_em": "2026-12-03",
+   "nota": ""
+  }
+ ]
+}
