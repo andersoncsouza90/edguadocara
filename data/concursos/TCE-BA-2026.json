@@ -18,6 +18,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "nota",
+   "valor": "Direção Concursos indica que a comissão do Ato nº 115/2026 (DOE-TCE 26/03/2026) é para o cargo de Auditor (Conselheiro Substituto), após a ADO 87 do STF, e não para Auditor Estadual de Controle Externo",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-tce-ba-orgao-forma-comissao-novo-certame",
+   "data": "2026-03-26",
+   "registrado_em": "2026-12-04",
+   "nota": "Lido só no trecho do buscador; conferir o cargo do registro e se a fase comissao_formada vale para Auditor de Controle Externo"
+  },
+  {
    "campo": "status",
    "valor": "comissao_formada",
    "fonte_tipo": "imprensa",

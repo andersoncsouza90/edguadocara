@@ -186,6 +186,16 @@
   },
   {
    "campo": "nota",
+   "valor": "Folha Dirigida (30/11) diz que o resumo da dispensa de licitação com a Cesgranrio saiu no DOE-BA de 28/11/2026 e trata a contratação como oficializada, sem data de assinatura do contrato; Estratégia ainda cita a assinatura como próximo passo",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-ba-2026-banca-contratada",
+   "data": "2026-11-28",
+   "registrado_em": "2026-12-04",
+   "nota": "Outras fontes datam a dispensa de 27/11; extrato do contrato ainda não localizado no DOE-BA"
+  },
+  {
+   "campo": "nota",
    "valor": "7Fontes diz contrato com Cesgranrio assinado em 27/11/2026; outras fontes dizem que a assinatura ainda é próximo passo",
    "fonte_tipo": "imprensa",
    "veiculo": "7Fontes Concursos",

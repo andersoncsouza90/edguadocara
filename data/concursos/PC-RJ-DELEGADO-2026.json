@@ -34,6 +34,16 @@
    "nota": "Contrato 039/SEPOL/2026 com a Cesgranrio"
   },
   {
+   "campo": "salario_max",
+   "valor": 26981.77,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-rj-delegado-2026-banca-contratada",
+   "data": "2026-06-26",
+   "registrado_em": "2026-12-04",
+   "nota": "Remuneração inicial de Delegado de 3ª Classe R$ 26.981,77"
+  },
+  {
    "campo": "status",
    "valor": "banca_contratada",
    "fonte_tipo": "imprensa",

@@ -26,6 +26,16 @@
    "nota": "FGV homologada via PNCP"
   },
   {
+   "campo": "salario_max",
+   "valor": 13981.45,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-rj-2026-banca",
+   "data": "2026-06-24",
+   "registrado_em": "2026-12-04",
+   "nota": "Piloto Policial R$ 13.981,45; Perito Legista e Perito Criminal R$ 13.786,36 (iniciais)"
+  },
+  {
    "campo": "status",
    "valor": "banca_definida",
    "fonte_tipo": "imprensa",

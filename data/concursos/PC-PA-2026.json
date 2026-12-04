@@ -14,6 +14,30 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "salario_max",
+   "valor": 8800.0,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-pa-2026-comissao-permanente",
+   "data": "2026-06-24",
+   "registrado_em": "2026-12-04",
+   "nota": "Remuneração inicial aproximada de R$ 8,8 mil para Escrivão; outros sites citam R$ 8.891,35 e O Liberal fala em até R$ 7,7 mil"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Escrivão de Polícia",
+    "vagas": 100,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-pa-2026-comissao-permanente",
+   "data": "2026-06-24",
+   "registrado_em": "2026-12-04",
+   "nota": "237 vagas autorizadas: 100 de Escrivão e 137 da área administrativa (fora do radar)"
+  },
+  {
    "campo": "status",
    "valor": "comissao_formada",
    "fonte_tipo": "imprensa",

@@ -124,6 +124,16 @@
    "nota": "262 vagas de Aluno Soldado (250 Combatente + 12 Músico, segundo termo de referência); JC Concursos fala em 260 — divergência; data da verificação."
   },
   {
+   "campo": "vagas",
+   "valor": 232,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-pm-ac-e-bombeiros-ac-banca-contratada-2026",
+   "data": "2026-12-01",
+   "registrado_em": "2026-12-04",
+   "nota": "Folha (01/12) cita 232 vagas (220 Soldado Combatente + 12 Soldado Músico); diverge das 262 do termo de referência (Folha 20/11) e das 260 do JC; aguardar edital"
+  },
+  {
    "campo": "nota",
    "valor": "Imprensa diverge sobre vagas: 232 (220 Combatente + 12 Músico, Monster Concursos) x 260 (JC) x 262 (250 + 12, Folha); Monster cita formalização do contrato com o Idecan no PNCP em 30/11/2026",
    "fonte_tipo": "imprensa",

@@ -138,6 +138,26 @@
    "data": "2026-11-25",
    "registrado_em": "2026-12-02",
    "nota": "Matéria de 30/11/2026; Nota Técnica nº 46/2026 citada por outros veículos; status segue solicitado."
+  },
+  {
+   "campo": "nota",
+   "valor": "PRF pediu ~R$ 2,28 bi suplementares para 2027, com R$ 101.068.083,99 para concurso e contratação de banca; pedido orçamentário, não autorização",
+   "fonte_tipo": "imprensa",
+   "veiculo": "CEISC",
+   "url": "https://ceisc.com.br/blog/post/concurso-prf-corporacao-solicita-orcamento-para-novo-edital-em-2027",
+   "data": "2026-11-25",
+   "registrado_em": "2026-12-04",
+   "nota": "Nota técnica da PRF diz que o pedido não constitui autorização"
+  },
+  {
+   "campo": "nota",
+   "valor": "Nota técnica da PRF prevê verba para banca em 2027 (R$ 101 mi); sem autorização do MGI",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Nova Concursos",
+   "url": "https://www.novaconcursos.com.br/portal/?p=319178",
+   "data": "2026-11-25",
+   "registrado_em": "2026-12-04",
+   "nota": "Pedido de 269 vagas segue sem autorização"
   }
  ]
 }

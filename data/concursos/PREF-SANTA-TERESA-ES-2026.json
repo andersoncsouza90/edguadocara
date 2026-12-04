@@ -1,0 +1,73 @@
+{
+ "id": "PREF-SANTA-TERESA-ES-2026",
+ "orgao": "Prefeitura de Santa Teresa/ES",
+ "sigla": "PREF-SANTA-TERESA-ES",
+ "area": "controle",
+ "esfera": "municipal",
+ "uf": "ES",
+ "cargos": [
+  "Controlador geral interno"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  297300
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-14",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-teresa-es-abre-concurso-com-356-vagas-em-diversas-areas",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-04",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-09",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-teresa-es-abre-concurso-com-356-vagas-em-diversas-areas",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-04",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 57 cargos (356 vagas até R$ 7.280,00 no total); cargos da área: Controlador geral interno",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-teresa-es-abre-concurso-com-356-vagas-em-diversas-areas",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-04",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-teresa-es-abre-concurso-com-356-vagas-em-diversas-areas",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-04",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Controlador Geral Interno",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-teresa-es-abre-concurso-com-356-vagas-em-diversas-areas",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-04",
+   "nota": ""
+  }
+ ]
+}

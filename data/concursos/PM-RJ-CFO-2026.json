@@ -40,6 +40,16 @@
    "nota": "Cesgranrio contratada para o CFO da PMERJ."
   },
   {
+   "campo": "salario_max",
+   "valor": 10348.18,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pmerj-cfo-2026-banca-contratada",
+   "data": "2026-10-08",
+   "registrado_em": "2026-12-04",
+   "nota": "Durante o CFO R$ 4.127,16; aspirante R$ 9.313,27; 2º tenente R$ 10.348,18 (após a formação)"
+  },
+  {
    "campo": "status",
    "valor": "banca_contratada",
    "fonte_tipo": "imprensa",

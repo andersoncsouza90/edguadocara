@@ -357,6 +357,26 @@
    "data": "2026-12-02",
    "registrado_em": "2026-12-02",
    "nota": "Data da verificação; lido só no trecho do buscador (veículos divergem entre 28 e 30/11). Programa definitivo só no edital; contrato com a FGV ainda não assinado."
+  },
+  {
+   "campo": "nota",
+   "valor": "RFB substituiu o conteúdo programático provisório de Auditor-Fiscal por versão retificada; edital previsto para dezembro/2026",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-receita-federal-alterado-conteudo-programatico-de-auditor-edital-para-146-vagas-em-dezembro-146853",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-04",
+   "nota": "Data da verificação"
+  },
+  {
+   "campo": "nota",
+   "valor": "Conteúdo programático retificado de Auditor-Fiscal (versão provisória) publicado no site da Receita Federal",
+   "fonte_tipo": "oficial",
+   "veiculo": "Receita Federal (gov.br)",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comunicado-receita-federal-divulga-versoes-provisorias-dos-conteudos-programaticos-do-concurso-publico/auditor-fiscal-conteudo-programatico-retificado.pdf",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-04",
+   "nota": "PDF oficial; data da verificação"
   }
  ]
 }

@@ -1,0 +1,101 @@
+{
+ "id": "TCE-SC-2026",
+ "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+ "sigla": "TCE-SC",
+ "area": "controle",
+ "esfera": "estadual",
+ "uf": "SC",
+ "cargos": [
+  "Auditor Fiscal de Controle Externo"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "FGV",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/sc/2026/02/24/concurso-tce-santa-catarina-abre-20-vagas-com-iniciais-de-ate-r-21-793/",
+   "data": "2026-02-24",
+   "registrado_em": "2026-12-04",
+   "nota": "FGV organiza o concurso (página tcesc26 da FGV Conhecimento)"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-04-02",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/sc/2026/02/24/concurso-tce-santa-catarina-abre-20-vagas-com-iniciais-de-ate-r-21-793/",
+   "data": "2026-02-24",
+   "registrado_em": "2026-12-04",
+   "nota": "Inscrições de 02/03 a 02/04/2026"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-03-02",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/sc/2026/02/24/concurso-tce-santa-catarina-abre-20-vagas-com-iniciais-de-ate-r-21-793/",
+   "data": "2026-02-24",
+   "registrado_em": "2026-12-04",
+   "nota": "Inscrições de 02/03 a 02/04/2026"
+  },
+  {
+   "campo": "salario_max",
+   "valor": 21793.0,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/sc/2026/02/24/concurso-tce-santa-catarina-abre-20-vagas-com-iniciais-de-ate-r-21-793/",
+   "data": "2026-02-24",
+   "registrado_em": "2026-12-04",
+   "nota": "Iniciais de até R$ 21.793 (base R$ 10.486,56 + gratificação de desempenho + auxílio-alimentação)"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/sc/2026/02/24/concurso-tce-santa-catarina-abre-20-vagas-com-iniciais-de-ate-r-21-793/",
+   "data": "2026-02-24",
+   "registrado_em": "2026-12-04",
+   "nota": "Edital nº 01/2026 de 24/02/2026, FGV, 20 vagas + cadastro de reserva"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal de Controle Externo",
+    "vagas": 20,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/sc/2026/02/24/concurso-tce-santa-catarina-abre-20-vagas-com-iniciais-de-ate-r-21-793/",
+   "data": "2026-02-24",
+   "registrado_em": "2026-12-04",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Resultado definitivo da discursiva e convocação para títulos e avaliações psicológica/biopsicossocial",
+   "fonte_tipo": "oficial",
+   "veiculo": "TCE-SC",
+   "url": "https://www.tcesc.tc.br/concurso-do-tcesc-convoca-candidatos-para-envio-de-titulos-avaliacoes-psicologica-e-biopsicossocial",
+   "data": "2026-10-28",
+   "registrado_em": "2026-12-04",
+   "nota": "Concurso em fase de títulos e avaliações; homologação ainda não localizada"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "TCE-SC",
+   "url": "https://www.tcesc.tc.br/concurso-do-tcesc-convoca-candidatos-para-envio-de-titulos-avaliacoes-psicologica-e-biopsicossocial",
+   "data": "2026-10-28",
+   "registrado_em": "2026-12-04",
+   "nota": "Site do TCE-SC publica andamento do concurso de Auditor Fiscal de Controle Externo (discursiva e títulos), o que comprova o edital publicado"
+  }
+ ]
+}
