@@ -195,6 +195,20 @@
    "nota": "Outras fontes datam a dispensa de 27/11; extrato do contrato ainda não localizado no DOE-BA"
   },
   {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Agente de Tributos Estaduais",
+    "vagas": 87,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-ba-2026-banca-contratada",
+   "data": "2026-11-28",
+   "registrado_em": "2026-12-05",
+   "nota": "Extrato da dispensa (DOE-BA 28/11) cita 187 vagas: 100 Auditor Fiscal e 87 Agente de Tributos"
+  },
+  {
    "campo": "nota",
    "valor": "7Fontes diz contrato com Cesgranrio assinado em 27/11/2026; outras fontes dizem que a assinatura ainda é próximo passo",
    "fonte_tipo": "imprensa",
