@@ -1,0 +1,69 @@
+{
+ "id": "PC-DF-DELEGADO-2026",
+ "orgao": "Polícia Civil do Distrito Federal",
+ "sigla": "PC-DF",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "DF",
+ "cargos": [
+  "Delegado de Polícia"
+ ],
+ "aliases": [
+  "PCDF Delegado"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/policia-civil-do-distrito-federal-divulga-novas-datas-do-concurso-para-delegado/",
+   "data": "2026-02-03",
+   "registrado_em": "2026-12-05",
+   "nota": "Página do concurso PC_DF_26_DELEGADO no site do Cebraspe"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-05-25",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/policia-civil-do-distrito-federal-divulga-novas-datas-do-concurso-para-delegado/",
+   "data": "2026-02-03",
+   "registrado_em": "2026-12-05",
+   "nota": "Inscrições de 7 a 25/05/2026"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-05-07",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/policia-civil-do-distrito-federal-divulga-novas-datas-do-concurso-para-delegado/",
+   "data": "2026-02-03",
+   "registrado_em": "2026-12-05",
+   "nota": "Inscrições de 7 a 25/05/2026 (novas datas divulgadas pelo Cebraspe)"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/policia-civil-do-distrito-federal-divulga-novas-datas-do-concurso-para-delegado/",
+   "data": "2026-02-03",
+   "registrado_em": "2026-12-05",
+   "nota": "Edital nº 1 – PCDF – Delegado, de 03/02/2026, organizado pelo Cebraspe; concurso em fase de resultados (Edital nº 13 de 17/11/2026)"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-pcdf-delegado/amp/",
+   "data": "2026-02-03",
+   "registrado_em": "2026-12-05",
+   "nota": "Edital de Delegado da PCDF publicado com banca Cebraspe"
+  }
+ ]
+}
