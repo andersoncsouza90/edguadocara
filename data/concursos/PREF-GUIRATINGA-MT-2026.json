@@ -1,0 +1,98 @@
+{
+ "id": "PREF-GUIRATINGA-MT-2026",
+ "orgao": "Prefeitura de Guiratinga/MT",
+ "sigla": "PREF-GUIRATINGA-MT",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "MT",
+ "cargos": [
+  "Analista fiscal de tributos municipal",
+  "Fiscal tributário municipal"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  297381
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Selecon",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas",
+   "data": "2026-12-05",
+   "registrado_em": "2026-12-05",
+   "nota": "banca citada na notícia do PCI"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-20",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas",
+   "data": "2026-12-05",
+   "registrado_em": "2026-12-05",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-10",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas",
+   "data": "2026-12-05",
+   "registrado_em": "2026-12-05",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 43 cargos (45 vagas até R$ 9.578,01 no total); cargos da área: Analista fiscal de tributos municipal, Fiscal tributário municipal",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas",
+   "data": "2026-12-05",
+   "registrado_em": "2026-12-05",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas",
+   "data": "2026-12-05",
+   "registrado_em": "2026-12-05",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal Tributário Municipal",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas",
+   "data": "2026-12-05",
+   "registrado_em": "2026-12-05",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Analista Fiscal de Tributos Municipal",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas",
+   "data": "2026-12-05",
+   "registrado_em": "2026-12-05",
+   "nota": ""
+  }
+ ]
+}

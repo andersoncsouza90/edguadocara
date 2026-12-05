@@ -83,6 +83,46 @@
    "data": "2026-11-16",
    "registrado_em": "2026-11-16",
    "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-12-29",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132",
+   "data": "2026-12-05",
+   "registrado_em": "2026-12-05",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-11-16",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132",
+   "data": "2026-12-05",
+   "registrado_em": "2026-12-05",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 53 cargos (137 vagas até R$ 12.132,37 no total); cargos da área: Auditor de controle interno, Fiscal de tributos",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132",
+   "data": "2026-12-05",
+   "registrado_em": "2026-12-05",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132",
+   "data": "2026-12-05",
+   "registrado_em": "2026-12-05",
+   "nota": ""
   }
  ]
 }
