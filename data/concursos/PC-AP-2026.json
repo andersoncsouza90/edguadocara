@@ -1,0 +1,88 @@
+{
+ "id": "PC-AP-2026",
+ "orgao": "Polícia Civil do Estado do Amapá",
+ "sigla": "PC-AP",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "AP",
+ "cargos": [
+  "Delegado de Polícia",
+  "Oficial Investigador de Polícia"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Cesgranrio",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-ap-2026-edital",
+   "data": "2026-09-16",
+   "registrado_em": "2026-12-05",
+   "nota": "Fundação Cesgranrio organiza o concurso"
+  },
+  {
+   "campo": "banca",
+   "valor": "Cesgranrio",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-da-pc-ap-abre-396-vagas-para-delegado-e-oficial-investigador-145581",
+   "data": "2026-09-16",
+   "registrado_em": "2026-12-05",
+   "nota": "Fundação Cesgranrio organiza o concurso"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-10-19",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-ap-2026-edital",
+   "data": "2026-09-16",
+   "registrado_em": "2026-12-05",
+   "nota": "Inscrições até 19/10/2026"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-09-22",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-ap-2026-edital",
+   "data": "2026-09-16",
+   "registrado_em": "2026-12-05",
+   "nota": "Inscrições de 22/09 a 19/10/2026; prova objetiva em 06/12/2026"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-ap-2026-edital",
+   "data": "2026-09-16",
+   "registrado_em": "2026-12-05",
+   "nota": "Edital nº 001/2026 publicado em 16/09/2026 para Delegado e Oficial Investigador, banca Cesgranrio"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-da-pc-ap-abre-396-vagas-para-delegado-e-oficial-investigador-145581",
+   "data": "2026-09-16",
+   "registrado_em": "2026-12-05",
+   "nota": "Edital nº 001/2026 publicado em 16/09/2026 para Delegado e Oficial Investigador, banca Cesgranrio"
+  },
+  {
+   "campo": "nota",
+   "valor": "Vagas divergem entre veículos (294/295/396; um site cita 792); não registradas",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-ap-2026-edital",
+   "data": "2026-12-05",
+   "registrado_em": "2026-12-05",
+   "nota": "data da verificação"
+  }
+ ]
+}
