@@ -360,6 +360,16 @@
   },
   {
    "campo": "nota",
+   "valor": "FGV confirma que o edital sai ainda em dezembro, em fase final de redação, sem dia definido",
+   "fonte_tipo": "imprensa",
+   "veiculo": "TV Sim Brasil",
+   "url": "https://tvsimbrasil.com.br/brasil/concursos/noticia/2026/12/03/fgv-confirma-edital-receita-federal-ainda-dezembro",
+   "data": "2026-12-03",
+   "registrado_em": "2026-12-05",
+   "nota": "Contrato com a FGV ainda sem extrato no DOU; fase segue banca definida"
+  },
+  {
+   "campo": "nota",
    "valor": "RFB substituiu o conteúdo programático provisório de Auditor-Fiscal por versão retificada; edital previsto para dezembro/2026",
    "fonte_tipo": "imprensa",
    "veiculo": "JC Concursos",

@@ -158,6 +158,26 @@
    "data": "2026-11-25",
    "registrado_em": "2026-12-04",
    "nota": "Pedido de 269 vagas segue sem autorização"
+  },
+  {
+   "campo": "nota",
+   "valor": "MP 1.405/2026 cria 1.000 cargos de Policial Rodoviário Federal; não equivale a autorização de concurso",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Nova Concursos",
+   "url": "https://www.novaconcursos.com.br/portal/noticias/concurso-prf-medida-provisoria-1000-vagas/",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-05",
+   "nota": "Fase segue solicitado (sem autorização do MGI)"
+  },
+  {
+   "campo": "nota",
+   "valor": "MP 1.405/2026 cria 1.000 cargos de Policial Rodoviário Federal; não equivale a autorização de concurso",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Monster Concursos",
+   "url": "https://www.monsterconcursos.com.br/blog/mp-1405-2026-prf-1000-cargos-policial-rodoviario-federal-pf-policia-penal",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-05",
+   "nota": "Fase segue solicitado (sem autorização do MGI)"
   }
  ]
 }

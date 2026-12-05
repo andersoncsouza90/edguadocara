@@ -71,6 +71,26 @@
    "data": "2026-11-12",
    "registrado_em": "2026-11-16",
    "nota": "Senappen pediu ao MGI em 2026 concurso com 10 vagas de policial penal federal, 1 de especialista e cadastro de reserva de técnico; pedido em análise. Último concurso expirou em 26/05/2026"
+  },
+  {
+   "campo": "nota",
+   "valor": "MP 1.405/2026 cria 500 cargos (400 de Policial Penal Federal e 100 de Especialista); concurso ainda depende de autorização do MGI",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/br/2026/12/04/concurso-policia-penal-federal-500-novos-cargos-criados",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-05",
+   "nota": "Criação de cargos por MP não é autorização de concurso"
+  },
+  {
+   "campo": "nota",
+   "valor": "MP 1.405/2026 cria 500 cargos (400 de Policial Penal Federal e 100 de Especialista); concurso ainda depende de autorização do MGI",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/seguranca-publica-mp-2-mil-cargos-pf-prf-penal",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-05",
+   "nota": "MP cria cargos para PF, PRF e PPF; total diverge entre veículos (2,1 mil a 2,5 mil)"
   }
  ]
 }

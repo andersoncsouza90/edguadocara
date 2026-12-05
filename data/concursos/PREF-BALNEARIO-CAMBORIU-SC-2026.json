@@ -75,6 +75,16 @@
    "data": "2026-11-12",
    "registrado_em": "2026-11-12",
    "nota": "Data da verificação; lido só no trecho do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Cursos do Portal",
+   "url": "https://cursosdoportal.com.br/noticias/concurso-balneario-camboriu-2026-furb-e-contratada-para-novo-concurso",
+   "data": "2026-12-05",
+   "registrado_em": "2026-12-05",
+   "nota": "Data da verificação. Noticia FURB contratada (Termo de Dispensa 114/2026, R$ 693.493,38). Fontes divergem sobre a data no PNCP (10/11 ou 03/12); fica como sinal até extrato oficial"
   }
  ]
 }
