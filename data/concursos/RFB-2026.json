@@ -387,6 +387,36 @@
    "data": "2026-12-04",
    "registrado_em": "2026-12-04",
    "nota": "PDF oficial; data da verificação"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-receita-federal-2026-contrato-fgv-assinado/amp/",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-06",
+   "nota": "Contrato com a FGV assinado em 04/12/2026 e publicado no PNCP (R$ 4.624.920,00; 24 meses; Dispensa nº 9/2026); lido pelo resultado de busca (host bloqueado na sessão)"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-receita-federal/",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-06",
+   "nota": "Título 'Concurso Receita Federal: edital este mês; FGV contratada!'; contrato assinado em 04/12/2026 e publicado no PNCP; lido pelo resultado de busca (host bloqueado na sessão)"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital até 26 dias após a assinatura do contrato (estimativa 30/12/2026); prazo legal da Portaria MGI 5.505/2026 é 03/01/2027",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Mix Vale",
+   "url": "https://www.mixvale.com.br/2026/12/05/concurso-receita-federal-tem-contrato-de-r-462-milhoes-assinado-com-a-fgv-para-146-vagas-de-nivel-superior/",
+   "data": "2026-12-05",
+   "registrado_em": "2026-12-06",
+   "nota": "Termo de referência prevê edital em até 26 dias após a assinatura (04/12/2026); lido pelo resultado de busca (host bloqueado na sessão)"
   }
  ]
 }
