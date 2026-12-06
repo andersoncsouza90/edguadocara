@@ -27,6 +27,16 @@
    "nota": "Contrato com o Idecan (extrato no PNCP em 14/03/2025, citado pela notícia). Divergência: portaldeprefeitura.com.br cita Instituto Access."
   },
   {
+   "campo": "banca",
+   "valor": "Idecan",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-penal-pb-2025-banca-contratada",
+   "data": "2025-03-14",
+   "registrado_em": "2026-12-06",
+   "nota": "Idecan contratado (contrato no PNCP, vigente até fev/2027)"
+  },
+  {
    "campo": "status",
    "valor": "banca_contratada",
    "fonte_tipo": "imprensa",
@@ -35,6 +45,16 @@
    "data": "2025-03-14",
    "registrado_em": "2026-12-03",
    "nota": "Extrato do contrato com o Idecan publicado no PNCP em 14/03/2025, segundo a notícia. Fonte única de propósito: um portal menor (portaldeprefeitura.com.br) cita o Instituto Access como escolhido; aguarda conferência do extrato no PNCP."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-penal-pb-2025-banca-contratada",
+   "data": "2025-03-14",
+   "registrado_em": "2026-12-06",
+   "nota": "Contrato com o Idecan assinado em fev/2025 e divulgado no PNCP, vigente até fev/2027; dia exato não informado (data alinhada à divulgação no PNCP; notícia de 17/03/2025)"
   },
   {
    "campo": "previsao",
