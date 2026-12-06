@@ -80,6 +80,20 @@
    "data": "2026-11-24",
    "registrado_em": "2026-11-24",
    "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Agente de Fiscalização Tributária",
+    "vagas": 0,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Apostilas Opção",
+   "url": "https://www.apostilasopcao.com.br/blog/?p=17935",
+   "data": "2026-12-06",
+   "registrado_em": "2026-12-06",
+   "nota": "Lista o cargo apenas como cadastro reserva; data da verificação"
   }
  ]
 }
