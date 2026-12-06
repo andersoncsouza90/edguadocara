@@ -17,6 +17,26 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "Cotec/Fadenor",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-de-santa-luzia-mg-publica-concurso-com-447-vagas",
+   "data": "2026-09-30",
+   "registrado_em": "2026-12-06",
+   "nota": "Folha Dirigida: Edital 01/2026 organizado pela Cotec/Fadenor; Fiscal de Tributos 1 vaga, Controlador Interno CR"
+  },
+  {
+   "campo": "banca",
+   "valor": "Cotec/Fadenor",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cotec/Fadenor (site da banca)",
+   "url": "https://cotec.fadenor.com.br/informacoes/36/",
+   "data": "2026-09-30",
+   "registrado_em": "2026-12-06",
+   "nota": "Página do concurso da Prefeitura de Santa Luzia/MG no site da COTEC/Fadenor (localizada via busca; 1ª retificação em 11/11/2026)"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-15",
    "fonte_tipo": "agregador",

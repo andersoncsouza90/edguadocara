@@ -16,6 +16,26 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "IGECS",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-da-prefeitura-de-itu-sp-inscreve-para-94-vagas-de-todos-os-niveis-146946",
+   "data": "2026-11-27",
+   "registrado_em": "2026-12-06",
+   "nota": "JC Concursos: CPPETI 002/2026 publicado na Imprensa Oficial em 27/11, inscrições pelo site do IGECS; Auditor Fiscal Tributário 1 + CR (lido via resultado de busca; página retorna 403)"
+  },
+  {
+   "campo": "banca",
+   "valor": "IGECS",
+   "fonte_tipo": "oficial",
+   "veiculo": "Prefeitura de Itu (site oficial)",
+   "url": "https://itu.sp.gov.br/prefeitura-de-itu-abre-concurso-publico-para-95-cargos-em-diferentes-areas/",
+   "data": "2026-11-27",
+   "registrado_em": "2026-12-06",
+   "nota": "Notícia oficial da Prefeitura sobre o concurso CPPETI 002/2026 (95 cargos) com inscrições em igecs.org.br (lido via resultado de busca; site bloqueado para leitura direta nesta sessão)"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-02-15",
    "fonte_tipo": "agregador",

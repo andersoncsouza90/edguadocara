@@ -22,6 +22,26 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "IBGP",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-de-lagoa-santa-mg-publica-concurso-com-82-vagas-em-diversas-areas",
+   "data": "2026-10-02",
+   "registrado_em": "2026-12-06",
+   "nota": "Folha Dirigida: Edital 01/2026 organizado pelo IBGP Concursos; 1 vaga de Auditor Fiscal da Receita Municipal"
+  },
+  {
+   "campo": "banca",
+   "valor": "IBGP",
+   "fonte_tipo": "oficial",
+   "veiculo": "IBGP (site da banca)",
+   "url": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/24436/?file=site%2Fanexos%2F791%2F00+-+EDITAL+CONCURSO+LAGOA+SANTA_final_.pdf",
+   "data": "2026-10-02",
+   "registrado_em": "2026-12-06",
+   "nota": "Edital nº 01/2026 do Município de Lagoa Santa hospedado no site do IBGP (localizado via busca; data do edital 02/10/2026)"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-18",
    "fonte_tipo": "agregador",

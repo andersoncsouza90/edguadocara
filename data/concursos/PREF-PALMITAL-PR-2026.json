@@ -16,6 +16,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "FAU/Unicentro",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-de-palmital-pr-abre-concurso-com-126-vagas",
+   "data": "2026-11-18",
+   "registrado_em": "2026-12-06",
+   "nota": "Folha Dirigida: Edital 01/2026 organizado pela Fundação de Apoio ao Desenvolvimento da Unicentro (FAU); Fiscal de Tributos 1 vaga"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2026-12-27",
    "fonte_tipo": "agregador",

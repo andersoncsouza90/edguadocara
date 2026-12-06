@@ -17,6 +17,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "Instituto Ação",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-municipal-de-italva-rj-abre-concurso-com-137-vagas-para-niveis-medio-tecnico-e-superior",
+   "data": "2026-11-13",
+   "registrado_em": "2026-12-06",
+   "nota": "Folha Dirigida: Edital 01/2026 com 137 vagas organizado pelo Instituto Ação; Fiscal de Tributos 1 vaga + CR"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2026-12-16",
    "fonte_tipo": "agregador",
@@ -122,6 +132,34 @@
    "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132",
    "data": "2026-12-05",
    "registrado_em": "2026-12-05",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor de Controle Interno",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132",
+   "data": "2026-12-06",
+   "registrado_em": "2026-12-06",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de Tributos",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132",
+   "data": "2026-12-06",
+   "registrado_em": "2026-12-06",
    "nota": ""
   }
  ]

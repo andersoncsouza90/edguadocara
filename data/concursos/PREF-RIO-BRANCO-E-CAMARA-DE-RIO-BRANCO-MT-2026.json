@@ -17,6 +17,26 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "CEIBTEC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-municipal-de-rio-branco-mt-publica-concurso-com-53-vagas",
+   "data": "2026-11-26",
+   "registrado_em": "2026-12-06",
+   "nota": "Folha Dirigida: concurso unificado 001/2026 (Prefeitura e Câmara de Rio Branco/MT) organizado pela CEIBTEC; Auditor Fiscal 1 vaga, Controlador Interno 1 vaga"
+  },
+  {
+   "campo": "banca",
+   "valor": "CEIBTEC",
+   "fonte_tipo": "oficial",
+   "veiculo": "Prefeitura de Rio Branco/MT (site oficial)",
+   "url": "https://riobranco.mt.gov.br/transparencia/concursos-publicos/4231-concurso-publico-unificado-n-001-2026-prefeitura-e-camara-municipal-de-rio-branco-mt",
+   "data": "2026-11-26",
+   "registrado_em": "2026-12-06",
+   "nota": "Página do Concurso Público Unificado 001/2026 no portal da transparência; inscrições em inscricoesceibtec.com.br (conteúdo lido via resultado de busca; site bloqueado para leitura direta nesta sessão)"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-07",
    "fonte_tipo": "agregador",
