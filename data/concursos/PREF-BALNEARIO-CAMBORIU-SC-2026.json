@@ -80,6 +80,16 @@
    "campo": "status",
    "valor": "banca_contratada",
    "fonte_tipo": "imprensa",
+   "veiculo": "Foco Enem",
+   "url": "https://focoenem.com.br/concursos/concurso-balneario-camboriu-furb-e-contratada-para-organizar-novo-edital/",
+   "data": "2026-12-03",
+   "registrado_em": "2026-12-06",
+   "nota": "Contrato com a FURB (Dispensa nº 114/2026, R$ 693.493,38) publicado no PNCP em 03/12/2026, segundo a notícia; edital sem data. Página lida só via resultado de busca (site bloqueado na sessão)."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
    "veiculo": "Cursos do Portal",
    "url": "https://cursosdoportal.com.br/noticias/concurso-balneario-camboriu-2026-furb-e-contratada-para-novo-concurso",
    "data": "2026-12-05",
