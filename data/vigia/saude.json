@@ -1,7 +1,7 @@
 {
  "dou": {
   "erro": "HTTP Error 404: Not Found",
-  "falhou_em": "2026-12-07T10:57Z",
+  "falhou_em": "2026-12-07T19:57Z",
   "lidos": 0,
   "nome": "Diário Oficial da União (seções 1 e 3)",
   "ok": false,
@@ -14,7 +14,7 @@
   "nome": "Fundação Carlos Chagas (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-07T10:57Z"
+  "ultima_ok": "2026-12-07T19:57Z"
  },
  "fgv": {
   "erro": "",
@@ -22,14 +22,14 @@
   "nome": "FGV Conhecimento (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-07T10:57Z"
+  "ultima_ok": "2026-12-07T19:57Z"
  },
  "ibgp": {
   "erro": "",
-  "lidos": 23,
+  "lidos": 22,
   "nome": "IBGP (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-07T10:57Z"
+  "ultima_ok": "2026-12-07T19:57Z"
  }
 }
