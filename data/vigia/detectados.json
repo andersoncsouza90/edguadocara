@@ -35,6 +35,17 @@
   "veiculo": "FGV (site da banca)",
   "visto_em": "2026-11-12T01:00Z"
  },
+ "62a56f8e4226": {
+  "area": "policial",
+  "detalhe": "EDITAL Nº 50 - PF - POLICIAL, DE 2 DE DEZEMBRO DE 2026 RESULTADO FINAL NA AVALIAÇÃO PSICOLÓGICA DIRETORIA DE ENSINO DA ACADEMIA NACIONAL DE POLÍCIA (DIREN-ANP) COORDENAÇÃO DE RECRUTAMENTO E SELEÇÃO (COREC) A DIRETORA DE ENSINO DA ACADEMIA NACIONAL DE POLÍCIA torna público o resultado final na avalia",
+  "fonte": "dou",
+  "orgao": "PF",
+  "primeiro_visto": "2026-12-07T09:57Z",
+  "tipo": "resultado",
+  "titulo": "EDITAL Nº 50 - PF - POLICIAL, DE 2 DE DEZEMBRO DE 2026",
+  "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=99",
+  "veiculo": "DOU"
+ },
  "762155157c58": {
   "area": "controle",
   "detalhe": "EDITAL CGU Nº 6, DE 1º DE DEZEMBRO DE 2026 CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS DE AUDITOR FEDERAL DE FINANÇAS E CONTROLE (AFFC) O Secretário-Executivo Adjunto da Controladoria-Geral da União torna público que os locais de aplicação das provas obj",
@@ -58,6 +69,17 @@
   "url": "https://conhecimento.fgv.br/concursos/tcees22",
   "veiculo": "FGV (site da banca)",
   "visto_em": "2026-11-12T01:00Z"
+ },
+ "aa349a092de1": {
+  "area": "fiscal",
+  "detalhe": "EXTRATO DE CONTRATO Nº 34/2026 - UASG 170010 Nº Processo: 18220.000607/2026-16. Dispensa Nº 285/2026. Contratante: SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL. Contratado: 33.641.663/0001-44 - FUNDACAO GETULIO VARGAS. Objeto: O objeto do presente instrumento é a contratação de instituição espec",
+  "fonte": "dou",
+  "orgao": "RFB",
+  "primeiro_visto": "2026-12-07T09:57Z",
+  "tipo": "contrato_banca",
+  "titulo": "EXTRATO DE CONTRATO Nº 34/2026 - UASG 170010",
+  "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=88",
+  "veiculo": "DOU"
  },
  "c5515fbb29ed": {
   "area": "policial",
