@@ -417,6 +417,26 @@
    "data": "2026-12-05",
    "registrado_em": "2026-12-06",
    "nota": "Termo de referência prevê edital em até 26 dias após a assinatura (04/12/2026); lido pelo resultado de busca (host bloqueado na sessão)"
+  },
+  {
+   "campo": "banca",
+   "valor": "FGV",
+   "fonte_tipo": "oficial",
+   "veiculo": "DOU",
+   "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=88",
+   "data": "2026-12-07",
+   "registrado_em": "2026-12-07",
+   "nota": "Extrato de Contrato nº 34/2026 no DOU de 07/12/2026: contratada Fundação Getulio Vargas (CNPJ 33.641.663/0001-44)"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "oficial",
+   "veiculo": "DOU",
+   "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07/12/2026&jornal=530&pagina=88",
+   "data": "2026-12-07",
+   "registrado_em": "2026-12-07",
+   "nota": "Extrato de Contrato nº 34/2026 (UASG 170010), Processo 18220.000607/2026-16, Dispensa nº 285/2026: Receita Federal contrata a Fundação Getulio Vargas para o concurso; lido pelo vigia (INLABS)"
   }
  ]
 }

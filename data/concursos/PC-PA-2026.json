@@ -56,6 +56,30 @@
    "data": "2026-08-05",
    "registrado_em": "2026-12-02",
    "nota": "Comissão organizadora formada para concurso com 237 vagas (Portaria SEPLAD nº 0210/2026, segundo a notícia)."
+  },
+  {
+   "campo": "nota",
+   "valor": "Secretário Ualame Machado: 237 vagas previstas, 100 de Escrivão e 137 administrativas/científicas; banca ainda em definição",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-policia-civil-para/",
+   "data": "2026-12-07",
+   "registrado_em": "2026-12-07",
+   "nota": "Data da verificação; lido pelo resultado de busca. Um site cita 127 administrativas (divergente). Fase segue Comissão formada"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Escrivão de Polícia",
+    "vagas": 100,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-policia-civil-para/",
+   "data": "2026-12-07",
+   "registrado_em": "2026-12-07",
+   "nota": "Data da verificação; lido pelo resultado de busca"
   }
  ]
 }

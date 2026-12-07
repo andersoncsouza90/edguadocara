@@ -1,0 +1,31 @@
+{
+ "id": "PP-CE-2026",
+ "orgao": "Secretaria da Administração Penitenciária e Ressocialização do Ceará (Polícia Penal)",
+ "sigla": "PP-CE",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "CE",
+ "cargos": [
+  "Policial Penal"
+ ],
+ "aliases": [],
+ "banca_anterior": {
+  "nome": "Idecan",
+  "ano": 2024,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-penal-ce-2026-secretario-confirma-edital",
+   "data": "2026-05-20",
+   "registrado_em": "2026-12-07",
+   "nota": "Secretário Mauro Albuquerque confirmou novo concurso após a homologação do atual (Idecan), sem vagas nem prazo; data da matéria"
+  }
+ ]
+}

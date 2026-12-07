@@ -1,0 +1,153 @@
+{
+ "id": "PCI-SP-2026",
+ "orgao": "Polícia Científica do Estado de São Paulo (SPTC)",
+ "sigla": "PCI-SP",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "SP",
+ "cargos": [
+  "Fotógrafo Técnico-Pericial",
+  "Atendente de Necrotério Policial",
+  "Auxiliar de Necropsia",
+  "Desenhista Técnico-Pericial"
+ ],
+ "aliases": [
+  "POLICIA-CIENTIFICA-SP-2026",
+  "SPTC-SP-2026"
+ ],
+ "banca_anterior": {
+  "nome": "Vunesp",
+  "ano": null,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-sp-2026-autorizado",
+   "data": "2026-05-06",
+   "registrado_em": "2026-12-07",
+   "nota": "Despacho do governador de 05/05/2026 (DOE-SP de 06/05/2026) autoriza 397 vagas de nível médio com provimento em 2027"
+  },
+  {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-policia-cientifica-sp-governador-autoriza",
+   "data": "2026-05-06",
+   "registrado_em": "2026-12-07",
+   "nota": "Governador autoriza 397 vagas (DOE de 06/05/2026); lido pelo resultado de busca (host bloqueado na sessão)"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fotógrafo Técnico-Pericial",
+    "vagas": 157,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-sp-2026-autorizado",
+   "data": "2026-05-06",
+   "registrado_em": "2026-12-07",
+   "nota": "Número explícito na autorização"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auxiliar de Necropsia",
+    "vagas": 105,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-sp-2026-autorizado",
+   "data": "2026-05-06",
+   "registrado_em": "2026-12-07",
+   "nota": "Número explícito na autorização"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Atendente de Necrotério Policial",
+    "vagas": 84,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-sp-2026-autorizado",
+   "data": "2026-05-06",
+   "registrado_em": "2026-12-07",
+   "nota": "Número explícito na autorização"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Desenhista Técnico-Pericial",
+    "vagas": 51,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-sp-2026-autorizado",
+   "data": "2026-05-06",
+   "registrado_em": "2026-12-07",
+   "nota": "Número explícito na autorização"
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "Vunesp",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-sp-2026-banca-mais-cotada",
+   "data": "2026-06-09",
+   "registrado_em": "2026-12-07",
+   "nota": "Vunesp citada como mais cotada; em 07/10/2026 a Folha diz que não está confirmada"
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-sp-2026-comissao",
+   "data": "2026-06-15",
+   "registrado_em": "2026-12-07",
+   "nota": "Comissões dos 4 cargos no DOE-SP de 15/06/2026 (Deliberação SSP nº 001, de 12/06/2026)"
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-policia-cientifica-sp-comissoes-formadas",
+   "data": "2026-06-15",
+   "registrado_em": "2026-12-07",
+   "nota": "Comissões organizadoras formadas em junho/2026; lido pelo resultado de busca (host bloqueado na sessão)"
+  },
+  {
+   "campo": "nota",
+   "valor": "Aval de 55 vagas de médico-legista (DOE 01/10/2026) é aproveitamento de remanescentes do edital de 2023, não deste concurso",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-sp-novo-aval-2026",
+   "data": "2026-10-01",
+   "registrado_em": "2026-12-07",
+   "nota": "Fora das 397 vagas; não somar"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital até dezembro de 2026",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Tribuna de Jundiaí",
+   "url": "https://tribunadejundiai.com.br/economia/concursos/concurso-policia-cientifica-sp-397-vagas-edital-ate-dezembro-2026/",
+   "data": "2026-12-07",
+   "registrado_em": "2026-12-07",
+   "nota": "Data da verificação; lido pelo resultado de busca (host bloqueado na sessão)"
+  }
+ ]
+}

@@ -82,6 +82,20 @@
    "data": "2026-10-08",
    "registrado_em": "2026-11-20",
    "nota": "100 vagas + cadastro de reserva; exige bacharelado em Direito."
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Cadete PM (CFO 2027)",
+    "vagas": 100,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Nova Concursos",
+   "url": "https://www.novaconcursos.com.br/portal/carreira-policial/concurso-pmerj-oficial-banca-contratada/",
+   "data": "2026-10-08",
+   "registrado_em": "2026-12-07",
+   "nota": "Lido pelo resultado de busca"
   }
  ]
 }
