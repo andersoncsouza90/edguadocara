@@ -94,6 +94,20 @@
    "data": "2026-12-06",
    "registrado_em": "2026-12-06",
    "nota": "Lista o cargo apenas como cadastro reserva; data da verificação"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Agente de Fiscalização Tributária",
+    "vagas": 0,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Achê Concursos",
+   "url": "https://www.acheconcursos.com.br/concursos-sao-paulo/pilar-do-sul-sp-2026-saiu-prefeitura-abre-concursos-vagas-de-6-5-mil-94718",
+   "data": "2026-12-08",
+   "registrado_em": "2026-12-08",
+   "nota": ""
   }
  ]
 }
