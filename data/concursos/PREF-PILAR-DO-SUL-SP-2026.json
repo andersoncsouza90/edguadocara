@@ -6,11 +6,14 @@
  "esfera": "municipal",
  "uf": "SP",
  "cargos": [
-  "Agente de Fiscalização Tributária"
+  "Agente de Fiscalização Tributária",
+  "Agente de fiscalização tributária"
  ],
  "aliases": [],
  "banca_anterior": null,
- "pci_ids": [],
+ "pci_ids": [
+  296730
+ ],
  "encerrado": false,
  "fatos": [
   {
