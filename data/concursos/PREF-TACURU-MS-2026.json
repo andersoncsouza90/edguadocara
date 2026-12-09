@@ -1,0 +1,63 @@
+{
+ "id": "PREF-TACURU-MS-2026",
+ "orgao": "Prefeitura de Tacuru/MS",
+ "sigla": "PREF-TACURU-MS",
+ "area": "controle",
+ "esfera": "municipal",
+ "uf": "MS",
+ "cargos": [
+  "Controlador"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  297454
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-12-17",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tacuru-ms-abre-concurso-publico-com-154-vagas-e-cadastro-reserva",
+   "data": "2026-12-09",
+   "registrado_em": "2026-12-09",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-08",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tacuru-ms-abre-concurso-publico-com-154-vagas-e-cadastro-reserva",
+   "data": "2026-12-09",
+   "registrado_em": "2026-12-09",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tacuru-ms-abre-concurso-publico-com-154-vagas-e-cadastro-reserva",
+   "data": "2026-12-09",
+   "registrado_em": "2026-12-09",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Controlador",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tacuru-ms-abre-concurso-publico-com-154-vagas-e-cadastro-reserva",
+   "data": "2026-12-09",
+   "registrado_em": "2026-12-09",
+   "nota": ""
+  }
+ ]
+}

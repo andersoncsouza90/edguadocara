@@ -1,0 +1,59 @@
+{
+ "id": "PM-SP-SD2-2026",
+ "orgao": "Polícia Militar — SP",
+ "sigla": "PM-SP",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "SP",
+ "cargos": [
+  "Aluno-Soldado PM"
+ ],
+ "aliases": [
+  "PM-SP-2027",
+  "Concurso PM SP 2027",
+  "2º concurso PM-SP Soldado"
+ ],
+ "banca_anterior": {
+  "nome": "Vunesp",
+  "ano": 2026,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-sp-2027-comissao-formada",
+   "data": "2026-12-07",
+   "registrado_em": "2026-12-09",
+   "nota": "DOE-SP de 07/12/2026 (Comunicado DP 35/321/26) designa comissão para novo concurso de 2 mil vagas de aluno-soldado, separado do edital DP-4/321/26 aberto; banca a definir; ingresso previsto no 1º semestre de 2028"
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Central de Concursos",
+   "url": "https://centraldeconcursos.com.br/noticia/concurso-pm-sp-criada-comissao-para-novo-edital-com-2-mil-vagas-de-soldado",
+   "data": "2026-12-07",
+   "registrado_em": "2026-12-09",
+   "nota": "DOE criou comissão especial para novo edital com 2 mil vagas de aluno-soldado; ingresso previsto no 1º semestre de 2028 (conteúdo lido no resumo da busca)"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Aluno-Soldado PM",
+    "vagas": 2000,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-sp-2027-comissao-formada",
+   "data": "2026-12-07",
+   "registrado_em": "2026-12-09",
+   "nota": ""
+  }
+ ]
+}

@@ -142,6 +142,16 @@
    "data": "2026-12-02",
    "registrado_em": "2026-12-02",
    "nota": "Divergência de vagas entre veículos; aguardar edital (data da verificação)"
+  },
+  {
+   "campo": "nota",
+   "valor": "Decretos de 01/12/2026 (DOE-AC de 03/12) criam comissões da Sead para coordenar os concursos da PMAC e do CBMAC; não altera a fase (Idecan já contratado)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "ac24horas",
+   "url": "https://ac24horas.com/2026/12/03/governo-do-acre-cria-comissoes-para-organizar-concursos-da-policia-militar-e-do-corpo-de-bombeiros/",
+   "data": "2026-12-03",
+   "registrado_em": "2026-12-09",
+   "nota": "Fontes divergem no número dos decretos (11.981/11.982 x 17.462-P/17.463-P)"
   }
  ]
 }

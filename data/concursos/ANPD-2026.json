@@ -268,6 +268,16 @@
    "data": "2026-12-03",
    "registrado_em": "2026-12-03",
    "nota": "Data da verificação; lido só no trecho do buscador. Outra fonte fala em edital até 24/12; contrato com o Cebraspe ainda sem extrato publicado."
+  },
+  {
+   "campo": "nota",
+   "valor": "Diário do Pará cita edital até 24/12/2026, contra 18/12/2026 do termo de referência citado pela Folha Dirigida",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Diário do Pará",
+   "url": "https://diariodopara.com.br/concursos-e-empregos/concurso-anpd-cebraspe-banca-50-vagas-nivel-superior/",
+   "data": "2026-12-09",
+   "registrado_em": "2026-12-09",
+   "nota": "Divergência de previsão de edital; data da verificação (página não aberta, só o resumo da busca)"
   }
  ]
 }
