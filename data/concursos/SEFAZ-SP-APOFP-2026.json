@@ -314,6 +314,16 @@
    "data": "2026-11-20",
    "registrado_em": "2026-11-20",
    "nota": "Data da verificação. Edital nº 01/2026 de abertura das inscrições para APOFP (FCC) no portal da Sefaz-SP"
+  },
+  {
+   "campo": "nota",
+   "valor": "FCC publicou em 08/12/2026 a convocação para as provas objetiva e discursiva de 20/12/2026, na cidade de São Paulo",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-sp-convocacoes-prova-2026",
+   "data": "2026-12-08",
+   "registrado_em": "2026-12-10",
+   "nota": "Alguns veículos (Direção Concursos) ainda citam 13/12, data anterior à retificação nº 02/2026"
   }
  ]
 }
