@@ -1,0 +1,63 @@
+{
+ "id": "PREF-RIQUEZA-SC-2026",
+ "orgao": "Prefeitura de Riqueza/SC",
+ "sigla": "PREF-RIQUEZA-SC",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "SC",
+ "cargos": [
+  "Auditor fiscal"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  297586
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-14",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-riqueza-sc-abre-concurso-com-salarios-de-ate-7602",
+   "data": "2026-12-10",
+   "registrado_em": "2026-12-10",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-14",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-riqueza-sc-abre-concurso-com-salarios-de-ate-7602",
+   "data": "2026-12-10",
+   "registrado_em": "2026-12-10",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-riqueza-sc-abre-concurso-com-salarios-de-ate-7602",
+   "data": "2026-12-10",
+   "registrado_em": "2026-12-10",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal",
+    "vagas": 0,
+    "cr": true
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-riqueza-sc-abre-concurso-com-salarios-de-ate-7602",
+   "data": "2026-12-10",
+   "registrado_em": "2026-12-10",
+   "nota": ""
+  }
+ ]
+}

@@ -1,12 +1,12 @@
 {
  "dou": {
-  "erro": "",
-  "lidos": 5293,
+  "erro": "Falha ao baixar https://www.in.gov.br/leiturajornal?data=09-12-2026&secao=do1: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "falhou_em": "2026-12-10T10:57Z",
+  "lidos": 0,
   "nome": "Diário Oficial da União (seções 1 e 3)",
-  "ok": true,
+  "ok": false,
   "relevantes": 0,
-  "ultima_ok": "2026-12-10T00:13Z",
-  "via": "INLABS"
+  "ultima_ok": "2026-12-10T00:13Z"
  },
  "fcc": {
   "erro": "",
@@ -14,7 +14,7 @@
   "nome": "Fundação Carlos Chagas (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-10T00:13Z"
+  "ultima_ok": "2026-12-10T10:57Z"
  },
  "fgv": {
   "erro": "",
@@ -22,7 +22,7 @@
   "nome": "FGV Conhecimento (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-10T00:13Z"
+  "ultima_ok": "2026-12-10T10:57Z"
  },
  "ibgp": {
   "erro": "",
@@ -30,6 +30,6 @@
   "nome": "IBGP (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-10T00:13Z"
+  "ultima_ok": "2026-12-10T10:57Z"
  }
 }

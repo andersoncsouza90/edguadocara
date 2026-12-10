@@ -1,0 +1,73 @@
+{
+ "id": "PREF-SANTANA-DA-BOA-VISTA-RS-2026",
+ "orgao": "Prefeitura de Santana da Boa Vista/RS",
+ "sigla": "PREF-SANTANA-DA-BOA-VISTA-RS",
+ "area": "controle",
+ "esfera": "municipal",
+ "uf": "RS",
+ "cargos": [
+  "Analista de controle interno"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  297541
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-10",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-da-boa-vista-rs-abre-concurso-com-salarios-de-ate-15442",
+   "data": "2026-12-10",
+   "registrado_em": "2026-12-10",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-10",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-da-boa-vista-rs-abre-concurso-com-salarios-de-ate-15442",
+   "data": "2026-12-10",
+   "registrado_em": "2026-12-10",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 46 cargos (25 vagas até R$ 15.442,63 no total); cargos da área: Analista de controle interno",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-da-boa-vista-rs-abre-concurso-com-salarios-de-ate-15442",
+   "data": "2026-12-10",
+   "registrado_em": "2026-12-10",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-da-boa-vista-rs-abre-concurso-com-salarios-de-ate-15442",
+   "data": "2026-12-10",
+   "registrado_em": "2026-12-10",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Analista de Controle Interno",
+    "vagas": 0,
+    "cr": true
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-da-boa-vista-rs-abre-concurso-com-salarios-de-ate-15442",
+   "data": "2026-12-10",
+   "registrado_em": "2026-12-10",
+   "nota": ""
+  }
+ ]
+}
