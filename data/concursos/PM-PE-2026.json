@@ -148,6 +148,16 @@
    "data": "2026-12-02",
    "registrado_em": "2026-12-02",
    "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Instituto AOCP publica em 04/12/2026 o edital de deferimento das inscrições para Soldado e 2º Tenente (Concurso 001/2026 PMPE)",
+   "fonte_tipo": "oficial",
+   "veiculo": "Instituto AOCP (site da banca)",
+   "url": "https://www.institutoaocp.org.br/concursos/714",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-10",
+   "nota": "Trecho do buscador; deferimento indica inscrições de Soldado/2º Ten encerradas; PCI marca 'Reaberto' até 10/12 (possível reabertura parcial)"
   }
  ]
 }
