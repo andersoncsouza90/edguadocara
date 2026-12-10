@@ -166,6 +166,16 @@
   },
   {
    "campo": "nota",
+   "valor": "Edital nº 6 – CGU – AFFC (01/12/2026) divulga locais das provas objetiva e discursiva de 13/12/2026",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/FDEEFB41D8ACD48AB369A9915EA1A48C67389EC91427E98F6F264E19B1F63FB9.pdf",
+   "data": "2026-12-01",
+   "registrado_em": "2026-12-10",
+   "nota": "Trecho do buscador; PDF não aberto (cdn.cebraspe bloqueado na sessão)"
+  },
+  {
+   "campo": "nota",
    "valor": "Edital CGU nº 6/2026 (DOU 02/12/2026) divulga os locais de aplicação das provas objetiva e discursiva de 13/12/2026",
    "fonte_tipo": "oficial",
    "veiculo": "DOU",
