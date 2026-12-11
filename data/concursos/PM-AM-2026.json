@@ -1,0 +1,32 @@
+{
+ "id": "PM-AM-2026",
+ "orgao": "Polícia Militar do Amazonas",
+ "sigla": "PM-AM",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "AM",
+ "cargos": [
+  "Soldado PM",
+  "Aluno Oficial PM"
+ ],
+ "aliases": [],
+ "banca_anterior": {
+  "nome": "FGV",
+  "ano": 2021,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-am-edital-previsto-para-2027",
+   "data": "2026-08-31",
+   "registrado_em": "2026-12-11",
+   "nota": "Governador anunciou perspectiva de concurso em 2027, sem vagas nem autorização; cargos seguem o edital anterior, a confirmar"
+  }
+ ]
+}

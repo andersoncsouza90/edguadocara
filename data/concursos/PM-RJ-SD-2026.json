@@ -1,0 +1,31 @@
+{
+ "id": "PM-RJ-SD-2026",
+ "orgao": "Polícia Militar do Estado do Rio de Janeiro (Soldado)",
+ "sigla": "PM-RJ",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "RJ",
+ "cargos": [
+  "Soldado PM"
+ ],
+ "aliases": [],
+ "banca_anterior": {
+  "nome": "FGV",
+  "ano": 2023,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pmerj-soldado-decisao-do-governo",
+   "data": "2026-10-30",
+   "registrado_em": "2026-12-11",
+   "nota": "Cerca de 2 mil vagas previstas; anúncio do governador em 09/02/2026 sem ato publicado; autorização formal depende do próximo governo; banca a definir"
+  }
+ ]
+}

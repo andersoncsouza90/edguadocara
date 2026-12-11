@@ -1,0 +1,27 @@
+{
+ "id": "PM-MG-SD-2026",
+ "orgao": "Polícia Militar de Minas Gerais (Soldado)",
+ "sigla": "PM-MG",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "MG",
+ "cargos": [
+  "Soldado PM"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-mg-ate-o-inicio-de-2027",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-11",
+   "nota": "Data da verificação. Governador Mateus Simões prometeu concurso de soldado em 2026 ou início de 2027, sem vagas oficiais; separado do CFO (PM-MG-2026)"
+  }
+ ]
+}

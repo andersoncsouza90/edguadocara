@@ -152,6 +152,16 @@
    "data": "2026-12-03",
    "registrado_em": "2026-12-09",
    "nota": "Fontes divergem no número dos decretos (11.981/11.982 x 17.462-P/17.463-P)"
+  },
+  {
+   "campo": "nota",
+   "valor": "Decreto no DOE-AC de 03/12/2026 cria comissão da Sead para coordenar o concurso da PMAC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "A Gazeta do Acre",
+   "url": "https://agazetadoacre.com/2026/12/noticias/geral/comissao-responsavel-por-coordenar-concurso-publico-da-policia-militar-do-acre-e-formada/",
+   "data": "2026-12-03",
+   "registrado_em": "2026-12-11",
+   "nota": "Lido só no trecho do buscador; Idecan já contratado, não muda a fase"
   }
  ]
 }

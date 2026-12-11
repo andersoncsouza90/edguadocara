@@ -26,6 +26,26 @@
    "nota": "Data diverge entre 25/11 (citada no edital) e 26/11 (portal); lido só no trecho do buscador."
   },
   {
+   "campo": "banca",
+   "valor": "PMPB (organização própria)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-pb-cfo-2027",
+   "data": "2026-11-27",
+   "registrado_em": "2026-12-11",
+   "nota": "Edital nº 001/2026 CFO PM-2027 (DOE-PB 27/11): concurso organizado pela própria corporação, 1ª fase com nota do Enem 2026"
+  },
+  {
+   "campo": "banca",
+   "valor": "PMPB (organização própria)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Próximos Concursos",
+   "url": "https://www.proximosconcursos.com/concurso-pm-pb-2027-edital-publicado-com-30-vagas-para-oficiais-e-salarios-de-ate-r-87-mil/",
+   "data": "2026-11-27",
+   "registrado_em": "2026-12-11",
+   "nota": "Edital do CFO 2027 com 30 vagas e organização própria; lido só no trecho do buscador"
+  },
+  {
    "campo": "status",
    "valor": "edital_publicado",
    "fonte_tipo": "imprensa",
@@ -44,6 +64,20 @@
    "data": "2026-11-27",
    "registrado_em": "2026-11-30",
    "nota": "Edital publicado com 30 vagas para oficiais e até R$ 8,7 mil; inscrições de 4 a 23/12, taxa R$ 120 (lido no trecho do buscador)."
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Oficial do quadro de oficiais do estado-maior",
+    "vagas": 30,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-pb-cfo-2027",
+   "data": "2026-11-27",
+   "registrado_em": "2026-12-11",
+   "nota": ""
   },
   {
    "campo": "inscricoes_fim",
