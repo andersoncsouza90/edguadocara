@@ -40,6 +40,16 @@
    "nota": ""
   },
   {
+   "campo": "nota",
+   "valor": "Prova objetiva prevista para 13/12/2026 (Edital nº 02/2026, IBGP)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-de-sao-joao-del-rei-mg-abre-concurso-com-54-vagas-para-diferentes-areas",
+   "data": "2026-08-14",
+   "registrado_em": "2026-12-11",
+   "nota": "Matéria de 14/08/2026: data prevista de aplicação das provas 13/12/2026; sem retificação localizada"
+  },
+  {
    "campo": "salario_max",
    "valor": 7343.42,
    "fonte_tipo": "imprensa",
