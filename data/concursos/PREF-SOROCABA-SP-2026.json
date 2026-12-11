@@ -1,0 +1,73 @@
+{
+ "id": "PREF-SOROCABA-SP-2026",
+ "orgao": "Prefeitura de Sorocaba/SP",
+ "sigla": "PREF-SOROCABA-SP",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "SP",
+ "cargos": [
+  "Auditor Fiscal de Tributos Municipais"
+ ],
+ "aliases": [
+  "ISS-SOROCABA-2026"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "FCC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Nova Concursos",
+   "url": "https://www.novaconcursos.com.br/portal/noticias/concurso-sorocaba-sp-banca-definida/",
+   "data": "2026-10-26",
+   "registrado_em": "2026-12-11",
+   "nota": "FCC definida após homologação em 26/10/2026"
+  },
+  {
+   "campo": "banca",
+   "valor": "FCC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-prefeitura-de-sorocaba-sp-novo-edital-tera-37-vagas-de-niveis-medio-e-superior-146247",
+   "data": "2026-10-26",
+   "registrado_em": "2026-12-11",
+   "nota": "FCC organiza o novo edital"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_definida",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Nova Concursos",
+   "url": "https://www.novaconcursos.com.br/portal/noticias/concurso-sorocaba-sp-banca-definida/",
+   "data": "2026-10-26",
+   "registrado_em": "2026-12-11",
+   "nota": "FCC escolhida (homologação em 26/10/2026) para novo edital de 37 vagas; lido só no trecho do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_definida",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-prefeitura-de-sorocaba-sp-novo-edital-tera-37-vagas-de-niveis-medio-e-superior-146247",
+   "data": "2026-10-26",
+   "registrado_em": "2026-12-11",
+   "nota": "Novo edital terá 37 vagas de níveis médio e superior, organizado pela FCC; lido só no trecho do buscador"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal de Tributos Municipais",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Próximos Concursos",
+   "url": "https://www.proximosconcursos.com/concurso-iss-sorocaba-2026-fcc-e-a-banca-para-auditor-fiscal-veja-o-que-estudar-antes-do-edital/",
+   "data": "2026-10-26",
+   "registrado_em": "2026-12-11",
+   "nota": ""
+  }
+ ]
+}

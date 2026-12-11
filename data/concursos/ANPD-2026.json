@@ -278,6 +278,16 @@
    "data": "2026-12-09",
    "registrado_em": "2026-12-09",
    "nota": "Divergência de previsão de edital; data da verificação (página não aberta, só o resumo da busca)"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Provas da 1ª fase previstas para 18/04/2027",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-anpd-2027-cebraspe-banca/",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-11",
+   "nota": "Data da verificação; lido só no trecho do buscador. Previsão do veículo (Monster Concursos repete 18/04/2027); edital ainda não publicado"
   }
  ]
 }

@@ -1,0 +1,29 @@
+{
+ "id": "PREF-JUIZ-DE-FORA-MG-2026",
+ "orgao": "Prefeitura de Juiz de Fora/MG – Secretaria da Fazenda",
+ "sigla": "PREF-JUIZ-DE-FORA-MG",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "MG",
+ "cargos": [
+  "Auditor Fiscal"
+ ],
+ "aliases": [
+  "ISS-JUIZ-DE-FORA-2026"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-iss-juiz-de-fora",
+   "data": "2026-03-05",
+   "registrado_em": "2026-12-11",
+   "nota": "Portaria nº 137-SF/2026 (comissão) citada pelo blog; lido só no trecho do buscador, datas inconsistentes (prazo de 90 dias a partir de 02/02); sem banca nem vagas"
+  }
+ ]
+}
