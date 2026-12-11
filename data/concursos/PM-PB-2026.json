@@ -128,6 +128,20 @@
    "data": "2026-11-28",
    "registrado_em": "2026-11-28",
    "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Oficial do Quadro de Oficiais do Estado-Maior",
+    "vagas": 30,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/pmpb-pb-abre-concurso-publico-para-o-quadro-de-oficiais-com-30-vagas",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-11",
+   "nota": ""
   }
  ]
 }
