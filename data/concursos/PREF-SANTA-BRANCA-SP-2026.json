@@ -68,6 +68,26 @@
    "data": "2026-11-16",
    "registrado_em": "2026-11-16",
    "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-12-14",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-branca-sp-abre-concurso-publico-com-salarios-de-ate-6892",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-11",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 15 cargos (6 vagas até R$ 6.892,33 no total); cargos da área: Fiscal tributário",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-branca-sp-abre-concurso-publico-com-salarios-de-ate-6892",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-11",
+   "nota": ""
   }
  ]
 }

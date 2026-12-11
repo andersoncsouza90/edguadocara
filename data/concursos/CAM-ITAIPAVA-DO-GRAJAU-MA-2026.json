@@ -1,0 +1,63 @@
+{
+ "id": "CAM-ITAIPAVA-DO-GRAJAU-MA-2026",
+ "orgao": "Câmara Municipal de Itaipava do Grajaú/MA",
+ "sigla": "CAM-ITAIPAVA-DO-GRAJAU-MA",
+ "area": "controle",
+ "esfera": "municipal",
+ "uf": "MA",
+ "cargos": [
+  "Controlador"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  297611
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-04",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-itaipava-do-grajau-ma-anuncia-concurso-com-salarios-de-ate-5495",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-11",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-11",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-itaipava-do-grajau-ma-anuncia-concurso-com-salarios-de-ate-5495",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-11",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-itaipava-do-grajau-ma-anuncia-concurso-com-salarios-de-ate-5495",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-11",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Controlador",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-itaipava-do-grajau-ma-anuncia-concurso-com-salarios-de-ate-5495",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-11",
+   "nota": ""
+  }
+ ]
+}
