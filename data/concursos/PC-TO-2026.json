@@ -236,6 +236,16 @@
    "data": "2026-12-07",
    "registrado_em": "2026-12-07",
    "nota": "Data da verificação; lido pelo resultado de busca (host bloqueado na sessão). Diverge da previsão do governador (até 04/12/2026); fase segue Banca contratada"
+  },
+  {
+   "campo": "nota",
+   "valor": "Prazo de 04/12 para o edital passou sem publicação; blog cita comunicado da Secom-TO com prazo de até 30 dias após o contrato (por volta de 16/12/2026). Fonte única, diverge da previsão de 2027 da Estratégia.",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Irmãos Polícia",
+   "url": "https://www.irmaospolicia.com.br/blog/pcto/pcto-quando-sai-o-edital-prazo-18-ou-30-dias",
+   "data": "2026-12-07",
+   "registrado_em": "2026-12-12",
+   "nota": ""
   }
  ]
 }

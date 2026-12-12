@@ -35,6 +35,66 @@
    "nota": "645 vagas (600 Soldado + 45 Oficial), edital no início de 2027; lido só no trecho do buscador, data aproximada (ago/2026)"
   },
   {
+   "campo": "banca_cotada",
+   "valor": "AOCP",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-pm-rr/amp/",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": "Data da verificação. Gran: PM-RR informou que AOCP, Cebraspe, Idecan, Verbena e UERR apresentaram proposta para o concurso de Soldado; banca não escolhida."
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "AOCP",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-pm-rr/",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": "Data da verificação. Estratégia: banca do Soldado em definição; AOCP, Cebraspe, Idecan e Verbena citadas como cotadas."
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "Cebraspe",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-pm-rr/amp/",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": "Data da verificação. Gran: PM-RR informou que AOCP, Cebraspe, Idecan, Verbena e UERR apresentaram proposta para o concurso de Soldado; banca não escolhida."
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "Cebraspe",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-pm-rr/",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": "Data da verificação. Estratégia: banca do Soldado em definição; AOCP, Cebraspe, Idecan e Verbena citadas como cotadas."
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "Idecan",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-pm-rr/amp/",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": "Data da verificação. Gran: PM-RR informou que AOCP, Cebraspe, Idecan, Verbena e UERR apresentaram proposta para o concurso de Soldado; banca não escolhida."
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "Idecan",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-pm-rr/",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": "Data da verificação. Estratégia: banca do Soldado em definição; AOCP, Cebraspe, Idecan e Verbena citadas como cotadas."
+  },
+  {
    "campo": "nota",
    "valor": "Banca de Soldado ainda sem escolha: processo na análise de impacto financeiro (Seplan), depois a PM abre licitação; imprensa fala em 645 vagas (600 Sd + 45 Of) e edital em fev/2027",
    "fonte_tipo": "imprensa",
@@ -43,6 +103,26 @@
    "data": "2026-12-12",
    "registrado_em": "2026-12-12",
    "nota": "Data da verificação. UERR citada para Oficial pode ser do processo de 2024; não muda fase nem banca"
+  },
+  {
+   "campo": "nota",
+   "valor": "UERR citada pela imprensa como banca do concurso de Oficial Combatente (escolha publicada no PNCP, segundo o Gran); vagas de Oficial divergem: 45 + CR (JC/Estratégia) x 120 (Gran).",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/?p=79938096",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "banca_em_definicao",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-pm-rr/amp/",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": "Data da verificação. Gran: cinco instituições apresentaram proposta (cotação) para o concurso de Soldado; fonte única até ato oficial."
   }
  ]
 }

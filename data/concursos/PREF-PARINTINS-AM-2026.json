@@ -1,0 +1,47 @@
+{
+ "id": "PREF-PARINTINS-AM-2026",
+ "orgao": "Prefeitura de Parintins/AM",
+ "sigla": "PREF-PARINTINS-AM",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "AM",
+ "cargos": [
+  "Fiscal de Tributos Municipais"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca_cotada",
+   "valor": "FGV",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Próximos Concursos",
+   "url": "https://www.proximosconcursos.com/concurso-prefeitura-de-parintins-fgv-definida-e-mais-de-300-vagas-previstas/",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": "Data da verificação. Diz que a FGV foi escolhida para concurso com 328 vagas em 59 cargos (processo licitatório); próximo passo seria a contratação oficial."
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "FGV",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-iss-parintins/",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": "Data da verificação. Prefeito anunciou a FGV como organizadora; sem edital e sem vagas definidas para o cargo fiscal. Magistrar diz que o contrato já foi assinado, Próximos Concursos diz que não; banca mantida como cotada até ato oficial."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_em_definicao",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Próximos Concursos",
+   "url": "https://www.proximosconcursos.com/concurso-prefeitura-de-parintins-fgv-definida-e-mais-de-300-vagas-previstas/",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": "Data da verificação. Contratação da FGV em andamento segundo o veículo; fontes divergem se o contrato já foi assinado."
+  }
+ ]
+}
