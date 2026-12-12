@@ -117,6 +117,16 @@
    "data": "2026-11-11",
    "registrado_em": "2026-11-11",
    "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-07",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-13881",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": ""
   }
  ]
 }

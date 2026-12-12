@@ -1,0 +1,73 @@
+{
+ "id": "CAM-TABOAO-DA-SERRA-SP-2026",
+ "orgao": "Câmara Municipal de Taboão da Serra/SP",
+ "sigla": "CAM-TABOAO-DA-SERRA-SP",
+ "area": "controle",
+ "esfera": "municipal",
+ "uf": "SP",
+ "cargos": [
+  "Controlador interno"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  297750
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Instituto Avança SP",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-taboao-da-serra-sp-abre-concurso-publico-com-salarios-de-ate-10882",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI: inscrições de 11/12/2026 a 11/01/2027 pelo site www.avancasp.org.br"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-11",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-taboao-da-serra-sp-abre-concurso-publico-com-salarios-de-ate-10882",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-11",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-taboao-da-serra-sp-abre-concurso-publico-com-salarios-de-ate-10882",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-taboao-da-serra-sp-abre-concurso-publico-com-salarios-de-ate-10882",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Controlador Interno",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-taboao-da-serra-sp-abre-concurso-publico-com-salarios-de-ate-10882",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": ""
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "PREF-NOVA-MAMORE-E-CAMARA-DE-NOVA-MAMORE-RO-2026",
+ "orgao": "Prefeitura de Nova Mamoré e Câmara de Nova Mamoré/RO",
+ "sigla": "PREF-NOVA-MAMORE-E-CAMARA-DE-NOVA-MAMORE-RO",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "RO",
+ "cargos": [
+  "Auditor fiscal de tributos",
+  "Controlador interno",
+  "Técnico em controle interno"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  297725
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "IBGP",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-nova-mamore-ro-abrem-concurso-publico-unificado-com-87-vagas",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI: inscrições exclusivamente pelo site www.ibgpconcursos.com.br, de 14/12/2026 a 15/01/2027"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-15",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-nova-mamore-ro-abrem-concurso-publico-unificado-com-87-vagas",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-14",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-nova-mamore-ro-abrem-concurso-publico-unificado-com-87-vagas",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-nova-mamore-ro-abrem-concurso-publico-unificado-com-87-vagas",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal de Tributos",
+    "vagas": 0,
+    "cr": true
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-nova-mamore-ro-abrem-concurso-publico-unificado-com-87-vagas",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": "sem número na lista da notícia: cadastro de reserva"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Controlador Interno",
+    "vagas": 0,
+    "cr": true
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-nova-mamore-ro-abrem-concurso-publico-unificado-com-87-vagas",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": "sem número na lista da notícia: cadastro de reserva"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Técnico em Controle Interno",
+    "vagas": 0,
+    "cr": true
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-nova-mamore-ro-abrem-concurso-publico-unificado-com-87-vagas",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": "sem número na lista da notícia: cadastro de reserva"
+  }
+ ]
+}
