@@ -16,6 +16,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "Itame",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-campo-limpo-de-goias-go-anunciam-concurso-publico-com-diversas-vagas",
+   "data": "2026-11-12",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica o Itame como organizador"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-21",
    "fonte_tipo": "agregador",

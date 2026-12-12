@@ -17,6 +17,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "AB Concursos Públicos",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-passa-quatro-mg-abre-concurso-publico-com-101-vagas-e-salarios-de-ate-16524",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica a AB Concursos Públicos como organizadora"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-03-08",
    "fonte_tipo": "agregador",

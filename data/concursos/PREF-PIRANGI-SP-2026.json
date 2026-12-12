@@ -16,6 +16,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "GL Consultoria",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pirangi-sp-abre-concurso-com-22-vagas-e-salarios-de-ate-8623",
+   "data": "2026-12-05",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica a GL Consultoria como organizadora"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-04",
    "fonte_tipo": "agregador",

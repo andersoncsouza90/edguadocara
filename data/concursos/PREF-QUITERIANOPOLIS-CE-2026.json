@@ -17,6 +17,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "Universidade Patativa",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-quiterianopolis-ce-abre-concurso-publico-para-diversos-cargos",
+   "data": "2026-12-10",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica a Universidade Patativa como organizadora"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-10",
    "fonte_tipo": "agregador",

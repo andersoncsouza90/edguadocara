@@ -56,6 +56,16 @@
    "nota": ""
   },
   {
+   "campo": "banca",
+   "valor": "Cotec/Fadenor",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luislandia-mg-abre-concurso-publico-com-vagas-em-diversas-areas",
+   "data": "2026-11-10",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica a Cotec/Fadenor como organizadora"
+  },
+  {
    "campo": "vagas_cargo",
    "valor": {
     "cargo": "Agente Fiscal de Tributos Municipais",

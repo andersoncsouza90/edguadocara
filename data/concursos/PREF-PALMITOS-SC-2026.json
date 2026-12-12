@@ -16,6 +16,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "Instituto Select",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmitos-sc-abre-processo-seletivo-com-salarios-de-ate-26258",
+   "data": "2026-11-23",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica a Instituto Select como organizadora"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2026-12-12",
    "fonte_tipo": "agregador",

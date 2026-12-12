@@ -16,6 +16,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "Univali",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tijucas-sc-abre-concursos-publicos-com-salarios-de-ate-9941",
+   "data": "2026-11-19",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica a Univali como organizadora"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-05",
    "fonte_tipo": "agregador",

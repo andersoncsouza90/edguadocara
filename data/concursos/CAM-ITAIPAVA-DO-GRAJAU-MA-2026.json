@@ -16,6 +16,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "Funatec",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-itaipava-do-grajau-ma-anuncia-concurso-com-salarios-de-ate-5495",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica a Funatec como organizadora"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-04",
    "fonte_tipo": "agregador",

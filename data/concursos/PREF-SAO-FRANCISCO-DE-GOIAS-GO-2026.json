@@ -17,6 +17,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "Versátil Soluções",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-de-sao-francisco-de-goias-abre-concurso-com-86-vagas",
+   "data": "2026-11-03",
+   "registrado_em": "2026-12-12",
+   "nota": "Folha Dirigida informa organização da banca Versátil Soluções; edital 001/2026; fonte única"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-07",
    "fonte_tipo": "agregador",

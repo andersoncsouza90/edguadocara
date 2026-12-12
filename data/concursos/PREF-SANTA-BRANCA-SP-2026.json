@@ -16,6 +16,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "INDEC",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-branca-sp-abre-concurso-publico-com-salarios-de-ate-6892",
+   "data": "2026-11-10",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica o INDEC como organizador"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2026-12-10",
    "fonte_tipo": "agregador",

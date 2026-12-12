@@ -17,6 +17,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "IGEDUC",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jucurutu-rn-abre-concurso-com-144-vagas-e-salarios-de-ate-4867",
+   "data": "2026-12-10",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica o IGEDUC como organizador"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-07",
    "fonte_tipo": "agregador",

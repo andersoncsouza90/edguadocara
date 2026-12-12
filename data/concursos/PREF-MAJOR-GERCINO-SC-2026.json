@@ -17,6 +17,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "FURB",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-major-gercino-sc-abre-concurso-publico-com-salarios-de-ate-5000",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica a FURB como organizadora"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-07",
    "fonte_tipo": "agregador",

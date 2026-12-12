@@ -18,6 +18,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "Unioeste",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-saudades-sc-abre-concurso-com-salarios-iniciais-de-ate-7414",
+   "data": "2026-12-09",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica a Unioeste como organizadora"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-12",
    "fonte_tipo": "agregador",

@@ -16,6 +16,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "IGECS",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aluminio-sp-abre-processo-seletivo-para-formacao-de-cadastro-reserva",
+   "data": "2026-12-02",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica o IGECS como organizador"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-05",
    "fonte_tipo": "agregador",

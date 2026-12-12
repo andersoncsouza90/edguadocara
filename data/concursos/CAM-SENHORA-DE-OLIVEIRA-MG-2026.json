@@ -16,6 +16,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "Ribeiro Amaral",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-senhora-de-oliveira-mg-abre-concurso-para-diversos-cargos",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica a Ribeiro Amaral como organizadora"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2026-12-28",
    "fonte_tipo": "agregador",

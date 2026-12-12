@@ -138,6 +138,16 @@
    "data": "2026-12-10",
    "registrado_em": "2026-12-10",
    "nota": ""
+  },
+  {
+   "campo": "banca",
+   "valor": "IDESG",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-muqui-es-retoma-concurso-publico-para-cargos-de-todos-os-niveis",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI (retomada do concurso) indica o IDESG como organizador; data da verificação"
   }
  ]
 }

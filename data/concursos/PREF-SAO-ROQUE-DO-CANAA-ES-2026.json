@@ -57,6 +57,16 @@
    "nota": ""
   },
   {
+   "campo": "banca",
+   "valor": "IDESG",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-roque-do-canaa-es-abre-concurso-publico-com-salarios-de-ate-6723",
+   "data": "2026-11-12",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica o IDESG como organizador"
+  },
+  {
    "campo": "vagas_cargo",
    "valor": {
     "cargo": "Analista Tributário",

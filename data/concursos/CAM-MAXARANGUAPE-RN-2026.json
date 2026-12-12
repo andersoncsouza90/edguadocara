@@ -16,6 +16,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "FACET Concursos",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-maxaranguape-rn-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior",
+   "data": "2026-11-27",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica a FACET Concursos como organizadora"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2026-12-26",
    "fonte_tipo": "agregador",

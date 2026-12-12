@@ -46,6 +46,16 @@
    "nota": ""
   },
   {
+   "campo": "banca",
+   "valor": "IBGP",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-lajinha-mg-abre-concurso-publico-para-o-cargo-de-controlador-interno",
+   "data": "2026-11-10",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica o IBGP como organizador"
+  },
+  {
    "campo": "vagas_cargo",
    "valor": {
     "cargo": "Controlador Interno",

@@ -46,6 +46,16 @@
    "nota": ""
   },
   {
+   "campo": "banca",
+   "valor": "IBGP",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-novo-sao-joaquim-mt-abre-concurso-com-salarios-de-ate-11979",
+   "data": "2026-11-10",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica o IBGP como organizador"
+  },
+  {
    "campo": "vagas_cargo",
    "valor": {
     "cargo": "Controlador Interno",

@@ -46,6 +46,16 @@
    "nota": ""
   },
   {
+   "campo": "banca",
+   "valor": "EducaPB",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-baia-da-traicao-pb-abre-concurso-publico-com-vagas-em-diversos-cargos",
+   "data": "2026-11-12",
+   "registrado_em": "2026-12-12",
+   "nota": "Notícia do PCI sobre o edital indica a EducaPB como organizadora"
+  },
+  {
    "campo": "vagas_cargo",
    "valor": {
     "cargo": "Fiscal de Tributos",
