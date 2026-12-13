@@ -42,6 +42,26 @@
    "data": "2026-12-12",
    "registrado_em": "2026-12-12",
    "nota": "Data da verificação. Contratação da FGV em andamento segundo o veículo; fontes divergem se o contrato já foi assinado."
+  },
+  {
+   "campo": "banca",
+   "valor": "FGV",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Cursos do Portal",
+   "url": "https://cursosdoportal.com.br/noticias/concurso-prefeitura-de-parintins-am-fgv-e-definida-como-banca-e-edital-com-328-vagas-avanca-para-publicacao",
+   "data": "2026-12-13",
+   "registrado_em": "2026-12-13",
+   "nota": "Data da verificação. FGV definida segundo a matéria, sem ato oficial. Sem vagas confirmadas para Fiscal de Tributos Municipais."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_definida",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Cursos do Portal",
+   "url": "https://cursosdoportal.com.br/noticias/concurso-prefeitura-de-parintins-am-fgv-e-definida-como-banca-e-edital-com-328-vagas-avanca-para-publicacao",
+   "data": "2026-12-13",
+   "registrado_em": "2026-12-13",
+   "nota": "Data da verificação. Matéria diz que a FGV foi definida como banca (328 vagas em 59 cargos) após anúncio do prefeito. Fontes divergem sobre a assinatura do contrato e não há ato oficial; fica como sinal. Lido só no trecho do buscador."
   }
  ]
 }

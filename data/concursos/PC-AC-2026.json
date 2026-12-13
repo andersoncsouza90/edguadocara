@@ -95,6 +95,16 @@
    "data": "2026-11-12",
    "registrado_em": "2026-11-12",
    "nota": "Data da verificação. Inscrições de 11/11 a 14/12/2026 exclusivamente pelo site do Idecan"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-14",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-salarios-de-ate-19505",
+   "data": "2026-12-13",
+   "registrado_em": "2026-12-13",
+   "nota": ""
   }
  ]
 }

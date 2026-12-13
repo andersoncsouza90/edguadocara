@@ -26,6 +26,26 @@
    "nota": "Página da Vunesp do concurso Aluno-Soldado PM (Edital DP-4/321/26, DOESP nº 211 de 05/11/2026) confirma a Vunesp como organizadora"
   },
   {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-11-09",
+   "fonte_tipo": "oficial",
+   "veiculo": "Vunesp (site da banca)",
+   "url": "https://www.vunesp.com.br/PMES2603",
+   "data": "2026-11-05",
+   "registrado_em": "2026-12-13",
+   "nota": "Edital DP-4/321/26 (DOESP nº 211 de 05/11/2026)."
+  },
+  {
+   "campo": "salario_max",
+   "valor": 5482.51,
+   "fonte_tipo": "oficial",
+   "veiculo": "Vunesp (site da banca)",
+   "url": "https://www.vunesp.com.br/PMES2603",
+   "data": "2026-11-05",
+   "registrado_em": "2026-12-13",
+   "nota": "Remuneração básica inicial de Aluno-Soldado PM."
+  },
+  {
    "campo": "status",
    "valor": "edital_publicado",
    "fonte_tipo": "oficial",
@@ -104,6 +124,16 @@
    "data": "2026-11-09",
    "registrado_em": "2026-11-17",
    "nota": "Edital de Soldado PM 2ª classe com 2 mil vagas organizado pela Vunesp"
+  },
+  {
+   "campo": "nota",
+   "valor": "Comunicado DP-34/321/26 (DOESP nº 226 de 27/11/2026): reserva de 5% das vagas para PcD e novo prazo para pedidos de isenção e redução de taxa.",
+   "fonte_tipo": "oficial",
+   "veiculo": "Vunesp (site da banca)",
+   "url": "https://www.vunesp.com.br/PMES2603",
+   "data": "2026-11-27",
+   "registrado_em": "2026-12-13",
+   "nota": ""
   },
   {
    "campo": "inscricoes_fim",

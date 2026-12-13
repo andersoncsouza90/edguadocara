@@ -68,6 +68,16 @@
    "data": "2026-10-26",
    "registrado_em": "2026-12-11",
    "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Prof. Bruno Bezerra",
+   "url": "https://profbrunobezerra.com.br/concursos-fiscais/",
+   "data": "2026-11-09",
+   "registrado_em": "2026-12-13",
+   "nota": "Blog diz que o extrato do contrato com a FCC saiu em 09/11/2026. Outras fontes ainda tratam a assinatura como pendente (homologação de 26/10 no PNCP não comprova contrato); fica como sinal até extrato oficial. Lido só no trecho do buscador."
   }
  ]
 }
