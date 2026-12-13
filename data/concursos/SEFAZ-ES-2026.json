@@ -1,0 +1,32 @@
+{
+ "id": "SEFAZ-ES-2026",
+ "orgao": "Secretaria da Fazenda do Espírito Santo",
+ "sigla": "SEFAZ-ES",
+ "area": "fiscal",
+ "esfera": "estadual",
+ "uf": "ES",
+ "cargos": [
+  "Auditor Fiscal da Receita Estadual",
+  "Consultor do Tesouro Estadual"
+ ],
+ "aliases": [],
+ "banca_anterior": {
+  "nome": "FGV",
+  "ano": 2021,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-es-2026-previsao-loa",
+   "data": "2025-10-06",
+   "registrado_em": "2026-12-13",
+   "nota": "Ofício interno da Sefaz-ES para subsidiar o PLOA 2026 prevê 40 vagas imediatas de Auditor Fiscal e cadastro de reserva para Consultor do Tesouro; sem autorização nem banca."
+  }
+ ]
+}
