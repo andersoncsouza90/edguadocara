@@ -370,6 +370,16 @@
   },
   {
    "campo": "nota",
+   "valor": "FGV confirma que o edital sai ainda em dezembro/2026, sem dia definido",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Diário do Pará",
+   "url": "https://diariodopara.com.br/concursos-e-empregos/concurso-da-receita-federal-edital-com-146-vagas-e-salarios-de-r-24-mil-sai-este-mes-fgv-confirma-publicacao/",
+   "data": "2026-12-03",
+   "registrado_em": "2026-12-14",
+   "nota": "Segundo veículo para a declaração da coordenadora da FGV Conhecimento (03/12), já registrada via TV Sim Brasil"
+  },
+  {
+   "campo": "nota",
    "valor": "RFB substituiu o conteúdo programático provisório de Auditor-Fiscal por versão retificada; edital previsto para dezembro/2026",
    "fonte_tipo": "imprensa",
    "veiculo": "JC Concursos",

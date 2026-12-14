@@ -229,6 +229,16 @@
    "nota": "Gran prevê edital este mês após a Dispensa nº 027/2026 com a Cesgranrio; data da verificação (data da matéria não visível); assinatura do contrato segue divergente"
   },
   {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-sefaz-ba-ratificado-contrato-com-banca-para-187-vagas-edital-iminente-147098",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-14",
+   "nota": "Resumo do Contrato nº 085/2026 (SEI 009.15718.2026.0053672-85) com a Cesgranrio, assinado em 11/12 e extrato divulgado em 12/12/2026, vigência de 12 meses; outras fontes (7Fontes, Gran) davam a assinatura em 27/11 — data diverge, extrato no DOE-BA ainda não localizado"
+  },
+  {
    "campo": "nota",
    "valor": "Gran e Estratégia publicaram que a Cesgranrio foi contratada e que o edital é iminente; o número e a data do contrato divergem (7Fontes: assinado em 27/11; busca cita 'contrato nº 085/2026 de 11/12' sem veículo identificável). Extrato no DOE-BA não localizado; fase segue como sinal até ato oficial.",
    "fonte_tipo": "imprensa",

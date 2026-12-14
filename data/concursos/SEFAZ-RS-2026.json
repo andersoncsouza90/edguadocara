@@ -62,6 +62,16 @@
   },
   {
    "campo": "nota",
+   "valor": "Contrato nº 26/04/031 com a FCC: valor inicial de R$ 1.902.785,00 (até 15 mil candidatos), vigência de 36 meses (11/11/2026 a 11/11/2029); extrato publicado em 11/11/2026",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/?p=79981264",
+   "data": "2026-11-09",
+   "registrado_em": "2026-12-14",
+   "nota": "Detalhes do contrato já registrado; não muda fase (FCC assinou em 05/11, Sefaz em 09/11, extrato em 11/11)"
+  },
+  {
+   "campo": "nota",
    "valor": "Contrato nº 26/04/031 com a FCC: assinado pela FCC em 05/11/2026 e pela Sefaz-RS em 09/11/2026; Autorização de Início de Serviços em 10/11/2026; vigência de 36 meses",
    "fonte_tipo": "imprensa",
    "veiculo": "Direção Concursos",

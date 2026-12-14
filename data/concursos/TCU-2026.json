@@ -28,6 +28,16 @@
   },
   {
    "campo": "nota",
+   "valor": "PLOA 2027 prevê 43 provimentos para o TCU (técnico e auditor)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Nova Concursos",
+   "url": "https://www.novaconcursos.com.br/portal/noticias/concurso-tcu-ploa-2027-preve-43-vagas/",
+   "data": "2026-09-22",
+   "registrado_em": "2026-12-14",
+   "nota": "Segundo veículo para a nota do PLOA já registrada via Folha Dirigida; parte dos provimentos pode ser para nomeações de concursos anteriores"
+  },
+  {
+   "campo": "nota",
    "valor": "TCU avalia concurso exclusivo para mulheres, dependente de autorização legislativa",
    "fonte_tipo": "imprensa",
    "veiculo": "Folha Dirigida/Qconcursos",

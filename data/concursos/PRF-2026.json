@@ -20,6 +20,26 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "nota",
+   "valor": "Justiça Federal (3ª Vara Federal/SE) revogou as tutelas que prorrogavam a validade do concurso PRF 2021 até 21/12/2026 (Edital nº 119/2026), com base no julgamento do STF no RE 1.582.415; o novo certame segue sem autorização",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-prf-2026-prorrogacao-da-validade-revogada",
+   "data": "2026-08-26",
+   "registrado_em": "2026-12-14",
+   "nota": "Notícia sobre o concurso anterior (2021), não muda a fase; data = publicação da notícia"
+  },
+  {
+   "campo": "nota",
+   "valor": "Justiça revogou a prorrogação da validade do concurso PRF 2021; fim da validade não gera autorização automática do novo concurso",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://direcaoconcursos.com.br/noticias/concurso-prf-justica-revoga-prorrogacao-validade",
+   "data": "2026-08-26",
+   "registrado_em": "2026-12-14",
+   "nota": "Concurso anterior (2021); mesmo fato da Folha Dirigida; data segundo resultado de busca"
+  },
+  {
    "campo": "status",
    "valor": "solicitado",
    "fonte_tipo": "imprensa",

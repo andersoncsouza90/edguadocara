@@ -24,6 +24,16 @@
    "data": "2026-03-05",
    "registrado_em": "2026-12-11",
    "nota": "Portaria nº 137-SF/2026 (comissão) citada pelo blog; lido só no trecho do buscador, datas inconsistentes (prazo de 90 dias a partir de 02/02); sem banca nem vagas"
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Fisco Concursos",
+   "url": "https://fiscoconcursos.com.br/posts/concurso-iss-juiz-de-fora-comissao-formada/",
+   "data": "2026-03-05",
+   "registrado_em": "2026-12-14",
+   "nota": "Portaria nº 137-SF, de 05/03/2026, institui comissão de estudos preliminares do concurso de Auditor Fiscal; sem banca nem vagas definidas"
   }
  ]
 }
