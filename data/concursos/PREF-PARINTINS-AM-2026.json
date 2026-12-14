@@ -14,6 +14,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "nota",
+   "valor": "O Baixo Amazonas (23/01/2026) noticiou contratação da FGV por dispensa (art. 75, XV, Lei 14.133), R$ 1.344.000,00; Próximos Concursos (12/2026) trata a contratação como próximo passo — divergência, aguardando extrato no PNCP/DOM",
+   "fonte_tipo": "imprensa",
+   "veiculo": "O Baixo Amazonas",
+   "url": "https://obaixoamazonas.com.br/prefeitura-de-parintins-contrata-fundacao-getulio-vargas-para-realizar-concurso-publico/",
+   "data": "2026-01-23",
+   "registrado_em": "2026-12-14",
+   "nota": ""
+  },
+  {
    "campo": "banca_cotada",
    "valor": "FGV",
    "fonte_tipo": "imprensa",

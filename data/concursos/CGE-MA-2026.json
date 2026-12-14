@@ -129,6 +129,26 @@
    "data": "2026-11-18",
    "registrado_em": "2026-11-20",
    "nota": "Vagas da STC no edital nº 01/2026 do Unificado MA."
+  },
+  {
+   "campo": "nota",
+   "valor": "TCE-MA suspendeu por medida cautelar (11/12/2026) os 2 editais do Concurso Unificado MA (FCC): inscrições previstas para 14/12 e 05/01/2027 ficam suspensas até o julgamento de mérito; Sead tem 15 dias para se manifestar",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-unificado-ma-suspensao-edital-tce-2026",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-14",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "TCE-MA suspendeu por medida cautelar (11/12/2026) os 2 editais do Concurso Unificado MA (FCC): inscrições previstas para 14/12 e 05/01/2027 ficam suspensas até o julgamento de mérito; Sead tem 15 dias para se manifestar",
+   "fonte_tipo": "imprensa",
+   "veiculo": "iMirante",
+   "url": "https://m.imirante.com/noticias/sao-luis/2026/12/11/ipolitica-tce-suspende-concursos-maranhao-2763-vagas",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-14",
+   "nota": ""
   }
  ]
 }

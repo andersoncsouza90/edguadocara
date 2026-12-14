@@ -229,6 +229,16 @@
    "nota": "Gran prevê edital este mês após a Dispensa nº 027/2026 com a Cesgranrio; data da verificação (data da matéria não visível); assinatura do contrato segue divergente"
   },
   {
+   "campo": "nota",
+   "valor": "Direção Concursos cita Contrato nº 085/2026 com a Cesgranrio, assinado em 11/12/2026, extrato no DOE-BA de 12/12/2026, Dispensa nº 028/2026, R$ 3.564.000,00; outras fontes citam Dispensa 027/2026 e R$ 3,46 mi",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-sefaz-ba-contrato-publicado",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-14",
+   "nota": ""
+  },
+  {
    "campo": "status",
    "valor": "banca_contratada",
    "fonte_tipo": "imprensa",

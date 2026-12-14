@@ -26,6 +26,16 @@
    "nota": "Data diverge entre 25/11 (citada no edital) e 26/11 (portal); lido só no trecho do buscador."
   },
   {
+   "campo": "nota",
+   "valor": "Comissão do CFO/PM/2027 nomeada pela Portaria GCG/0550/2026-CG",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-pb-oficiais-2026-comissao",
+   "data": "2026-11-26",
+   "registrado_em": "2026-12-14",
+   "nota": ""
+  },
+  {
    "campo": "banca",
    "valor": "PMPB (organização própria)",
    "fonte_tipo": "imprensa",

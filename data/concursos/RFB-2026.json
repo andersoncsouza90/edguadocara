@@ -439,6 +439,16 @@
    "nota": "Extrato de Contrato nº 34/2026 no DOU de 07/12/2026: contratada Fundação Getulio Vargas (CNPJ 33.641.663/0001-44)"
   },
   {
+   "campo": "previsao",
+   "valor": "Edital previsto até 30/12/2026 (prazo legal 03/01/2027); provas em março/2027",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Ache Concursos",
+   "url": "https://www.acheconcursos.com.br/noticias/concurso-receita-federal-contrato-com-a-fgv-e-publicado-edital-ate-janeiro-95212",
+   "data": "2026-12-07",
+   "registrado_em": "2026-12-14",
+   "nota": "Ministério da Fazenda fala em início de janeiro/2027; outras fontes em dezembro/2026"
+  },
+  {
    "campo": "status",
    "valor": "banca_contratada",
    "fonte_tipo": "oficial",
