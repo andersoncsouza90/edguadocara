@@ -96,6 +96,86 @@
    "data": "2026-10-08",
    "registrado_em": "2026-12-07",
    "nota": "Lido pelo resultado de busca"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-12",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/rj/2026/12/15/concurso-pmerj-saiu-edital-com-100-vagas-para-oficiais",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": "Inscrições até 12/01/2027; taxa R$ 173,89."
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-12",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Notícias Concursos",
+   "url": "https://noticiasconcursos.com.br/concurso-pmerj-novo-edital-e-publicado-com-100-vagas-e-remuneracao-de-ate-r-115-mil/",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": "Inscrições até 12/01/2027; taxa R$ 173,89."
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-16",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/rj/2026/12/15/concurso-pmerj-saiu-edital-com-100-vagas-para-oficiais",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": "Inscrições pelo site da Cesgranrio a partir de 16/12/2026."
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-16",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Notícias Concursos",
+   "url": "https://noticiasconcursos.com.br/concurso-pmerj-novo-edital-e-publicado-com-100-vagas-e-remuneracao-de-ate-r-115-mil/",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": "Inscrições pelo site da Cesgranrio a partir de 16/12/2026."
+  },
+  {
+   "campo": "salario_max",
+   "valor": 11544.0,
+   "fonte_tipo": "imprensa",
+   "veiculo": "DGRJ",
+   "url": "https://dgrj.com.br/concurso/concurso-pmerj-oficiais-100-vagas-edital-2027",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": "Remuneração de até R$ 11.544 segundo o edital do CFO 2027 (R$ 4.604,13 durante o curso); lido pelo resultado de busca."
+  },
+  {
+   "campo": "salario_max",
+   "valor": 11544.0,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Notícias Concursos",
+   "url": "https://noticiasconcursos.com.br/concurso-pmerj-novo-edital-e-publicado-com-100-vagas-e-remuneracao-de-ate-r-115-mil/",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": "Remuneração de até R$ 11,5 mil no edital do CFO 2027; lido pelo resultado de busca."
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/rj/2026/12/15/concurso-pmerj-saiu-edital-com-100-vagas-para-oficiais",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": "Edital de Abertura nº 001/2026 (DOERJ) do CFO 2027, Cesgranrio, 100 vagas + CR; inscrições 16/12/2026 a 12/01/2027. Fontes divergem sobre a data do DOERJ (14/12 ou 15/12); lido pelo resultado de busca."
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Notícias Concursos",
+   "url": "https://noticiasconcursos.com.br/concurso-pmerj-novo-edital-e-publicado-com-100-vagas-e-remuneracao-de-ate-r-115-mil/",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": "Edital de Abertura nº 001/2026 (DOERJ) do CFO 2027, Cesgranrio, 100 vagas + CR; inscrições 16/12/2026 a 12/01/2027. Fontes divergem sobre a data do DOERJ (14/12 ou 15/12); lido pelo resultado de busca."
   }
  ]
 }

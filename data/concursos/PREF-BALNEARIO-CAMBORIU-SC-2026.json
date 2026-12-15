@@ -95,6 +95,16 @@
    "data": "2026-12-05",
    "registrado_em": "2026-12-05",
    "nota": "Data da verificação. Noticia FURB contratada (Termo de Dispensa 114/2026, R$ 693.493,38). Fontes divergem sobre a data no PNCP (10/11 ou 03/12); fica como sinal até extrato oficial"
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital FURB 001/2026 é só da Guarda Municipal; Auditor Fiscal segue sem edital",
+   "fonte_tipo": "imprensa",
+   "veiculo": "BC Notícias",
+   "url": "https://www.bcnoticias.com.br/concurso-guarda-municipal-balneario-camboriu-90-vagas/",
+   "data": "2026-12-14",
+   "registrado_em": "2026-12-15",
+   "nota": "FURB publicou o Edital nº 001/2026 da Prefeitura de Balneário Camboriú apenas para Guarda Municipal (90 vagas + CR); não inclui Auditor Fiscal de Tributos. Lido pelo resultado de busca."
   }
  ]
 }
