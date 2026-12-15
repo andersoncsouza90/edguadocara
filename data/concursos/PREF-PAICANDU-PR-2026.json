@@ -1,0 +1,73 @@
+{
+ "id": "PREF-PAICANDU-PR-2026",
+ "orgao": "Prefeitura de Paiçandu/PR",
+ "sigla": "PREF-PAICANDU-PR",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "PR",
+ "cargos": [
+  "Fiscal de tributos"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  297882
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-08",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paicandu-pr-abre-concurso-publico-com-salarios-de-ate-7643",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-23",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paicandu-pr-abre-concurso-publico-com-salarios-de-ate-7643",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 37 cargos (37 vagas até R$ 7.643,58 no total); cargos da área: Fiscal de tributos",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paicandu-pr-abre-concurso-publico-com-salarios-de-ate-7643",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paicandu-pr-abre-concurso-publico-com-salarios-de-ate-7643",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de Tributos",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paicandu-pr-abre-concurso-publico-com-salarios-de-ate-7643",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": ""
+  }
+ ]
+}

@@ -75,6 +75,16 @@
    "data": "2026-04-27",
    "registrado_em": "2026-12-03",
    "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Governador anunciou em 14/12/2026 o planejamento de novo concurso para a Polícia Penal; sem vagas nem cronograma",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Repórter PB",
+   "url": "https://www.reporterpb.com.br/noticia/paraiba/2026/12/14/governador-lucas-ribeiro-anuncia-novo-concurso-para-a-policia-penal-e-avalia-convocar-nova-turma-da-policia-civil-em-2027/195787.html",
+   "data": "2026-12-14",
+   "registrado_em": "2026-12-15",
+   "nota": "Declaração do governador; não altera a fase. JC Concursos cita 1.000 vagas (número do sindicato, não oficial)"
   }
  ]
 }

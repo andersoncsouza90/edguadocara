@@ -6,11 +6,14 @@
  "esfera": "municipal",
  "uf": "AM",
  "cargos": [
-  "Fiscal de Tributos Municipais"
+  "Fiscal de Tributos Municipais",
+  "Fiscal de tributos municipal"
  ],
  "aliases": [],
  "banca_anterior": null,
- "pci_ids": [],
+ "pci_ids": [
+  297864
+ ],
  "encerrado": false,
  "fatos": [
   {
@@ -72,6 +75,60 @@
    "data": "2026-12-13",
    "registrado_em": "2026-12-13",
    "nota": "Data da verificação. Matéria diz que a FGV foi definida como banca (328 vagas em 59 cargos) após anúncio do prefeito. Fontes divergem sobre a assinatura do contrato e não há ato oficial; fica como sinal. Lido só no trecho do buscador."
+  },
+  {
+   "campo": "banca",
+   "valor": "FGV",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-parintins-am-abre-concurso-com-301-vagas-imediatas-e-cadastro-reserva",
+   "data": "2026-12-14",
+   "registrado_em": "2026-12-15",
+   "nota": "Edital nº 01/2026 publicado; inscrições pelo site da FGV"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-21",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-parintins-am-abre-concurso-com-301-vagas-imediatas-e-cadastro-reserva",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-21",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-parintins-am-abre-concurso-com-301-vagas-imediatas-e-cadastro-reserva",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-parintins-am-abre-concurso-com-301-vagas-imediatas-e-cadastro-reserva",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de Tributos Municipal",
+    "vagas": 4,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-parintins-am-abre-concurso-com-301-vagas-imediatas-e-cadastro-reserva",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": ""
   }
  ]
 }
