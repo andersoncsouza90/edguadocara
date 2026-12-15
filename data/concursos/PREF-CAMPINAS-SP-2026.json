@@ -1,0 +1,108 @@
+{
+ "id": "PREF-CAMPINAS-SP-2026",
+ "orgao": "Prefeitura de Campinas/SP",
+ "sigla": "PREF-CAMPINAS-SP",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "SP",
+ "cargos": [
+  "Auditor Fiscal Tributário Municipal",
+  "Agente Fiscal Tributário"
+ ],
+ "aliases": [
+  "ISS-CAMPINAS-2026"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "FCC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-campinas-sp-2026-banca-definida",
+   "data": "2026-10-22",
+   "registrado_em": "2026-12-15",
+   "nota": "FCC definida para o concurso de 485 vagas."
+  },
+  {
+   "campo": "banca",
+   "valor": "FCC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Guruja",
+   "url": "https://guruja.com.br/concurso-iss-campinas-fcc-e-definida-como-banca-guruja/",
+   "data": "2026-10-22",
+   "registrado_em": "2026-12-15",
+   "nota": "FCC indicada no TR do PNCP."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_definida",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-campinas-sp-2026-banca-definida",
+   "data": "2026-10-22",
+   "registrado_em": "2026-12-15",
+   "nota": "Termo de Referência no PNCP indica a FCC para 15 editais (485 vagas, 109 cargos) entre 2027 e 2029."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_definida",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Guruja",
+   "url": "https://guruja.com.br/concurso-iss-campinas-fcc-e-definida-como-banca-guruja/",
+   "data": "2026-10-22",
+   "registrado_em": "2026-12-15",
+   "nota": "TR publicado no PNCP em 22/10/2026 indica a FCC; cargos fiscais previstos."
+  },
+  {
+   "campo": "salario_max",
+   "valor": 8613.79,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Guruja",
+   "url": "https://guruja.com.br/concurso-iss-campinas-fcc-e-definida-como-banca-guruja/",
+   "data": "2026-10-23",
+   "registrado_em": "2026-12-15",
+   "nota": "Salário inicial de Auditor Fiscal Tributário Municipal no TR."
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal Tributário Municipal",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Guruja",
+   "url": "https://guruja.com.br/concurso-iss-campinas-fcc-e-definida-como-banca-guruja/",
+   "data": "2026-10-23",
+   "registrado_em": "2026-12-15",
+   "nota": "Distribuição do TR; não se sabe em qual dos 15 editais o cargo entra."
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Agente Fiscal Tributário",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Guruja",
+   "url": "https://guruja.com.br/concurso-iss-campinas-fcc-e-definida-como-banca-guruja/",
+   "data": "2026-10-23",
+   "registrado_em": "2026-12-15",
+   "nota": "Distribuição do TR; não se sabe em qual dos 15 editais o cargo entra."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Magistrar Cursos",
+   "url": "https://www.magistrarcursos.com.br/blog/concurso-campinas-sp-contrato-com-fcc-e-publicado/",
+   "data": "2026-11-06",
+   "registrado_em": "2026-12-15",
+   "nota": "Extrato do Contrato nº 398/26 com a FCC (assinado em 04/11, vigência 42 meses) publicado no DOM de 06/11/2026; lido pelo resultado de busca, sem segunda fonte."
+  }
+ ]
+}

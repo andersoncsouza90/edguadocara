@@ -1,0 +1,73 @@
+{
+ "id": "PREF-BLUMENAU-SC-2026",
+ "orgao": "Prefeitura de Blumenau/SC",
+ "sigla": "PREF-BLUMENAU-SC",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "SC",
+ "cargos": [
+  "Auditor Fiscal Tributário"
+ ],
+ "aliases": [
+  "ISS-BLUMENAU-2026"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca_cotada",
+   "valor": "FURB",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Revista Veredas",
+   "url": "https://revistaveredas.com.br/2026/08/19/concurso-blumenau-2026-prefeitura-contrata-furb-mais-100-vagas/",
+   "data": "2026-08-19",
+   "registrado_em": "2026-12-15",
+   "nota": "FURB em contratação por dispensa; contrato ainda não confirmado."
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "FURB",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos SC",
+   "url": "https://concursossc.com.br/concurso-blumenau-2026-prefeitura-avanca-na-contratacao-da-furb-e-preve-mais-de-100-cargos/",
+   "data": "2026-08-19",
+   "registrado_em": "2026-12-15",
+   "nota": "FURB em contratação por dispensa; contrato ainda não confirmado."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_em_definicao",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Revista Veredas",
+   "url": "https://revistaveredas.com.br/2026/08/19/concurso-blumenau-2026-prefeitura-contrata-furb-mais-100-vagas/",
+   "data": "2026-08-19",
+   "registrado_em": "2026-12-15",
+   "nota": "Prefeitura contrata a FURB por dispensa para concurso geral (Concurso nº 002/2026, SEDEAD) com Auditor Fiscal Tributário; sem extrato de contrato citado."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_em_definicao",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos SC",
+   "url": "https://concursossc.com.br/concurso-blumenau-2026-prefeitura-avanca-na-contratacao-da-furb-e-preve-mais-de-100-cargos/",
+   "data": "2026-08-19",
+   "registrado_em": "2026-12-15",
+   "nota": "Prefeitura avança na contratação da FURB; mais de 100 cargos previstos."
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal Tributário",
+    "vagas": 1,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Foco Enem",
+   "url": "https://focoenem.com.br/concursos/concurso-iss-blumenau-edital-iminente-com-furb-como-banca/",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-15",
+   "nota": "1 vaga + CR, vencimento R$ 7.005,99; data da verificação. Gran diz 'edital publicado', mas descreve só o TR — divergência."
+  }
+ ]
+}

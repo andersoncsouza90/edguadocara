@@ -85,6 +85,34 @@
    "data": "2026-10-29",
    "registrado_em": "2026-11-22",
    "nota": "Número do estudo de impacto orçamentário, ainda sem edital, comissão ou banca; fonte única"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor de Controle Externo I",
+    "vagas": 10,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-tce-se-deve-contar-com-oferta-de-20-vagas-e-cadastros-146303",
+   "data": "2026-10-29",
+   "registrado_em": "2026-12-15",
+   "nota": "Lido pelo resultado de busca (página retorna 403)."
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor de Controle Externo II",
+    "vagas": 10,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-tce-se-deve-contar-com-oferta-de-20-vagas-e-cadastros-146303",
+   "data": "2026-10-29",
+   "registrado_em": "2026-12-15",
+   "nota": "Lido pelo resultado de busca (página retorna 403)."
   }
  ]
 }
