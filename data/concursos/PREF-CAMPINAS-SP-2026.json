@@ -103,6 +103,16 @@
    "data": "2026-11-06",
    "registrado_em": "2026-12-15",
    "nota": "Extrato do Contrato nº 398/26 com a FCC (assinado em 04/11, vigência 42 meses) publicado no DOM de 06/11/2026; lido pelo resultado de busca, sem segunda fonte."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/sp/2026/11/06/concurso-prefeitura-de-campinas-sp-vai-abrir-mais-de-480-vagas/",
+   "data": "2026-11-06",
+   "registrado_em": "2026-12-16",
+   "nota": "Contrato com a FCC assinado em 04/11/2026 (vigência de 42 meses), extrato no DOM de 06/11; 2º veículo ao lado da Magistrar (Contrato nº 398/26)"
   }
  ]
 }

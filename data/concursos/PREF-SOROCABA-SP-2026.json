@@ -36,6 +36,16 @@
    "nota": "FCC organiza o novo edital"
   },
   {
+   "campo": "salario_max",
+   "valor": 8144.93,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Próximos Concursos",
+   "url": "https://www.proximosconcursos.com/concurso-iss-sorocaba-2026-fcc-e-a-banca-para-auditor-fiscal-veja-o-que-estudar-antes-do-edital/",
+   "data": "2026-10-26",
+   "registrado_em": "2026-12-16",
+   "nota": "Salário inicial de Auditor Fiscal de Tributos Municipais no TR (30h); a Tribuna de Jundiaí fala em 40h (divergência de jornada)"
+  },
+  {
    "campo": "status",
    "valor": "banca_definida",
    "fonte_tipo": "imprensa",
