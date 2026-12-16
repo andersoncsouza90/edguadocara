@@ -257,6 +257,26 @@
    "data": "2026-12-12",
    "registrado_em": "2026-12-12",
    "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Folha Dirigida (14/12) confirma que o extrato do contrato Saeb x Cesgranrio saiu no DOE-BA de 12/12/2026; 100 vagas de Auditor Fiscal e 87 de Agente de Tributos Estaduais",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-ba-banca-extrato-contrato-2026",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-16",
+   "nota": "Matéria de 14/12/2026; 2º veículo (após Direção Concursos) a citar o extrato de 12/12; sem nº do contrato nem valor"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital pode sair nas próximas semanas, sem data oficial",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-ba-banca-extrato-contrato-2026",
+   "data": "2026-12-14",
+   "registrado_em": "2026-12-16",
+   "nota": "Previsão da imprensa após o extrato do contrato"
   }
  ]
 }

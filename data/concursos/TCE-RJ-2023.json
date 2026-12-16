@@ -94,6 +94,16 @@
    "data": "2026-11-23",
    "registrado_em": "2026-11-23",
    "nota": "Edital segue em definição de nova banca (matéria de mai/2026; data da verificação)"
+  },
+  {
+   "campo": "vagas",
+   "valor": 40,
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-tce-rj-formada-comissao-organizadora-para-40-vagas-de-auditor-de-controle-externo-117722",
+   "data": "2026-12-16",
+   "registrado_em": "2026-12-16",
+   "nota": "Data da verificação. Título da JC: comissão formada para 40 vagas de Auditor de Controle Externo (mesmo ciclo da Resolução de 2023); página deu 403, só o título foi lido"
   }
  ]
 }
