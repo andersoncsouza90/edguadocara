@@ -78,6 +78,46 @@
    "data": "2026-11-10",
    "registrado_em": "2026-11-10",
    "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-12-21",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-anchieta-es-abre-concurso-com-ganhos-de-ate-7362",
+   "data": "2026-12-16",
+   "registrado_em": "2026-12-16",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-11-18",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-anchieta-es-abre-concurso-com-ganhos-de-ate-7362",
+   "data": "2026-12-16",
+   "registrado_em": "2026-12-16",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 19 cargos (33 vagas até R$ 7.362,50 no total); cargos da área: Auditor de controle interno",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-anchieta-es-abre-concurso-com-ganhos-de-ate-7362",
+   "data": "2026-12-16",
+   "registrado_em": "2026-12-16",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-anchieta-es-abre-concurso-com-ganhos-de-ate-7362",
+   "data": "2026-12-16",
+   "registrado_em": "2026-12-16",
+   "nota": ""
   }
  ]
 }

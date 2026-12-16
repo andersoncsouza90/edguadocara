@@ -6,7 +6,10 @@
  "esfera": "estadual",
  "uf": "RJ",
  "cargos": [
-  "Cadete PM (CFO 2027)"
+  "Cadete PM (CFO 2027)",
+  "Oficial do Quadro de Oficiais do Estado-Maior",
+  "Oficial do quadro de oficiais do estado-maior",
+  "Oficial do Quadro de Oficiais do Estado Maior"
  ],
  "aliases": [
   "PMERJ-CFO-2026"
@@ -16,7 +19,9 @@
   "ano": 2024,
   "url": null
  },
- "pci_ids": [],
+ "pci_ids": [
+  297906
+ ],
  "encerrado": false,
  "fatos": [
   {
@@ -176,6 +181,70 @@
    "data": "2026-12-15",
    "registrado_em": "2026-12-15",
    "nota": "Edital de Abertura nº 001/2026 (DOERJ) do CFO 2027, Cesgranrio, 100 vagas + CR; inscrições 16/12/2026 a 12/01/2027. Fontes divergem sobre a data do DOERJ (14/12 ou 15/12); lido pelo resultado de busca."
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-12",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/sepm-rj-abre-concurso-publico-para-o-curso-de-formacao-de-oficiais-da-pmerj",
+   "data": "2026-12-16",
+   "registrado_em": "2026-12-16",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-16",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/sepm-rj-abre-concurso-publico-para-o-curso-de-formacao-de-oficiais-da-pmerj",
+   "data": "2026-12-16",
+   "registrado_em": "2026-12-16",
+   "nota": ""
+  },
+  {
+   "campo": "salario_max",
+   "valor": 11544.0,
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/sepm-rj-abre-concurso-publico-para-o-curso-de-formacao-de-oficiais-da-pmerj",
+   "data": "2026-12-16",
+   "registrado_em": "2026-12-16",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/sepm-rj-abre-concurso-publico-para-o-curso-de-formacao-de-oficiais-da-pmerj",
+   "data": "2026-12-16",
+   "registrado_em": "2026-12-16",
+   "nota": ""
+  },
+  {
+   "campo": "vagas",
+   "valor": 100,
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/sepm-rj-abre-concurso-publico-para-o-curso-de-formacao-de-oficiais-da-pmerj",
+   "data": "2026-12-16",
+   "registrado_em": "2026-12-16",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Oficial do Quadro de Oficiais do Estado Maior",
+    "vagas": 100,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/sepm-rj-abre-concurso-publico-para-o-curso-de-formacao-de-oficiais-da-pmerj",
+   "data": "2026-12-16",
+   "registrado_em": "2026-12-16",
+   "nota": ""
   }
  ]
 }
