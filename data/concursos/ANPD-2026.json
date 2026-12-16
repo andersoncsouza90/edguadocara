@@ -288,6 +288,16 @@
    "data": "2026-12-11",
    "registrado_em": "2026-12-11",
    "nota": "Data da verificação; lido só no trecho do buscador. Previsão do veículo (Monster Concursos repete 18/04/2027); edital ainda não publicado"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital até 23/12/2026 (prazo informado pela ANPD)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-anpd-edital-dezembro-2026",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-16",
+   "nota": "A ANPD confirmou ao Qconcursos que o edital sai até 23/12/2026, dentro do prazo de 6 meses da Portaria MGI nº 5.092/2026; termo de referência citava 18/12"
   }
  ]
 }
