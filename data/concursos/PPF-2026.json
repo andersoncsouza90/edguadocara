@@ -73,6 +73,16 @@
    "nota": "Senappen pediu ao MGI em 2026 concurso com 10 vagas de policial penal federal, 1 de especialista e cadastro de reserva de técnico; pedido em análise. Último concurso expirou em 26/05/2026"
   },
   {
+   "campo": "previsao",
+   "valor": "Cronograma preliminar da Senappen (depende de autorização): autorização jan/2027, edital até mai/2027, provas ago/2027",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-penal-federal-2026-pedido-novo-edital",
+   "data": "2026-11-27",
+   "registrado_em": "2026-12-16",
+   "nota": "Data da atualização da matéria; estimativa do pedido ao MGI, ainda sem autorização"
+  },
+  {
    "campo": "nota",
    "valor": "MP 1.405/2026 cria 500 cargos (400 de Policial Penal Federal e 100 de Especialista); concurso ainda depende de autorização do MGI",
    "fonte_tipo": "imprensa",
