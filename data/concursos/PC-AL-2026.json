@@ -1,0 +1,116 @@
+{
+ "id": "PC-AL-2026",
+ "orgao": "Polícia Civil do Estado de Alagoas",
+ "sigla": "PC-AL",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "AL",
+ "cargos": [
+  "Agente de Polícia Civil",
+  "Escrivão de Polícia Civil"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-al-2026-edital",
+   "data": "2026-07-03",
+   "registrado_em": "2026-12-17",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-al-2026-edital",
+   "data": "2026-07-03",
+   "registrado_em": "2026-12-17",
+   "nota": "Edital nº 1 – PC/AL publicado em 03/07/2026; 150 imediatas + 150 CR"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Agente de Polícia Civil",
+    "vagas": 65,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-al-2026-edital",
+   "data": "2026-07-03",
+   "registrado_em": "2026-12-17",
+   "nota": "65 imediatas + 65 CR"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Escrivão de Polícia Civil",
+    "vagas": 85,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-al-2026-edital",
+   "data": "2026-07-03",
+   "registrado_em": "2026-12-17",
+   "nota": "85 imediatas + 85 CR"
+  },
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/policia-civil-do-estado-de-alagoas-abre-concurso-publico-para-agente-e-escrivao/",
+   "data": "2026-07-27",
+   "registrado_em": "2026-12-17",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-09-11",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/policia-civil-do-estado-de-alagoas-abre-concurso-publico-para-agente-e-escrivao/",
+   "data": "2026-07-27",
+   "registrado_em": "2026-12-17",
+   "nota": "Provas objetiva e discursiva em 06/12/2026"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-08-03",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/policia-civil-do-estado-de-alagoas-abre-concurso-publico-para-agente-e-escrivao/",
+   "data": "2026-07-27",
+   "registrado_em": "2026-12-17",
+   "nota": ""
+  },
+  {
+   "campo": "salario_max",
+   "valor": 5318.63,
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/policia-civil-do-estado-de-alagoas-abre-concurso-publico-para-agente-e-escrivao/",
+   "data": "2026-07-27",
+   "registrado_em": "2026-12-17",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/policia-civil-do-estado-de-alagoas-abre-concurso-publico-para-agente-e-escrivao/",
+   "data": "2026-07-27",
+   "registrado_em": "2026-12-17",
+   "nota": "Notícia do Cebraspe sobre a abertura do concurso"
+  }
+ ]
+}

@@ -246,6 +246,16 @@
    "data": "2026-12-07",
    "registrado_em": "2026-12-12",
    "nota": ""
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital previsto para até 18/12/2026 (governador: até o fim da semana)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-to-edital-previsao-2026",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-17",
+   "nota": "Governador Wanderlei Barbosa (entrevista de 17/12): edital na reta final; prazo anterior de 04/12 não se cumpriu"
   }
  ]
 }

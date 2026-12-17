@@ -1,0 +1,51 @@
+{
+ "id": "PM-ES-SAUDE-2026",
+ "orgao": "Polícia Militar do Espírito Santo (Soldado Auxiliar de Saúde)",
+ "sigla": "PM-ES",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "ES",
+ "cargos": [
+  "Soldado Auxiliar de Saúde (QPMP-S)"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Idib",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-es-2026-banca-definida-saude",
+   "data": "2026-11-26",
+   "registrado_em": "2026-12-17",
+   "nota": "Instituto de Desenvolvimento Institucional Brasileiro, conforme PNCP"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_definida",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-es-2026-banca-definida-saude",
+   "data": "2026-11-26",
+   "registrado_em": "2026-12-17",
+   "nota": "Escolha do Idib divulgada no PNCP em 26/11/2026; contrato ainda não formalizado"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Soldado Auxiliar de Saúde (QPMP-S)",
+    "vagas": 95,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-es-2026-banca-definida-saude",
+   "data": "2026-11-26",
+   "registrado_em": "2026-12-17",
+   "nota": "Enfermagem 56, Saúde Bucal 16, Farmácia 10, Laboratório 10, Radiologia 3 (termo de referência); outros veículos divergem na divisão"
+  }
+ ]
+}

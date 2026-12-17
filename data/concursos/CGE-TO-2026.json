@@ -86,6 +86,16 @@
    "data": "2026-06-11",
    "registrado_em": "2026-11-29",
    "nota": "Formada comissão para concurso com 40 vagas de analista (título da matéria)"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_em_definicao",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Magistrar",
+   "url": "https://magistrarcursos.com.br/blog/concursos-de-controle-novembro/",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-17",
+   "nota": "Data da verificação. Panorama de nov/2026: comissão Secad/CGE-TO elabora o Termo de Referência para contratar a banca; nenhum TR no PNCP localizado; lido só trecho do buscador. Estratégia titula 'banca em breve'. Banca não definida."
   }
  ]
 }

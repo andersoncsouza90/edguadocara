@@ -1,0 +1,48 @@
+{
+ "id": "PP-MS-2026",
+ "orgao": "Polícia Penal de Mato Grosso do Sul (Agepen-MS)",
+ "sigla": "PP-MS",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "MS",
+ "cargos": [
+  "Policial Penal"
+ ],
+ "aliases": [
+  "AGEPEN-MS-2026",
+  "POLICIA-PENAL-MS-2026"
+ ],
+ "banca_anterior": {
+  "nome": "Fapems",
+  "ano": 2015,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "solicitado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-penal-ms-2026-pedido-mil-vagas",
+   "data": "2026-07-08",
+   "registrado_em": "2026-12-17",
+   "nota": "Data da matéria; Agepen formalizou pedido de 1.000 vagas ao governo de MS. Depende de autorização"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Policial Penal",
+    "vagas": 1000,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-penal-ms-2026-pedido-mil-vagas",
+   "data": "2026-07-08",
+   "registrado_em": "2026-12-17",
+   "nota": "Vagas pedidas, não autorizadas"
+  }
+ ]
+}

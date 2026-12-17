@@ -76,6 +76,26 @@
    "data": "2026-06-26",
    "registrado_em": "2026-11-19",
    "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Fiscais do contrato com a Cesgranrio designados no DOE-RJ; próximo passo é o edital",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-rj-2026-comissao-de-fiscalizacao-delegado",
+   "data": "2026-12-16",
+   "registrado_em": "2026-12-17",
+   "nota": "Data da matéria; edição e número do ato não informados. Não muda a fase"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital só em 2027; cronograma será definido pela nova gestão (posse em 06/01/2027)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-rj-editais-ficam-para-2027",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-17",
+   "nota": "Apuração da Folha: decisão sobre as datas ficou para o novo governo; substitui a previsão de edital ainda em 2026"
   }
  ]
 }

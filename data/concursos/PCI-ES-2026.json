@@ -1,0 +1,74 @@
+{
+ "id": "PCI-ES-2026",
+ "orgao": "Polícia Científica do Estado do Espírito Santo",
+ "sigla": "PCI-ES",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "ES",
+ "cargos": [
+  "Perito Oficial Criminal",
+  "Perito Oficial Médico-Legista",
+  "Assistente de Perícia"
+ ],
+ "aliases": [
+  "POLICIA-CIENTIFICA-ES-2026",
+  "PCI-ES-2027"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-es-2027-vagas-e-cargos",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-17",
+   "nota": "A instituição confirmou à Folha '280 vagas autorizadas'; ato sem número/data informados (data da matéria). Banca a definir; edital só em 2027"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Oficial Criminal",
+    "vagas": 80,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-es-2027-vagas-e-cargos",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-17",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Oficial Médico-Legista",
+    "vagas": 40,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-es-2027-vagas-e-cargos",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-17",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Assistente de Perícia",
+    "vagas": 160,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-es-2027-vagas-e-cargos",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-17",
+   "nota": ""
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "PC-DF-PERITO-2024",
+ "orgao": "Polícia Civil do Distrito Federal (Perícia)",
+ "sigla": "PC-DF",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "DF",
+ "cargos": [
+  "Perito Criminal",
+  "Perito Médico-Legista",
+  "Papiloscopista Policial"
+ ],
+ "aliases": [
+  "PC-DF-PERITO-2026",
+  "PCDF-PERICIA"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "banca_em_definicao",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-2026-bancas-na-disputa",
+   "data": "2026-02-18",
+   "registrado_em": "2026-12-17",
+   "nota": "Propostas de ACCESS, FGV, Verbena e IDCAP; banca a definir (lista da Folha de 17/12/2026)"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Criminal",
+    "vagas": 50,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-2026-bancas-na-disputa",
+   "data": "2026-02-18",
+   "registrado_em": "2026-12-17",
+   "nota": "50 + 100 CR"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Médico-Legista",
+    "vagas": 25,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-2026-bancas-na-disputa",
+   "data": "2026-02-18",
+   "registrado_em": "2026-12-17",
+   "nota": "25 + 50 CR"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Papiloscopista Policial",
+    "vagas": 30,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-2026-bancas-na-disputa",
+   "data": "2026-02-18",
+   "registrado_em": "2026-12-17",
+   "nota": "30 + 60 CR"
+  },
+  {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-pc-df-2025-governador-reforca-avais",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-17",
+   "nota": "Data da verificação. Aval de 315 vagas publicado em dez/2024 (ato não informado), reforçado pelo governador em 03/12/2025; Estratégia fala em dez/2025"
+  }
+ ]
+}

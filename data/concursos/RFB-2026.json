@@ -485,6 +485,26 @@
    "data": "2026-12-07",
    "registrado_em": "2026-12-07",
    "nota": "Extrato de Contrato nº 34/2026 (UASG 170010), Processo 18220.000607/2026-16, Dispensa nº 285/2026: Receita Federal contrata a Fundação Getulio Vargas para o concurso; lido pelo vigia (INLABS)"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital entre o fim da semana de 14/12 e o início da semana de 21/12/2026, segundo a Receita Federal",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Magistrar Cursos",
+   "url": "https://magistrarcursos.com.br/blog/concurso-receita-federal-edital-pode-sair-ainda-nesta-semana-confirma-orgao/",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-17",
+   "nota": "Data da verificação (matéria de ~16/12, lida pelo buscador). Receita ao Magistrar: 'devemos publicar o edital de abertura entre o final desta semana e o início da semana que vem'. Prazo legal 03/01/2027"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital entre o fim da semana de 14/12 e o início da semana de 21/12/2026, segundo a Receita Federal",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-receita-federal-edital-para-146-vagas-deve-sair-ate-a-proxima-semana-147166",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-17",
+   "nota": "Data da verificação; lida pelo título no buscador ('edital para 146 vagas deve sair até a próxima semana'). Mesma declaração da Receita reproduzida pelo Magistrar"
   }
  ]
 }
