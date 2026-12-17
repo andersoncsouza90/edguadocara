@@ -22,6 +22,16 @@
    "data": "2026-12-11",
    "registrado_em": "2026-12-11",
    "nota": "Data da verificação. Governador Mateus Simões prometeu concurso de soldado em 2026 ou início de 2027, sem vagas oficiais; separado do CFO (PM-MG-2026)"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-pm-mg-governador-anuncia-publicacao-de-novo-edital-ate-2027-142835",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-17",
+   "nota": "Data da verificação (fala de maio/2026). Governador Mateus Simões anunciou novo concurso da PM-MG (soldado) com edital até o início de 2027; sem data, vagas ou banca"
   }
  ]
 }

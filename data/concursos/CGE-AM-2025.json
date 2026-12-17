@@ -78,6 +78,16 @@
    "data": "2026-11-29",
    "registrado_em": "2026-11-29",
    "nota": "data da verificação; Gran teve acesso exclusivo ao documento de pesquisa de mercado para contratar a banca (dois modelos: banca assume risco da arrecadação ou pagamento de valor global); propostas pedidas até 14/09/2026"
+  },
+  {
+   "campo": "salario_max",
+   "valor": 13700.0,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-cge-am-edital-em-2026",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-17",
+   "nota": "Data da verificação. Salário inicial de Auditor de Controle Interno"
   }
  ]
 }

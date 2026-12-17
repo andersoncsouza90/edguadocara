@@ -68,6 +68,20 @@
    "data": "2026-12-15",
    "registrado_em": "2026-12-15",
    "nota": "1 vaga + CR, vencimento R$ 7.005,99; data da verificação. Gran diz 'edital publicado', mas descreve só o TR — divergência."
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal Tributário",
+    "vagas": 1,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Próximos Concursos",
+   "url": "https://www.proximosconcursos.com/concurso-iss-blumenau-2026-furb-e-a-banca-veja-o-que-estudar-antes-do-edital/",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-17",
+   "nota": ""
   }
  ]
 }

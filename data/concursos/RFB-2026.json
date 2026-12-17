@@ -89,6 +89,34 @@
    "nota": "Divisão da autorização: 30 AFRFB e 116 ATRFB (total 146)"
   },
   {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor-Fiscal da Receita Federal",
+    "vagas": 30,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-receita-federal-e-autorizado-para-146-vagas-de-auditores-e-analistas-143787",
+   "data": "2026-07-03",
+   "registrado_em": "2026-12-17",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Analista-Tributário da Receita Federal",
+    "vagas": 116,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-receita-federal-e-autorizado-para-146-vagas-de-auditores-e-analistas-143787",
+   "data": "2026-07-03",
+   "registrado_em": "2026-12-17",
+   "nota": ""
+  },
+  {
    "campo": "nota",
    "valor": "O Edital nº 11/2026-RFB (e a retificação de 27/10/2026) NÃO é deste concurso: divulga resultado sub judice de uma candidata do concurso de 2022 (Edital nº 1/2022-RFB), por decisão do TRF-1. A fase segue sendo banca em contratação",
    "fonte_tipo": "oficial",

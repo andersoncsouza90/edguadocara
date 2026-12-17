@@ -37,6 +37,16 @@
    "nota": "FCC indicada no TR do PNCP."
   },
   {
+   "campo": "salario_max",
+   "valor": 8613.79,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Magistrar Cursos",
+   "url": "https://magistrarcursos.com.br/blog/concurso-iss-campinas-novo-edital-preve-vagas-para-cargos-fiscais-veja-salarios/",
+   "data": "2026-10-22",
+   "registrado_em": "2026-12-17",
+   "nota": "Salário inicial de Auditor Fiscal Tributário Municipal no TR de 22/10/2026"
+  },
+  {
    "campo": "status",
    "valor": "banca_definida",
    "fonte_tipo": "imprensa",

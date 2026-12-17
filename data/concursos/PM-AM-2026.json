@@ -47,6 +47,16 @@
    "data": "2026-10-27",
    "registrado_em": "2026-12-13",
    "nota": "Entrevista à TV Diário AM: 5 mil vagas somadas PM+PC, sem divisão nem autorização; Monster Concursos atribui as 5 mil só à PM (divergência)."
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-pm-am-nova-selecao-em-pauta-para-ocorrer-em-2027-145130",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-17",
+   "nota": "Data da verificação. Nova seleção da PM-AM em pauta para 2027, sem cargos ou vagas definidos"
   }
  ]
 }

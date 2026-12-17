@@ -1,0 +1,63 @@
+{
+ "id": "CAM-AFONSO-BEZERRA-RN-2026",
+ "orgao": "Câmara Municipal de Afonso Bezerra/RN",
+ "sigla": "CAM-AFONSO-BEZERRA-RN",
+ "area": "controle",
+ "esfera": "municipal",
+ "uf": "RN",
+ "cargos": [
+  "Analista de controle interno"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  298016
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-18",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-abre-concurso-publico-com-11-vagas",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-17",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-18",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-abre-concurso-publico-com-11-vagas",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-17",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-abre-concurso-publico-com-11-vagas",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-17",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Analista de Controle Interno",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-abre-concurso-publico-com-11-vagas",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-17",
+   "nota": ""
+  }
+ ]
+}

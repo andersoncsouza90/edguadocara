@@ -18,6 +18,26 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "previsao",
+   "valor": "Edital de Soldado previsto para 2027; depende da contratação da banca",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Nova Concursos",
+   "url": "https://www.novaconcursos.com.br/portal/concursos/concurso-pmerj/",
+   "data": "2026-09-22",
+   "registrado_em": "2026-12-17",
+   "nota": "Segundo o comandante-geral da PMERJ"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Nova Concursos",
+   "url": "https://www.novaconcursos.com.br/portal/concursos/concurso-pmerj/",
+   "data": "2026-09-22",
+   "registrado_em": "2026-12-17",
+   "nota": "Comandante-geral confirma edital de Soldado previsto para 2027; depende da contratação da banca; nº de vagas diverge (2 mil x 4 mil)"
+  },
+  {
    "campo": "status",
    "valor": "previsto",
    "fonte_tipo": "imprensa",

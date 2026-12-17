@@ -123,6 +123,16 @@
    "data": "2026-12-12",
    "registrado_em": "2026-12-12",
    "nota": "Data da verificação. Gran: cinco instituições apresentaram proposta (cotação) para o concurso de Soldado; fonte única até ato oficial."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_em_definicao",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-pm-rr/",
+   "data": "2026-12-12",
+   "registrado_em": "2026-12-17",
+   "nota": "Soldado: escolha da banca em análise de impacto financeiro (Seplan); depois a PM abre a licitação; editais previstos para fev/2027"
   }
  ]
 }

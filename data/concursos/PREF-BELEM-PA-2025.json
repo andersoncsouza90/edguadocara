@@ -37,6 +37,16 @@
    "nota": "Prefeitura autoriza concurso para auditor fiscal com 60 vagas no total"
   },
   {
+   "campo": "vagas",
+   "valor": 20,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Diário do Pará",
+   "url": "https://diariodopara.com.br/concursos-e-empregos/prefeitura-de-belem-autoriza-concurso-para-auditor-fiscal-com-60-vagas-no-total/",
+   "data": "2025-09-26",
+   "registrado_em": "2026-12-17",
+   "nota": "Portaria de 26/09/2025: 20 imediatas + 40 CR de Auditor Fiscal da Receita Municipal"
+  },
+  {
    "campo": "vagas_cargo",
    "valor": {
     "cargo": "Auditor Fiscal da Receita Municipal",
