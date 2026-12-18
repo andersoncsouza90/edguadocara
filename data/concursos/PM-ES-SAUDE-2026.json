@@ -24,6 +24,16 @@
    "nota": "Instituto de Desenvolvimento Institucional Brasileiro, conforme PNCP"
   },
   {
+   "campo": "banca",
+   "valor": "Idib",
+   "fonte_tipo": "imprensa",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/concursos/policia-militar-do-es-prepara-concurso-com-95-vagas-na-area-da-saude-1126",
+   "data": "2026-11-26",
+   "registrado_em": "2026-12-18",
+   "nota": "Idib escolhido conforme o PNCP; Gran fala em contratação, sem extrato de contrato localizado"
+  },
+  {
    "campo": "status",
    "valor": "banca_definida",
    "fonte_tipo": "imprensa",
@@ -32,6 +42,16 @@
    "data": "2026-11-26",
    "registrado_em": "2026-12-17",
    "nota": "Escolha do Idib divulgada no PNCP em 26/11/2026; contrato ainda não formalizado"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_definida",
+   "fonte_tipo": "imprensa",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/concursos/policia-militar-do-es-prepara-concurso-com-95-vagas-na-area-da-saude-1126",
+   "data": "2026-11-26",
+   "registrado_em": "2026-12-18",
+   "nota": "A Gazeta: Idib escolhido para organizar a seleção (95 vagas de Soldado Auxiliar de Saúde), segundo registro no PNCP de 26/11; edital em elaboração. Conteúdo lido no resumo da busca (site não abre por fetch)"
   },
   {
    "campo": "vagas_cargo",
@@ -46,6 +66,20 @@
    "data": "2026-11-26",
    "registrado_em": "2026-12-17",
    "nota": "Enfermagem 56, Saúde Bucal 16, Farmácia 10, Laboratório 10, Radiologia 3 (termo de referência); outros veículos divergem na divisão"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Soldado Auxiliar de Saúde (QPMP-S)",
+    "vagas": 95,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/concursos/policia-militar-do-es-prepara-concurso-com-95-vagas-na-area-da-saude-1126",
+   "data": "2026-11-26",
+   "registrado_em": "2026-12-18",
+   "nota": "95 vagas: 56 téc. enfermagem, 16 aux. saúde bucal, 10 téc. farmácia, 10 téc. laboratório, 3 téc. radiologia"
   }
  ]
 }

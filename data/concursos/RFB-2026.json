@@ -505,6 +505,56 @@
    "data": "2026-12-17",
    "registrado_em": "2026-12-17",
    "nota": "Data da verificação; lida pelo título no buscador ('edital para 146 vagas deve sair até a próxima semana'). Mesma declaração da Receita reproduzida pelo Magistrar"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-04",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-receita-federal-2026-edital",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-18",
+   "nota": "Até 16h; taxa até 05/02/2027"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-21",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-receita-federal-2026-edital",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-18",
+   "nota": "A partir das 16h, site da FGV"
+  },
+  {
+   "campo": "nota",
+   "valor": "Provas objetiva e discursiva com data provável em 21/03/2027; locais em 15/03; taxas R$ 230 (AF) e R$ 130 (AT)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-receita-federal-2026-edital",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-18",
+   "nota": ""
+  },
+  {
+   "campo": "salario_max",
+   "valor": 24113.71,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-receita-federal-2026-edital",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-18",
+   "nota": "AFRFB: R$ 22.921,71 + auxílio-alimentação R$ 1.192"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-receita-federal-2026-edital",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-18",
+   "nota": "Edital FGV com 146 vagas (30 AFRFB, 116 ATRFB); inscrições 21/12/2026 a 04/02/2027; prova provável 21/03/2027. Divergência: Folha, JC, Gran e Concursos no Brasil (18/12) noticiam o edital nº 1/2026 publicado; outro veículo (18/12) diz que o documento não foi localizado nos canais oficiais. Registrado de um só veículo até leitura do DOU/FGV"
   }
  ]
 }

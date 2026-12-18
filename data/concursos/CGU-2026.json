@@ -183,6 +183,16 @@
    "data": "2026-12-02",
    "registrado_em": "2026-12-02",
    "nota": "Edital nº 6, de 1º/12/2026, lido pelo vigia (INLABS)"
+  },
+  {
+   "campo": "nota",
+   "valor": "Provas objetiva e discursiva aplicadas em 13/12/2026; gabarito preliminar do Cebraspe em 15/12, recursos em 16-17/12",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-cgu-2026-gabarito-oficial-das-provas",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-18",
+   "nota": "Lido no trecho do buscador; outro site cita 18/12 para os gabaritos"
   }
  ]
 }
