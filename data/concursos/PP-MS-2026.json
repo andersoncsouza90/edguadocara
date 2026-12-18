@@ -24,6 +24,16 @@
    "campo": "status",
    "valor": "solicitado",
    "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-agepen-ms-novo-pedido-enviado-para-1000-vagas-de-policial-penal-143809",
+   "data": "2026-07-06",
+   "registrado_em": "2026-12-18",
+   "nota": "Data da matéria (06/07/2026): Agepen confirmou envio de novo pedido de autorização ao governo de MS para 1.000 vagas de policial penal; ainda sem autorização. Lido pelo trecho do buscador (host bloqueado na sessão)"
+  },
+  {
+   "campo": "status",
+   "valor": "solicitado",
+   "fonte_tipo": "imprensa",
    "veiculo": "Folha Dirigida/Qconcursos",
    "url": "https://folha.qconcursos.com/n/concurso-penal-ms-2026-pedido-mil-vagas",
    "data": "2026-07-08",

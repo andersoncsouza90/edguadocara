@@ -507,6 +507,26 @@
    "nota": "Data da verificação; lida pelo título no buscador ('edital para 146 vagas deve sair até a próxima semana'). Mesma declaração da Receita reproduzida pelo Magistrar"
   },
   {
+   "campo": "banca",
+   "valor": "FGV",
+   "fonte_tipo": "oficial",
+   "veiculo": "FGV (site da banca)",
+   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-18",
+   "nota": "Item 2.2 do edital: etapas executadas pela Fundação Getulio Vargas"
+  },
+  {
+   "campo": "edital_url",
+   "valor": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+   "fonte_tipo": "oficial",
+   "veiculo": "FGV (site da banca)",
+   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-18",
+   "nota": ""
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-02-04",
    "fonte_tipo": "imprensa",
@@ -517,6 +537,16 @@
    "nota": "Até 16h; taxa até 05/02/2027"
   },
   {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-04",
+   "fonte_tipo": "oficial",
+   "veiculo": "FGV (site da banca)",
+   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-18",
+   "nota": "Item 4.1 do edital"
+  },
+  {
    "campo": "inscricoes_inicio",
    "valor": "2026-12-21",
    "fonte_tipo": "imprensa",
@@ -525,6 +555,16 @@
    "data": "2026-12-18",
    "registrado_em": "2026-12-18",
    "nota": "A partir das 16h, site da FGV"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-21",
+   "fonte_tipo": "oficial",
+   "veiculo": "FGV (site da banca)",
+   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-18",
+   "nota": "Item 4.1 do edital"
   },
   {
    "campo": "nota",
@@ -547,6 +587,16 @@
    "nota": "AFRFB: R$ 22.921,71 + auxílio-alimentação R$ 1.192"
   },
   {
+   "campo": "salario_max",
+   "valor": 22921.71,
+   "fonte_tipo": "oficial",
+   "veiculo": "FGV (site da banca)",
+   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-18",
+   "nota": "Remuneração inicial AFRFB (item 3.1); ATRFB R$ 12.735,99"
+  },
+  {
    "campo": "status",
    "valor": "edital_publicado",
    "fonte_tipo": "imprensa",
@@ -555,6 +605,54 @@
    "data": "2026-12-18",
    "registrado_em": "2026-12-18",
    "nota": "Edital FGV com 146 vagas (30 AFRFB, 116 ATRFB); inscrições 21/12/2026 a 04/02/2027; prova provável 21/03/2027. Divergência: Folha, JC, Gran e Concursos no Brasil (18/12) noticiam o edital nº 1/2026 publicado; outro veículo (18/12) diz que o documento não foi localizado nos canais oficiais. Registrado de um só veículo até leitura do DOU/FGV"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "FGV (site da banca)",
+   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-18",
+   "nota": "Edital nº 1/2026-RFB, de 18/12/2026, publicado na página do concurso na FGV"
+  },
+  {
+   "campo": "vagas",
+   "valor": 146,
+   "fonte_tipo": "oficial",
+   "veiculo": "FGV (site da banca)",
+   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-18",
+   "nota": "30 AFRFB + 116 ATRFB; prova objetiva prevista para 21/03/2027"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor-Fiscal da Receita Federal",
+    "vagas": 30,
+    "cr": false
+   },
+   "fonte_tipo": "oficial",
+   "veiculo": "Edital nº 1/2026-RFB",
+   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-18",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Analista-Tributário da Receita Federal",
+    "vagas": 116,
+    "cr": false
+   },
+   "fonte_tipo": "oficial",
+   "veiculo": "Edital nº 1/2026-RFB",
+   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-18",
+   "nota": ""
   }
  ]
 }

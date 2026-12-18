@@ -62,6 +62,16 @@
    "nota": "Vagas pedidas (não autorizadas), parte do pedido de 533"
   },
   {
+   "campo": "previsao",
+   "valor": "Novo concurso da PRF previsto para 2027 (declaração da ministra do MGI; sem autorização)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-prf-administrativo-ministra-fala-sobre-edital-em-2027",
+   "data": "2026-11-12",
+   "registrado_em": "2026-12-18",
+   "nota": "Ministra Esther Dweck (Bom Dia Ministra, 12/11/2026) disse que a PRF deve ter novo concurso em 2027; fala não detalha a área administrativa, aplicação ao PRF-ADM é leitura do veículo. Pedido de 264 vagas segue sem autorização."
+  },
+  {
    "campo": "nota",
    "valor": "Pedido segue aguardando autorização do MGI; cronograma proposto (autorização set/2026, edital nov/2026) não cumprido",
    "fonte_tipo": "imprensa",

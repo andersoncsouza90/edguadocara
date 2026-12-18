@@ -22,6 +22,26 @@
    "campo": "status",
    "valor": "autorizado",
    "fonte_tipo": "imprensa",
+   "veiculo": "Nova Concursos",
+   "url": "https://www.novaconcursos.com.br/portal/noticias/concurso-policia-cientifica-es-autorizado/",
+   "data": "2026-10-29",
+   "registrado_em": "2026-12-18",
+   "nota": "Governador em exercício Ricardo Ferraço assinou a autorização no sistema E-Docs em 29/10/2026 (processo aberto em 25/06/2026); banca e edital sem data. Lido pelo trecho do buscador (host bloqueado na sessão)"
+  },
+  {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/?p=79979301",
+   "data": "2026-10-29",
+   "registrado_em": "2026-12-18",
+   "nota": "Gran: autorização formal assinada no sistema E-Docs (29/10/2026, segundo Nova Concursos); lido só pelo trecho do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
    "veiculo": "Folha Dirigida/Qconcursos",
    "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-es-2027-vagas-e-cargos",
    "data": "2026-12-15",

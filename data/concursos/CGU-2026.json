@@ -155,6 +155,16 @@
    "nota": "10 vagas no DF"
   },
   {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/4D1A93A1677C713DA37A2727D0F225B50FAFF2E3C3AD89068994CBB7EB8427CE.html",
+   "data": "2026-11-25",
+   "registrado_em": "2026-12-18",
+   "nota": "Edital nº 4 – CGU, de 25/11/2026, publicado na página do concurso cgu_26_affc no site do Cebraspe."
+  },
+  {
    "campo": "nota",
    "valor": "Edital nº 4/2026 (25/11/2026) convoca candidatos do Cargo 1 para opção de lotação de 30/11 a 04/12/2026; provas em 13/12/2026",
    "fonte_tipo": "oficial",
@@ -163,6 +173,16 @@
    "data": "2026-11-25",
    "registrado_em": "2026-11-28",
    "nota": "Lido no trecho do buscador"
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital nº 4/2026 convoca candidatos de AFFC-Auditoria para opção de lotação",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/4D1A93A1677C713DA37A2727D0F225B50FAFF2E3C3AD89068994CBB7EB8427CE.html",
+   "data": "2026-11-25",
+   "registrado_em": "2026-12-18",
+   "nota": "Edital nº 4 – CGU, de 25/11/2026: convocação para escolha de lotação (cargo AFFC-Auditoria); quem não indicar fica no Órgão Central/DF. Data conforme resultado de busca; página não aberta (host bloqueado na sessão)."
   },
   {
    "campo": "nota",
