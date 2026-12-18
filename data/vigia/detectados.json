@@ -9,7 +9,7 @@
   "titulo": "Concurso Público para a Receita Federal do Brasil",
   "url": "https://conhecimento.fgv.br/concursos/rfb26",
   "veiculo": "FGV (site da banca)",
-  "visto_em": "2026-12-18T19:57Z"
+  "visto_em": "2026-12-18T22:13Z"
  },
  "188d3717c56a": {
   "area": "controle",
@@ -46,6 +46,17 @@
   "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=600&pagina=10",
   "veiculo": "DOU",
   "visto_em": "2026-12-17T01:49Z"
+ },
+ "41f66b1198bb": {
+  "area": "fiscal",
+  "detalhe": "9.6.5. Será atribuída nota zero à questão que apresentar, no cartão de respostas, mais de uma ou nenhuma resposta assinalada, ou à questão que apresentar emenda ou rasura. 9.6.6. O candidato deverá assinalar a resposta da questão objetiva no cartão de respostas, que será o único documento válido par",
+  "fonte": "dou",
+  "orgao": "RFB",
+  "primeiro_visto": "2026-12-18T22:13Z",
+  "tipo": "comissao",
+  "titulo": "EDSUCOR1 concurso_002",
+  "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=530&pagina=145",
+  "veiculo": "DOU"
  },
  "61e77f1171ee": {
   "area": "controle",
@@ -105,7 +116,7 @@
   "titulo": "EDITAL Nº 21 TCU/AUFC, DE 16 DE DEZEMBRO DE 2026",
   "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17/12/2026&jornal=530&pagina=185",
   "veiculo": "DOU",
-  "visto_em": "2026-12-18T06:47Z"
+  "visto_em": "2026-12-18T22:13Z"
  },
  "aa349a092de1": {
   "area": "fiscal",
@@ -142,6 +153,17 @@
   "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=139",
   "veiculo": "DOU",
   "visto_em": "2026-12-06T00:18Z"
+ },
+ "d074e4731b8b": {
+  "area": "fiscal",
+  "detalhe": "EDITAL Nº 1, DE 17 DE DEZEMBRO DE 2026 CONCURSO PÚBLICO PARA PROVIMENTO DE VAGAS NOS QUADROS DA CARREIRA TRIBUTÁRIA E ADUANEIRA DA RECEITA FEDERAL DO BRASIL EDITAL Nº 1/2026 RFB O SUBSECRETÁRIO DE GESTÃO CORPORATIVA DA RECEITA FEDERAL DO BRASIL, no uso da competência que lhe foi delegada pela Portar",
+  "fonte": "dou",
+  "orgao": "RFB",
+  "primeiro_visto": "2026-12-18T22:13Z",
+  "tipo": "edital_abertura",
+  "titulo": "EDITAL Nº 1, DE 17 DE DEZEMBRO DE 2026",
+  "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=530&pagina=139",
+  "veiculo": "DOU"
  },
  "f449ea51caf6": {
   "area": "controle",
