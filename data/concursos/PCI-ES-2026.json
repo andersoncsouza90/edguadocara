@@ -89,6 +89,48 @@
    "data": "2026-12-15",
    "registrado_em": "2026-12-17",
    "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Oficial Criminal",
+    "vagas": 80,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/concursos/policia-cientifica-do-es-prepara-concurso-com-280-vagas-e-salarios-de-ate-r-10-mil-1126",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação (matéria de fim de nov/2026); A Gazeta traz a mesma divisão 80/40/160 da Folha Dirigida; lido pelo trecho do buscador (host bloqueado na sessão)"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Oficial Médico-Legista",
+    "vagas": 40,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/concursos/policia-cientifica-do-es-prepara-concurso-com-280-vagas-e-salarios-de-ate-r-10-mil-1126",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação (matéria de fim de nov/2026); A Gazeta traz a mesma divisão 80/40/160 da Folha Dirigida; lido pelo trecho do buscador (host bloqueado na sessão)"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Assistente de Perícia",
+    "vagas": 160,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/concursos/policia-cientifica-do-es-prepara-concurso-com-280-vagas-e-salarios-de-ate-r-10-mil-1126",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação (matéria de fim de nov/2026); A Gazeta traz a mesma divisão 80/40/160 da Folha Dirigida; lido pelo trecho do buscador (host bloqueado na sessão)"
   }
  ]
 }

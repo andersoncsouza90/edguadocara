@@ -1,0 +1,49 @@
+{
+ "id": "PREF-INACIOLANDIA-GO-2026",
+ "orgao": "Prefeitura de Inaciolândia/GO",
+ "sigla": "PREF-INACIOLANDIA-GO",
+ "area": "controle",
+ "esfera": "municipal",
+ "uf": "GO",
+ "cargos": [
+  "Assistente de controle interno"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  294798
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-12-24",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-inaciolandia-go-reabrem-inscricoes-para-concurso-com-74-vagas",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-11-24",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-inaciolandia-go-reabrem-inscricoes-para-concurso-com-74-vagas",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-inaciolandia-go-reabrem-inscricoes-para-concurso-com-74-vagas",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  }
+ ]
+}

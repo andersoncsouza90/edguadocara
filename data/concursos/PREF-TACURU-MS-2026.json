@@ -58,6 +58,36 @@
    "data": "2026-12-09",
    "registrado_em": "2026-12-09",
    "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-10",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tacuru-ms-prorroga-concurso-publico-com-151-vagas-e-cadastro-reserva",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-08",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tacuru-ms-prorroga-concurso-publico-com-151-vagas-e-cadastro-reserva",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tacuru-ms-prorroga-concurso-publico-com-151-vagas-e-cadastro-reserva",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
   }
  ]
 }

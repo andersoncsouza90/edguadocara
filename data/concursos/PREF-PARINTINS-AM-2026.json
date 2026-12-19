@@ -101,6 +101,20 @@
    "nota": "3 ampla concorrência + 1 negros; lido pelo resultado do buscador"
   },
   {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de Tributos Municipais",
+    "vagas": 4,
+    "cr": true
+   },
+   "fonte_tipo": "oficial",
+   "veiculo": "Edital nº 01/2026 (FGV)",
+   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pref-parintins.pdf",
+   "data": "2026-12-14",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-21",
    "fonte_tipo": "agregador",

@@ -1,0 +1,78 @@
+{
+ "id": "PREF-SILVANIA-GO-2027",
+ "orgao": "Prefeitura de Silvânia/GO",
+ "sigla": "PREF-SILVANIA-GO",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "GO",
+ "cargos": [
+  "Fiscal de tributos municipais",
+  "Analista de controle interno"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  298123
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-03-04",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-783-em-cadastro-de-reserva",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-02-10",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-783-em-cadastro-de-reserva",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-783-em-cadastro-de-reserva",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Analista de Controle Interno",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-783-em-cadastro-de-reserva",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de Tributos Municipais",
+    "vagas": 6,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-783-em-cadastro-de-reserva",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  }
+ ]
+}

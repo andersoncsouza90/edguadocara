@@ -6,13 +6,17 @@
  "esfera": "municipal",
  "uf": "SP",
  "cargos": [
-  "Auditor Fiscal de Tributos Municipais"
+  "Auditor Fiscal de Tributos Municipais",
+  "Auditor fiscal de tributos municipais",
+  "Controlador interno"
  ],
  "aliases": [
   "ISS-SOROCABA-2026"
  ],
  "banca_anterior": null,
- "pci_ids": [],
+ "pci_ids": [
+  298138
+ ],
  "encerrado": false,
  "fatos": [
   {
@@ -102,6 +106,154 @@
    "data": "2026-11-09",
    "registrado_em": "2026-12-13",
    "nota": "Blog diz que o extrato do contrato com a FCC saiu em 09/11/2026. Outras fontes ainda tratam a assinatura como pendente (homologação de 26/10 no PNCP não comprova contrato); fica como sinal até extrato oficial. Lido só no trecho do buscador."
+  },
+  {
+   "campo": "banca",
+   "valor": "FCC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-iss-sorocaba/",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação. Edital publicado, inscrições no site da FCC; lido só no trecho do buscador"
+  },
+  {
+   "campo": "banca",
+   "valor": "FCC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Foco Enem",
+   "url": "https://focoenem.com.br/concursos/concurso-iss-sorocaba-saiu-edital-inicial-de-r-81-mil/",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação. Edital publicado, inscrições no site da FCC; lido só no trecho do buscador"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-12",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-iss-sorocaba/",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação. Prova objetiva prevista para 04/04/2027; lido só no trecho do buscador"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-12",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Foco Enem",
+   "url": "https://focoenem.com.br/concursos/concurso-iss-sorocaba-saiu-edital-inicial-de-r-81-mil/",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação. Prova objetiva prevista para 04/04/2027; lido só no trecho do buscador"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-12",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sorocaba-sp-abre-concurso-com-37-vagas-e-salarios-de-ate-9842",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-06",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-iss-sorocaba/",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação. Inscrições de 06/01 a 12/02/2027, taxa R$ 93,00; lido só no trecho do buscador"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-06",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Foco Enem",
+   "url": "https://focoenem.com.br/concursos/concurso-iss-sorocaba-saiu-edital-inicial-de-r-81-mil/",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação. Inscrições de 06/01 a 12/02/2027, taxa R$ 93,00; lido só no trecho do buscador"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-06",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sorocaba-sp-abre-concurso-com-37-vagas-e-salarios-de-ate-9842",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 18 cargos (37 vagas até R$ 9.842,77 no total); cargos da área: Auditor fiscal de tributos municipais, Controlador interno",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sorocaba-sp-abre-concurso-com-37-vagas-e-salarios-de-ate-9842",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-iss-sorocaba/",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação. Título 'Concurso ISS Sorocaba: saiu edital; inicial de R$ 8,1 mil'; FCC, 1 vaga de Auditor Fiscal de Tributos Municipais (30h). Lido só no trecho do buscador (host bloqueado na sessão); data exata de publicação do edital não informada"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Foco Enem",
+   "url": "https://focoenem.com.br/concursos/concurso-iss-sorocaba-saiu-edital-inicial-de-r-81-mil/",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação. Título 'Concurso ISS Sorocaba: saiu edital; inicial de R$ 8,1 mil'; FCC, 1 vaga de Auditor Fiscal de Tributos Municipais (30h). Lido só no trecho do buscador (host bloqueado na sessão); data exata de publicação do edital não informada"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sorocaba-sp-abre-concurso-com-37-vagas-e-salarios-de-ate-9842",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal de Tributos Municipais",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sorocaba-sp-abre-concurso-com-37-vagas-e-salarios-de-ate-9842",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Controlador Interno",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sorocaba-sp-abre-concurso-com-37-vagas-e-salarios-de-ate-9842",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
   }
  ]
 }

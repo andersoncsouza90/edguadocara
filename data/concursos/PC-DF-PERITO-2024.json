@@ -20,6 +20,16 @@
  "fatos": [
   {
    "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/2024/12/19/previsto-concurso-pc-df/",
+   "data": "2024-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Governo do DF autoriza 315 vagas (Perito Criminal, Perito Médico-Legista e Papiloscopista: 105 imediatas + 210 CR); ato não citado; lido pelo título/trecho do buscador"
+  },
+  {
+   "campo": "status",
    "valor": "banca_em_definicao",
    "fonte_tipo": "imprensa",
    "veiculo": "Folha Dirigida/Qconcursos",

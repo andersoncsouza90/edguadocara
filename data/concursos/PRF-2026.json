@@ -208,6 +208,26 @@
    "data": "2026-12-04",
    "registrado_em": "2026-12-05",
    "nota": "Fase segue solicitado (sem autorização do MGI)"
+  },
+  {
+   "campo": "nota",
+   "valor": "PRF informou em nota (14/12/2026) que não há definição entre aderir ao CNU 3 ou fazer concurso próprio; pedidos de 269 vagas (PRF) e 264 (Agente Administrativo) seguem em análise no MGI",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-prf-2026-avalia-adesao-cnu-3",
+   "data": "2026-12-14",
+   "registrado_em": "2026-12-19",
+   "nota": "Nota da PRF confirmada à Folha em 14/12/2026; não muda a fase (segue Solicitado)"
+  },
+  {
+   "campo": "nota",
+   "valor": "PRF informou em nota (14/12/2026) que não há definição entre aderir ao CNU 3 ou fazer concurso próprio; pedidos de 269 vagas (PRF) e 264 (Agente Administrativo) seguem em análise no MGI",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Nova Concursos",
+   "url": "https://www.novaconcursos.com.br/portal/noticias/concurso-prf-cnu-3-edital/",
+   "data": "2026-12-14",
+   "registrado_em": "2026-12-19",
+   "nota": "Lido pelo trecho do buscador (host bloqueado na sessão); não muda a fase"
   }
  ]
 }

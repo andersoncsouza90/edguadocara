@@ -7,7 +7,9 @@
  "uf": null,
  "cargos": [
   "Auditor-Fiscal da Receita Federal",
-  "Analista-Tributário da Receita Federal"
+  "Analista-Tributário da Receita Federal",
+  "Analista-tributário da receita federal do brasil",
+  "Auditor-fiscal da receita federal do brasil"
  ],
  "aliases": [
   "RECEITA-FEDERAL-2026"
@@ -17,7 +19,9 @@
   "ano": 2022,
   "url": null
  },
- "pci_ids": [],
+ "pci_ids": [
+  298086
+ ],
  "encerrado": false,
  "fatos": [
   {
@@ -617,6 +621,16 @@
    "nota": "Edital nº 1/2026-RFB, de 18/12/2026, publicado na página do concurso na FGV"
   },
   {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "DOU",
+   "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=530&pagina=139",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-19",
+   "nota": "Edital nº 1/2026-RFB, de 17/12/2026, publicado no DOU de 18/12/2026 (Seção 3, p. 139)"
+  },
+  {
    "campo": "vagas",
    "valor": 146,
    "fonte_tipo": "oficial",
@@ -652,6 +666,56 @@
    "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
    "data": "2026-12-18",
    "registrado_em": "2026-12-18",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-04",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-21",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "salario_max",
+   "valor": 22921.71,
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas",
+   "valor": 146,
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
    "nota": ""
   }
  ]

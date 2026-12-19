@@ -23,6 +23,12 @@
   "nota": "Portaria Conjunta CAPES nº 2/2026 trata da Procuradoria Federal junto à CAPES (PF/CAPES), não da Polícia Federal; sem relação com concurso",
   "resultado": "irrelevante"
  },
+ "41f66b1198bb": {
+  "concurso": "RFB-2026",
+  "em": "2026-12-19",
+  "nota": "Trecho do mesmo Edital nº 1/2026-RFB (p. 145), não é portaria de comissão",
+  "resultado": "ja-registrado"
+ },
  "61e77f1171ee": {
   "concurso": null,
   "em": "2026-11-12",
@@ -70,6 +76,12 @@
   "em": "2026-12-04",
   "nota": "Ata da 2ª Câmara do TCU com acórdãos de aposentadoria/pessoal; não trata de concurso nem de banca",
   "resultado": "irrelevante"
+ },
+ "d074e4731b8b": {
+  "concurso": "RFB-2026",
+  "em": "2026-12-19",
+  "nota": "",
+  "resultado": "registrado"
  },
  "f449ea51caf6": {
   "concurso": null,

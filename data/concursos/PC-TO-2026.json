@@ -8,11 +8,54 @@
  "cargos": [
   "Delegado de Polícia",
   "Perito Criminal",
-  "Investigador de Polícia"
+  "Investigador de Polícia",
+  "Delegado de polícia civil",
+  "Oficial investigador de polícia civil",
+  "Perito oficial de polícia civil - agronomia",
+  "Perito oficial de polícia civil - análise de sistemas",
+  "Perito oficial de polícia civil - arquitetura",
+  "Perito oficial de polícia civil - bioquímica",
+  "Perito oficial de polícia civil - ciências contábeis",
+  "Perito oficial de polícia civil - ciências da computação",
+  "Perito oficial de polícia civil - ciências econômicas",
+  "Perito oficial de polícia civil - educação e gestão no trânsito e transporte",
+  "Perito oficial de polícia civil - engenharia agronômica",
+  "Perito oficial de polícia civil - engenharia civil",
+  "Perito oficial de polícia civil - engenharia da computação",
+  "Perito oficial de polícia civil - engenharia de alimentos",
+  "Perito oficial de polícia civil - engenharia de redes de comunicação",
+  "Perito oficial de polícia civil - engenharia de segurança no trabalho",
+  "Perito oficial de polícia civil - engenharia de telecomunicações",
+  "Perito oficial de polícia civil - engenharia de tráfego",
+  "Perito oficial de polícia civil - engenharia de transportes",
+  "Perito oficial de polícia civil - engenharia elétrica",
+  "Perito oficial de polícia civil - engenharia eletrônica",
+  "Perito oficial de polícia civil - engenharia química",
+  "Perito oficial de polícia civil - farmácia",
+  "Perito oficial de polícia civil - física",
+  "Perito oficial de polícia civil - fonoaudiologia",
+  "Perito oficial de polícia civil - informática",
+  "Perito oficial de polícia civil - medicina legal",
+  "Perito oficial de polícia civil - medicina veterinária",
+  "Perito oficial de polícia civil - química",
+  "Perito oficial de polícia civil - química industrial",
+  "Perito oficial de polícia civil - sistemas de informação",
+  "Perito oficial de polícia civil - tecnologia de processamento de dados",
+  "Perito oficial de polícia civil - zoologia",
+  "Perito oficial de polícia civil - zootecnia",
+  "Perito Oficial de Polícia Civil, área 1, Ciências Contábeis ou Ciências Econômicas",
+  "Perito Oficial de Polícia Civil, área 2, Engenharias Elétrica, Eletrônica, de Redes de Comunicação ou de Telecomunicações",
+  "Perito Oficial de Polícia Civil, área 4, Engenharia Agronômica, Agronomia, Medicina Veterinária, Zoologia ou Zootecnia",
+  "Perito Oficial de Polícia Civil, área 6, Engenharia Química, Engenharia de Alimentos, Química, Química Industrial, Farmácia ou Bioquímica",
+  "Perito Oficial de Polícia Civil, área 7, Engenharia Civil ou Arquitetura",
+  "Perito Oficial de Polícia Civil, área 11, Fonoaudiologia",
+  "Perito Oficial de Polícia Civil, área 14, Medicina Legal"
  ],
  "aliases": [],
  "banca_anterior": null,
- "pci_ids": [],
+ "pci_ids": [
+  298105
+ ],
  "encerrado": false,
  "fatos": [
   {
@@ -256,6 +299,334 @@
    "data": "2026-12-17",
    "registrado_em": "2026-12-17",
    "nota": "Governador Wanderlei Barbosa (entrevista de 17/12): edital na reta final; prazo anterior de 04/12 não se cumpriu"
+  },
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-to-2026-edital",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-19",
+   "nota": "Editais publicados sob organização do Cebraspe"
+  },
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/to/2026/12/18/concurso-pc-to-policia-civil-publica-editais-com-452-vagas",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-19",
+   "nota": "Editais publicados na página do Cebraspe (lido pelo trecho do buscador)"
+  },
+  {
+   "campo": "edital_url",
+   "valor": "https://arquivos.qconcursos.com/regulamento/arquivo/66477/pc-to-2026-delegado-de-policia-edital-n-1-edital.pdf",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-to-2026-edital",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-19",
+   "nota": "Edital nº 1 de Delegado (cópia no Qconcursos); há editais separados para Perito Oficial e Oficial Investigador"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-01",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-to-2026-edital",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-19",
+   "nota": "Inscrições de 11/01 a 01/02/2027 no site do Cebraspe"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-01",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/to/2026/12/18/concurso-pc-to-policia-civil-publica-editais-com-452-vagas",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-19",
+   "nota": "Inscrições das 10h de 11/01 às 18h de 01/02/2027 (lido pelo trecho do buscador)"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-11",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-to-2026-edital",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-19",
+   "nota": "Inscrições de 11/01 a 01/02/2027 no site do Cebraspe"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-11",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/to/2026/12/18/concurso-pc-to-policia-civil-publica-editais-com-452-vagas",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-19",
+   "nota": "Inscrições das 10h de 11/01 às 18h de 01/02/2027 (lido pelo trecho do buscador)"
+  },
+  {
+   "campo": "nota",
+   "valor": "Provas objetivas: 18/04/2027 (Delegado e Perito Oficial) e 25/04/2027 (Oficial Investigador), em Araguaína, Gurupi e Palmas; taxas R$ 320 / R$ 300 / R$ 220",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-to-2026-edital",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-19",
+   "nota": "Cronograma dos editais"
+  },
+  {
+   "campo": "salario_max",
+   "valor": 21901.7,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-to-2026-edital",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-19",
+   "nota": "Delegado R$ 21.901,70; Perito Oficial R$ 17.694,68; Oficial Investigador R$ 7.917,97 (edital)"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-to-2026-edital",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-19",
+   "nota": "Saíram os três editais (Delegado, Perito Oficial, Oficial Investigador) do Cebraspe; 452 vagas imediatas"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-da-pc-to-sairam-editais-com-452-vagas-para-nivel-superior-147215",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-19",
+   "nota": "Saíram editais com 452 vagas de nível superior (lido pelo trecho do buscador)"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Delegado de Polícia",
+    "vagas": 69,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/to/2026/12/18/concurso-pc-to-policia-civil-publica-editais-com-452-vagas",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Criminal",
+    "vagas": 60,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/to/2026/12/18/concurso-pc-to-policia-civil-publica-editais-com-452-vagas",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Investigador de Polícia",
+    "vagas": 323,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Concursos no Brasil",
+   "url": "https://concursosnobrasil.com/concursos/to/2026/12/18/concurso-pc-to-policia-civil-publica-editais-com-452-vagas",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-01",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-11",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "salario_max",
+   "valor": 21901.7,
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas",
+   "valor": 452,
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Oficial Investigador de Polícia Civil",
+    "vagas": 323,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Delegado de Polícia Civil",
+    "vagas": 69,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Oficial de Polícia Civil, área 1, Ciências Contábeis ou Ciências Econômicas",
+    "vagas": 2,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Oficial de Polícia Civil, área 2, Engenharias Elétrica, Eletrônica, de Redes de Comunicação ou de Telecomunicações",
+    "vagas": 3,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Oficial de Polícia Civil, área 4, Engenharia Agronômica, Agronomia, Medicina Veterinária, Zoologia ou Zootecnia",
+    "vagas": 3,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Oficial de Polícia Civil, área 6, Engenharia Química, Engenharia de Alimentos, Química, Química Industrial, Farmácia ou Bioquímica",
+    "vagas": 2,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Oficial de Polícia Civil, área 7, Engenharia Civil ou Arquitetura",
+    "vagas": 3,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Oficial de Polícia Civil, área 11, Fonoaudiologia",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Perito Oficial de Polícia Civil, área 14, Medicina Legal",
+    "vagas": 40,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": ""
   }
  ]
 }
