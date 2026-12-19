@@ -99,6 +99,56 @@
    "data": "2026-12-18",
    "registrado_em": "2026-12-18",
    "nota": "Data da verificação; a matéria diz 'sexta-feira (10)' sem o mês no trecho do buscador. Previsão orçamentária, não contratação: não muda a fase. Direção Concursos traz matéria equivalente"
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "FGV",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-pcdf-perito-criminal-propostas-bancas-2026/amp/",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação. Gran: uma das 4 bancas que enviaram proposta (Access, Verbena, FGV, IDCAP); banca não escolhida"
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "Instituto Access",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-pcdf-perito-criminal-propostas-bancas-2026/amp/",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação. Gran: uma das 4 bancas que enviaram proposta (Access, Verbena, FGV, IDCAP); banca não escolhida"
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "Instituto Verbena",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-pcdf-perito-criminal-propostas-bancas-2026/amp/",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação. Gran: uma das 4 bancas que enviaram proposta (Access, Verbena, FGV, IDCAP); banca não escolhida"
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "IDCAP",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-pcdf-perito-criminal-propostas-bancas-2026/amp/",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação. Gran: uma das 4 bancas que enviaram proposta (Access, Verbena, FGV, IDCAP); banca não escolhida"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_em_definicao",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-pcdf-perito-criminal-propostas-bancas-2026/amp/",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-19",
+   "nota": "Data da verificação. Gran: PCDF informou (maio/2026) preparo do termo de referência para escolher a banca; quatro bancas enviaram proposta. Lido pelo trecho do buscador"
   }
  ]
 }
