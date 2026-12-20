@@ -44,6 +44,16 @@
    "nota": "100 imediatas + 100 cadastro de reserva (anúncio do governador)"
   },
   {
+   "campo": "vagas",
+   "valor": 100,
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-sefaz-to-governador-anuncia-autorizacao-para-200-vagas-140732",
+   "data": "2026-02-20",
+   "registrado_em": "2026-12-20",
+   "nota": "Governador anunciou aval para 200 vagas de Auditor Fiscal: 100 imediatas e 100 de cadastro de reserva; anúncio sem ato oficial publicado."
+  },
+  {
    "campo": "nota",
    "valor": "Governo teria criado comissão para tratar de questões administrativas do concurso (citando AF Notícias), sem portaria citada",
    "fonte_tipo": "imprensa",

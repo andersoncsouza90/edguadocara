@@ -68,6 +68,26 @@
    "data": "2026-11-10",
    "registrado_em": "2026-11-10",
    "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Concurso suspenso",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedra-branca-do-amapari-ap-suspende-concurso-publico",
+   "data": "2026-12-19",
+   "registrado_em": "2026-12-20",
+   "nota": "Prefeitura suspendeu temporariamente inscrições, pagamentos e etapas; inscrições, taxas pagas e isenções ficam preservadas (Fiscal de Tributos: 1 vaga)."
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedra-branca-do-amapari-ap-suspende-concurso-publico",
+   "data": "2026-12-20",
+   "registrado_em": "2026-12-20",
+   "nota": ""
   }
  ]
 }

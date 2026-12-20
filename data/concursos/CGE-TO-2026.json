@@ -68,6 +68,20 @@
    "nota": "30 imediatas + 10 cadastro de reserva (40 no total)"
   },
   {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Analista de Controle Interno",
+    "vagas": 30,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-cge-to-autorizado",
+   "data": "2026-05-28",
+   "registrado_em": "2026-12-20",
+   "nota": "Autorização do governador prevê 40 vagas de Analista de Controle Interno: 30 imediatas e 10 de cadastro de reserva"
+  },
+  {
    "campo": "status",
    "valor": "comissao_formada",
    "fonte_tipo": "imprensa",
@@ -86,6 +100,16 @@
    "data": "2026-06-11",
    "registrado_em": "2026-11-29",
    "nota": "Formada comissão para concurso com 40 vagas de analista (título da matéria)"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_em_definicao",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-cge-to-2026-trabalhos-comissao",
+   "data": "2026-06-16",
+   "registrado_em": "2026-12-20",
+   "nota": "Comissão Secad/CGE-TO definiu os procedimentos para contratar a banca; próximo passo são os estudos técnicos e o termo de referência"
   },
   {
    "campo": "status",
