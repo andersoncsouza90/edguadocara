@@ -16,6 +16,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca",
+   "valor": "IETEC",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-inaciolandia-go-reabrem-inscricoes-para-concurso-com-74-vagas",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-20",
+   "nota": "PCI: inscrições do Concurso 001/2026 (Prefeitura e Câmara, inclui controle interno) reabertas pela Retificação 04/2026 até 24/12/2026, pelo site do IETEC"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2026-12-24",
    "fonte_tipo": "agregador",
