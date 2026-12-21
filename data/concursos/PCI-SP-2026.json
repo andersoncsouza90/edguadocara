@@ -148,6 +148,16 @@
    "data": "2026-12-07",
    "registrado_em": "2026-12-07",
    "nota": "Data da verificação; lido pelo resultado de busca (host bloqueado na sessão)"
+  },
+  {
+   "campo": "nota",
+   "valor": "Comissões organizadoras ainda trabalham na escolha da banca; Vunesp é favorita mas não confirmada; sem data para o edital",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-cientifica-sp-comissoes-escolha-da-banca",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-21",
+   "nota": "Informação repassada pela Superintendência da Polícia Técnico-Científica; não cita dispensa, TR ou contratação em andamento."
   }
  ]
 }

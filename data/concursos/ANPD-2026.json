@@ -308,6 +308,36 @@
    "data": "2026-12-17",
    "registrado_em": "2026-12-17",
    "nota": "Data da verificação. Título do Gran: 'Concurso ANPD 2026: edital sai até 23 de dezembro!' (lido título e trecho do buscador). Confirma a nota da ANPD à Folha Dirigida de 15/12/2026."
+  },
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-anpd-urgente-publicado-edital-para-50-vagas-e-cadastros-147221",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-21",
+   "nota": "Banca do edital de abertura"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-anpd-urgente-publicado-edital-para-50-vagas-e-cadastros-147221",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-21",
+   "nota": "JC Concursos: 'Urgente! Publicado edital para 50 vagas e cadastros' (Especialista em Regulação de Proteção de Dados, Cebraspe); datas de inscrição a conferir no edital"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-anpd-edital-publicado-2026/",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-21",
+   "nota": "Gran: 'Edital ANPD 2026: 50 vagas e inicial de R$ 17,7 mil', edital publicado em 21/12/2026"
   }
  ]
 }
