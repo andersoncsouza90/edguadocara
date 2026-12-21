@@ -1,0 +1,47 @@
+{
+ "id": "TCM-RJ-2026",
+ "orgao": "Tribunal de Contas do Município do Rio de Janeiro",
+ "sigla": "TCM-RJ",
+ "area": "controle",
+ "esfera": "municipal",
+ "uf": "RJ",
+ "cargos": [
+  "Auditor de Controle Externo"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "nota",
+   "valor": "Cargos e vagas do novo concurso ainda não definidos; Auditor de Controle Externo é referência da seleção que se preparava em 2019",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tcm-rj-ldo-2027",
+   "data": "2026-07-22",
+   "registrado_em": "2026-12-21",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tcm-rj-ldo-2027",
+   "data": "2026-07-22",
+   "registrado_em": "2026-12-21",
+   "nota": "Previsto na LDO 2027 do município; não significa edital autorizado (LDOs de 2023 e 2024 também previram, sem edital)"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-tcm-rj-ldo-2027",
+   "data": "2026-07-22",
+   "registrado_em": "2026-12-21",
+   "nota": "LDO 2027 prevê concurso (lido só pelo trecho do buscador)"
+  }
+ ]
+}

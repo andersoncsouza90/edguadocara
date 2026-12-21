@@ -39,6 +39,16 @@
    "nota": "Gran: autorização formal assinada no sistema E-Docs (29/10/2026, segundo Nova Concursos); lido só pelo trecho do buscador"
   },
   {
+   "campo": "salario_max",
+   "valor": 11159.77,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-es-2027-vagas-e-cargos",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-21",
+   "nota": "Inicial dos peritos (Criminal e Médico-Legista); Assistente de Perícia R$ 3.955,95. Diverge: Gran lista R$ 10.159,77 e A Gazeta até R$ 10 mil (trechos do buscador)"
+  },
+  {
    "campo": "status",
    "valor": "autorizado",
    "fonte_tipo": "imprensa",

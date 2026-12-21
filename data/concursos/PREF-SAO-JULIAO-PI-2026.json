@@ -28,6 +28,30 @@
    "nota": ""
   },
   {
+   "campo": "banca",
+   "valor": "IBED",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-juliao-pi-retoma-concurso-publico-com-110-vagas-efetivas",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-21",
+   "nota": "PCI: inscrições pelo site do Instituto Brasileiro de Estudos e Desenvolvimento (IBED), conforme edital retificado de 15/12/2026"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Técnico de controle interno",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-juliao-pi-retoma-concurso-publico-com-110-vagas-efetivas",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-21",
+   "nota": ""
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-22",
    "fonte_tipo": "agregador",

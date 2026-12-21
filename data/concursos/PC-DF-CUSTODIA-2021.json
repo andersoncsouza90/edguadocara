@@ -1,0 +1,47 @@
+{
+ "id": "PC-DF-CUSTODIA-2021",
+ "orgao": "Polícia Civil do Distrito Federal (Agente de Custódia)",
+ "sigla": "PC-DF",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "DF",
+ "cargos": [
+  "Agente Policial de Custódia"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "banca_em_definicao",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-agente-de-custodia-2026-bancas-na-disputa",
+   "data": "2026-07-13",
+   "registrado_em": "2026-12-21",
+   "nota": "Dez bancas na disputa, propostas até 30/06/2026; autorizado em ago/2021 (lido só pelo trecho do buscador)"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_em_definicao",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-pc-df-ao-menos-dez-bancas-na-disputa-para-carreira-de-agente-de-custodia-143939",
+   "data": "2026-07-13",
+   "registrado_em": "2026-12-21",
+   "nota": "Ao menos dez bancas na disputa; data aproximada pela matéria da Folha (lido só pelo trecho do buscador). Direção mostra Cebraspe, não confirmado"
+  },
+  {
+   "campo": "vagas",
+   "valor": 50,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-agente-de-custodia-2026-bancas-na-disputa",
+   "data": "2026-07-13",
+   "registrado_em": "2026-12-21",
+   "nota": "50 vagas + 100 CR (lido só pelo trecho do buscador)"
+  }
+ ]
+}

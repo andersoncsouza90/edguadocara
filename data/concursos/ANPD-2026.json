@@ -320,6 +320,96 @@
    "nota": "Banca do edital de abertura"
   },
   {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/ANPD_26",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-21",
+   "nota": "Página do concurso no site da banca (lido pelo trecho do buscador)"
+  },
+  {
+   "campo": "edital_url",
+   "valor": "https://www.cebraspe.org.br/concursos/ANPD_26",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/ANPD_26",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-21",
+   "nota": "Página do concurso, com o Edital nº 1 – Abertura"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-25",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/ANPD_26",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-21",
+   "nota": "De 28/12/2026 até 25/01/2027 às 18h (lido pelo trecho do buscador)"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-25",
+   "fonte_tipo": "oficial",
+   "veiculo": "ANPD (site do órgão)",
+   "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-edital-do-1o-concurso-publico-de-sua-historia-com-50-vagas-para-especialistas",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-21",
+   "nota": "Inscrições de 28/12 a 25/01/2027 (lido pelo trecho do buscador)"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-28",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/ANPD_26",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-21",
+   "nota": "De 28/12/2026 até 25/01/2027 às 18h (lido pelo trecho do buscador)"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-28",
+   "fonte_tipo": "oficial",
+   "veiculo": "ANPD (site do órgão)",
+   "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-edital-do-1o-concurso-publico-de-sua-historia-com-50-vagas-para-especialistas",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-21",
+   "nota": "Inscrições de 28/12 a 25/01/2027 (lido pelo trecho do buscador)"
+  },
+  {
+   "campo": "nota",
+   "valor": "Provas objetivas e discursivas em 18/04/2027, em todas as capitais; taxa de R$ 160",
+   "fonte_tipo": "oficial",
+   "veiculo": "ANPD (site do órgão)",
+   "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-edital-do-1o-concurso-publico-de-sua-historia-com-50-vagas-para-especialistas",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-21",
+   "nota": "Notícia da ANPD (lido pelo trecho do buscador)"
+  },
+  {
+   "campo": "nota",
+   "valor": "Divisão das 50 vagas: Direito 25; Dados e Regulação 10; qualquer formação 10; TI 5",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-anpd-2026-edital",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-21",
+   "nota": "Conforme a matéria do edital; Conexão Tocantins diverge no fim das inscrições (28/01), ANPD e Cebraspe confirmam 25/01"
+  },
+  {
+   "campo": "salario_max",
+   "valor": 17726.42,
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/ANPD_26",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-21",
+   "nota": "Remuneração de até R$ 17.726,42 (lido pelo trecho do buscador)"
+  },
+  {
    "campo": "status",
    "valor": "edital_publicado",
    "fonte_tipo": "imprensa",
@@ -338,6 +428,40 @@
    "data": "2026-12-21",
    "registrado_em": "2026-12-21",
    "nota": "Gran: 'Edital ANPD 2026: 50 vagas e inicial de R$ 17,7 mil', edital publicado em 21/12/2026"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/ANPD_26",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-21",
+   "nota": "Edital nº 1 – Abertura na página do concurso (lido pelo trecho do buscador)"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "ANPD (site do órgão)",
+   "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-edital-do-1o-concurso-publico-de-sua-historia-com-50-vagas-para-especialistas",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-21",
+   "nota": "ANPD: publica edital do 1º concurso de sua história (lido pelo trecho do buscador)"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Especialista em Regulação de Proteção de Dados",
+    "vagas": 50,
+    "cr": true
+   },
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/ANPD_26",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-21",
+   "nota": ""
   }
  ]
 }

@@ -1,0 +1,51 @@
+{
+ "id": "PC-MT-2026",
+ "orgao": "Polícia Civil do Estado de Mato Grosso",
+ "sigla": "PC-MT",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "MT",
+ "cargos": [
+  "Delegado de Polícia"
+ ],
+ "aliases": [],
+ "banca_anterior": {
+  "nome": "Cebraspe",
+  "ano": 2017,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-mt-2026-comissao-delegado",
+   "data": "2026-02-13",
+   "registrado_em": "2026-12-21",
+   "nota": "Portaria com os dez membros da comissão no Diário Oficial de 13/02/2026; vagas e banca a definir"
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-pc-mt-formada-comissao-organizadora-para-selecao-de-delegado-140567",
+   "data": "2026-02-13",
+   "registrado_em": "2026-12-21",
+   "nota": "Formada comissão organizadora para seleção de delegado (lido só título e trecho do buscador)"
+  },
+  {
+   "campo": "nota",
+   "valor": "Delegada-geral: 'já estamos em tratativas para abertura de novos concursos públicos'; sem prazo nem vagas",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-mt-2026-tratativas-novo-edital",
+   "data": "2026-07-27",
+   "registrado_em": "2026-12-21",
+   "nota": "Em 17/12/2026 a lista da Folha ainda trazia o concurso em planejamento, banca a definir"
+  }
+ ]
+}

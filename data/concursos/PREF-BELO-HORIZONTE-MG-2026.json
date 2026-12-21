@@ -1,0 +1,39 @@
+{
+ "id": "PREF-BELO-HORIZONTE-MG-2026",
+ "orgao": "Prefeitura de Belo Horizonte/MG – Secretaria Municipal de Fazenda",
+ "sigla": "PREF-BELO-HORIZONTE-MG",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "MG",
+ "cargos": [
+  "Analista Fazendário"
+ ],
+ "aliases": [
+  "ISS-BH-2026"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Guruja",
+   "url": "https://guruja.com.br/concurso-iss-belo-horizonte-como-se-preparar/",
+   "data": "2026-05-27",
+   "registrado_em": "2026-12-21",
+   "nota": "Portaria Conjunta SMFA/SMPOG nº 2/2026 formou a comissão; sem banca nem vagas"
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-iss-bh-2026-comissao-formada",
+   "data": "2026-05-27",
+   "registrado_em": "2026-12-21",
+   "nota": "Portaria Conjunta SMFA/SMPOG nº 2/2026 formou a comissão; sem banca nem vagas"
+  }
+ ]
+}

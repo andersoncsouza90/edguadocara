@@ -139,6 +139,16 @@
   },
   {
    "campo": "nota",
+   "valor": "Concurso suspenso",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lagoa-santa-mg-suspende-concurso-publico-do-edital-n-001-2026",
+   "data": "2026-12-16",
+   "registrado_em": "2026-12-21",
+   "nota": "PCI (atualização de 16/12/2026): concurso temporariamente suspenso pelo Decreto Municipal nº 6.263, de 15/12/2026, inclusive a abertura das inscrições; retomada depende de ato oficial e novo cronograma"
+  },
+  {
+   "campo": "nota",
    "valor": "Edital com 34 cargos (79 vagas até R$ 8.860,79 no total); cargos da área: Auditor de controle interno - contabilidade, Auditor de controle interno - engenharia, Auditor de controle interno - saúde, Auditor fiscal da receita municipal",
    "fonte_tipo": "agregador",
    "veiculo": "PCI Concursos",

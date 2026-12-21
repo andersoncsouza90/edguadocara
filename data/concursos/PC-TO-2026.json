@@ -351,6 +351,16 @@
    "nota": "Inscrições das 10h de 11/01 às 18h de 01/02/2027 (lido pelo trecho do buscador)"
   },
   {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-01",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/pc_to_26_oficial",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-21",
+   "nota": "Oficial Investigador; data da publicação dos editais (lido pelo trecho do buscador)"
+  },
+  {
    "campo": "inscricoes_inicio",
    "valor": "2027-01-11",
    "fonte_tipo": "imprensa",
@@ -369,6 +379,16 @@
    "data": "2026-12-18",
    "registrado_em": "2026-12-19",
    "nota": "Inscrições das 10h de 11/01 às 18h de 01/02/2027 (lido pelo trecho do buscador)"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-11",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/pc_to_26_oficial",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-21",
+   "nota": "Oficial Investigador; data da publicação dos editais (lido pelo trecho do buscador)"
   },
   {
    "campo": "nota",

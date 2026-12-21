@@ -126,6 +126,16 @@
    "data": "2026-11-12",
    "registrado_em": "2026-11-12",
    "nota": "Edital nº 1 de abertura (Ed_1_PCPE_26_abertura) hospedado no site do Cebraspe; data da verificação"
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital nº 4 (17/12/2026) reabriu só o envio de documentos por upload; as inscrições terminaram em 16/12/2026",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/pc_pe_26",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-21",
+   "nota": "Não reabre inscrições; novo prazo do upload não localizado (lido pelo trecho do buscador)"
   }
  ]
 }
