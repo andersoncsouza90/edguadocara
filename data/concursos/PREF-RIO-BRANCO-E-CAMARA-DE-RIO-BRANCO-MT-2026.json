@@ -123,6 +123,26 @@
    "data": "2026-12-10",
    "registrado_em": "2026-12-10",
    "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Concurso suspenso por liminar da Justiça, a pedido do MP-MT: inscrições, provas e contrato com a CEIBTEC parados",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Atual MT",
+   "url": "https://atualmt.com.br/2026/12/21/apos-acao-do-mp-justica-suspende-concurso-da-prefeitura-e-da-camara",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-22",
+   "nota": "MP questiona a contratação direta da banca (R$ 62.544,97); lido só pelo trecho do buscador"
+  },
+  {
+   "campo": "nota",
+   "valor": "Concurso suspenso por liminar da Justiça, a pedido do MP-MT: inscrições, provas e contrato com a CEIBTEC parados",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-de-rio-branco-mt-suspende-concurso-do-edital-n-001-2026",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "A matéria noticia a suspensão do edital nº 001/2026; auditor fiscal era só cadastro de reserva"
   }
  ]
 }

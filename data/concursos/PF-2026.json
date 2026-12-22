@@ -1,0 +1,68 @@
+{
+ "id": "PF-2026",
+ "orgao": "Polícia Federal",
+ "sigla": "PF",
+ "area": "policial",
+ "esfera": "federal",
+ "uf": null,
+ "cargos": [
+  "Agente de Polícia Federal",
+  "Escrivão de Polícia Federal",
+  "Papiloscopista Policial Federal",
+  "Perito Criminal Federal",
+  "Delegado de Polícia Federal"
+ ],
+ "aliases": [
+  "PF-2027",
+  "POLICIA-FEDERAL-2027"
+ ],
+ "banca_anterior": {
+  "nome": "Cebraspe",
+  "ano": 2025,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "nota",
+   "valor": "MP 1.405/2026 criou 600 cargos policiais na PF (290 agente, 165 perito, 100 escrivão, 35 delegado, 10 papiloscopista); criação de cargos não é autorização de concurso nem número de vagas",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pf-2027-diretor-espera-novo-edital",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-22",
+   "nota": "Os cargos listados no registro são as carreiras do concurso de 2025; ainda não há definição para o novo"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pf-2027-diretor-espera-novo-edital",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-22",
+   "nota": "Diretor-geral Andrei Rodrigues disse esperar novo concurso em 2027; sem pedido, autorização, cargos ou vagas"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Monster Concursos",
+   "url": "https://www.monsterconcursos.com.br/blog/concurso-pf-2026-p19817",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-22",
+   "nota": "Diretor-geral sinaliza nova seleção em 2027; lido só pelo trecho do buscador"
+  },
+  {
+   "campo": "nota",
+   "valor": "PF pediu a nomeação de mais 447 excedentes do concurso de 2025, com ingresso previsto para junho/2027",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pf-2027-diretor-espera-novo-edital",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "Trata do concurso anterior; não muda a fase"
+  }
+ ]
+}

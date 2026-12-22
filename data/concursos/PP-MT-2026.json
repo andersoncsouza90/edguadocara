@@ -22,6 +22,16 @@
    "data": "2026-06-09",
    "registrado_em": "2026-12-22",
    "nota": "Governador anunciou autorização de novo concurso; matéria não cita ato oficial, vagas nem prazo (por isso previsto, não autorizado)"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-sejus-mt-governador-anuncia-nova-selecao-para-policia-penal-143215",
+   "data": "2026-06-09",
+   "registrado_em": "2026-12-22",
+   "nota": "Governador anuncia nova seleção para a Polícia Penal, sem ato oficial citado; lido só pelo trecho do buscador"
   }
  ]
 }

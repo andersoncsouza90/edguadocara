@@ -24,6 +24,56 @@
    "nota": "Seleções autorizadas pelo governo, sem identificar o ato; não há previsão de Auditor Fiscal; vagas em discussão"
   },
   {
+   "campo": "banca",
+   "valor": "FCC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Magistrar Cursos",
+   "url": "https://magistrarcursos.com.br/blog/concursos-fiscais/",
+   "data": "2026-11-10",
+   "registrado_em": "2026-12-22",
+   "nota": "lido só pelo trecho do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Magistrar Cursos",
+   "url": "https://magistrarcursos.com.br/blog/concursos-fiscais/",
+   "data": "2026-11-10",
+   "registrado_em": "2026-12-22",
+   "nota": "FCC contratada, com contrato publicado no PNCP em 10/11/2026 (data segundo a matéria); lido só pelo trecho do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-fiscais",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-22",
+   "nota": "Status 'banca contratada' (FCC) para o Unificado MA; contrato nº 009/2026 Sead x FCC citado em outra matéria da Folha (22/12). Data da atualização da página"
+  },
+  {
+   "campo": "vagas",
+   "valor": 7,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-fiscais",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-22",
+   "nota": "46 oportunidades de analista executivo: 7 imediatas + 39 de cadastro de reserva"
+  },
+  {
+   "campo": "banca",
+   "valor": "FCC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-unificado-ma-2026-justica-libera-novos-editais",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "Sefaz-MA está entre os próximos editais do contrato nº 009/2026 com a FCC; o TCE-MA questiona a contratação e o mérito ainda será julgado"
+  },
+  {
    "campo": "nota",
    "valor": "Liminar divulgada em 18/12/2026 permite novos editais no Maranhão, com minuta enviada ao TCE-MA 5 dias antes; Sefaz-MA está na lista de próximas seleções, sem data nem vagas",
    "fonte_tipo": "imprensa",
@@ -32,6 +82,16 @@
    "data": "2026-12-22",
    "registrado_em": "2026-12-22",
    "nota": "Não cita Auditor Fiscal"
+  },
+  {
+   "campo": "vagas",
+   "valor": 7,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Nova Concursos",
+   "url": "https://www.novaconcursos.com.br/portal/concursos/unificado-ma/",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "7 imediatas + 39 CR; previsto, sem data. Data da verificação; lido só pelo trecho do buscador"
   }
  ]
 }

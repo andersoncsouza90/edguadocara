@@ -1,0 +1,39 @@
+{
+ "id": "PREF-VILA-VELHA-ES-2026",
+ "orgao": "Prefeitura de Vila Velha/ES",
+ "sigla": "PREF-VILA-VELHA-ES",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "ES",
+ "cargos": [
+  "Auditor Fiscal da Receita Municipal"
+ ],
+ "aliases": [
+  "ISS-VILA-VELHA-2027"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-vila-velha-es-edital-auditor-anuncio-2026",
+   "data": "2026-01-08",
+   "registrado_em": "2026-12-22",
+   "nota": "Prefeito Arnaldinho Borgo anunciou em entrevista concurso com cargo de auditor fiscal; sem vagas nem banca"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Tribuna Online",
+   "url": "https://tribunaonline.com.br/economia/concursos/concurso-vila-velha-auditor-fiscal-salario-ate-19-mil-2027/",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "Prefeitura prepara a seleção de auditor fiscal para 2027. Data da verificação; lido só pelo trecho do buscador"
+  }
+ ]
+}

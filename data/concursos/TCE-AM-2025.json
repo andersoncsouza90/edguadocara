@@ -1,0 +1,53 @@
+{
+ "id": "TCE-AM-2025",
+ "orgao": "Tribunal de Contas do Estado do Amazonas",
+ "sigla": "TCE-AM",
+ "area": "controle",
+ "esfera": "estadual",
+ "uf": "AM",
+ "cargos": [
+  "Auditor de Controle Externo"
+ ],
+ "aliases": [
+  "TCE-AM-2026"
+ ],
+ "banca_anterior": {
+  "nome": "FGV",
+  "ano": 2021,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tce-am-2025-autorizado",
+   "data": "2025-09-16",
+   "registrado_em": "2026-12-22",
+   "nota": "Pleno aprovou a abertura do concurso na 27ª Sessão Ordinária (16/09/2025); comissão e banca a definir"
+  },
+  {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-do-tce-am-plenario-autoriza-preparativos-para-novo-edital-137484",
+   "data": "2025-09-16",
+   "registrado_em": "2026-12-22",
+   "nota": "Aprovação na 27ª Sessão Ordinária do Pleno, em 16/09/2025; lido só pelo trecho do buscador"
+  },
+  {
+   "campo": "nota",
+   "valor": "Vagas não definidas: a imprensa cita 180 ou 199 cargos vagos, que não são vagas do edital",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Magistrar Cursos",
+   "url": "https://magistrarcursos.com.br/blog/concurso-tce-am/",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "Data da verificação; lido só pelo trecho do buscador"
+  }
+ ]
+}
