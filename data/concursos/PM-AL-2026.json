@@ -17,6 +17,46 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "inscricoes_fim",
+   "valor": "2026-10-16",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/pmal-reabre-inscricoes-em-concurso-publico-para-admissao-aos-cursos-de-formacao-de-oficiais-e-pracas/",
+   "data": "2026-09-17",
+   "registrado_em": "2026-12-22",
+   "nota": "Inscrições reabertas"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-09-14",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/pmal-reabre-inscricoes-em-concurso-publico-para-admissao-aos-cursos-de-formacao-de-oficiais-e-pracas/",
+   "data": "2026-09-17",
+   "registrado_em": "2026-12-22",
+   "nota": "Inscrições reabertas"
+  },
+  {
+   "campo": "nota",
+   "valor": "Provas objetiva e discursiva em 17/01/2027, em Arapiraca e Maceió",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/pmal-reabre-inscricoes-em-concurso-publico-para-admissao-aos-cursos-de-formacao-de-oficiais-e-pracas/",
+   "data": "2026-09-17",
+   "registrado_em": "2026-12-22",
+   "nota": "Notícia da banca"
+  },
+  {
+   "campo": "vagas",
+   "valor": 530,
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/pmal-reabre-inscricoes-em-concurso-publico-para-admissao-aos-cursos-de-formacao-de-oficiais-e-pracas/",
+   "data": "2026-09-17",
+   "registrado_em": "2026-12-22",
+   "nota": "Total de imediatas, mais cadastro de reserva"
+  },
+  {
    "campo": "nota",
    "valor": "Editais nº 17 (04/11/2026) e nº 18 (10/11/2026) retificam subitens 12.1, 12.1.1, 13.1.1, 13.1.2 e 14.1.1 do Edital nº 1",
    "fonte_tipo": "oficial",

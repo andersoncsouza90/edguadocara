@@ -1,0 +1,93 @@
+{
+ "id": "PCI-MA-2026",
+ "orgao": "Perícia Oficial de Natureza Criminal do Maranhão",
+ "sigla": "PCI-MA",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "MA",
+ "cargos": [
+  "Perito Criminal",
+  "Médico Legista",
+  "Odontolegista",
+  "Agente de Perícia Criminal",
+  "Agente de Perícia Médico-Legal"
+ ],
+ "aliases": [
+  "PERICIA-OFICIAL-MA-2026"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/governo-do-maranhao-divulga-concurso-publico-para-pericia-oficial-de-natureza-criminal/",
+   "data": "2026-07-31",
+   "registrado_em": "2026-12-22",
+   "nota": "Notícia da banca de 31/07/2026"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-10-05",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/governo-do-maranhao-divulga-concurso-publico-para-pericia-oficial-de-natureza-criminal/",
+   "data": "2026-07-31",
+   "registrado_em": "2026-12-22",
+   "nota": "Notícia da banca de 31/07/2026"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-07-31",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/governo-do-maranhao-divulga-concurso-publico-para-pericia-oficial-de-natureza-criminal/",
+   "data": "2026-07-31",
+   "registrado_em": "2026-12-22",
+   "nota": "Notícia da banca de 31/07/2026"
+  },
+  {
+   "campo": "nota",
+   "valor": "Provas objetiva e discursiva em 10/01/2027",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/governo-do-maranhao-divulga-concurso-publico-para-pericia-oficial-de-natureza-criminal/",
+   "data": "2026-07-31",
+   "registrado_em": "2026-12-22",
+   "nota": "Notícia da banca de 31/07/2026"
+  },
+  {
+   "campo": "salario_max",
+   "valor": 14675.58,
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/governo-do-maranhao-divulga-concurso-publico-para-pericia-oficial-de-natureza-criminal/",
+   "data": "2026-07-31",
+   "registrado_em": "2026-12-22",
+   "nota": "Médico Legista, Odontolegista e Perito Criminal"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/governo-do-maranhao-divulga-concurso-publico-para-pericia-oficial-de-natureza-criminal/",
+   "data": "2026-07-31",
+   "registrado_em": "2026-12-22",
+   "nota": "Notícia da banca de 31/07/2026"
+  },
+  {
+   "campo": "vagas",
+   "valor": 76,
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/governo-do-maranhao-divulga-concurso-publico-para-pericia-oficial-de-natureza-criminal/",
+   "data": "2026-07-31",
+   "registrado_em": "2026-12-22",
+   "nota": "Total de vagas imediatas, mais cadastro de reserva"
+  }
+ ]
+}

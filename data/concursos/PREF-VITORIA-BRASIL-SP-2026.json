@@ -1,0 +1,121 @@
+{
+ "id": "PREF-VITORIA-BRASIL-SP-2026",
+ "orgao": "Prefeitura de Vitória Brasil/SP",
+ "sigla": "PREF-VITORIA-BRASIL-SP",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "SP",
+ "cargos": [
+  "Agente de Tributos"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "CEPASF",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vitoria-brasil-sp-abre-concurso-com-salarios-de-ate-6831",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-22",
+   "nota": "Inscrições pelo portal do CEPASF"
+  },
+  {
+   "campo": "banca",
+   "valor": "CEPASF",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-de-vitoria-brasil-sp-abre-concurso-com-18-vagas",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-22",
+   "nota": "CEPASF é responsável pela organização"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-14",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vitoria-brasil-sp-abre-concurso-com-salarios-de-ate-6831",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-22",
+   "nota": "Inscrições pelo portal do CEPASF"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-14",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-de-vitoria-brasil-sp-abre-concurso-com-18-vagas",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-22",
+   "nota": "CEPASF é responsável pela organização"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-24",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vitoria-brasil-sp-abre-concurso-com-salarios-de-ate-6831",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-22",
+   "nota": "Inscrições pelo portal do CEPASF"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-24",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-de-vitoria-brasil-sp-abre-concurso-com-18-vagas",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-22",
+   "nota": "CEPASF é responsável pela organização"
+  },
+  {
+   "campo": "nota",
+   "valor": "Prova objetiva prevista para 31/01/2027",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vitoria-brasil-sp-abre-concurso-com-salarios-de-ate-6831",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-22",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vitoria-brasil-sp-abre-concurso-com-salarios-de-ate-6831",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-22",
+   "nota": "Inscrições pelo portal do CEPASF"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-de-vitoria-brasil-sp-abre-concurso-com-18-vagas",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-22",
+   "nota": "CEPASF é responsável pela organização"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Agente de Tributos",
+    "vagas": 1,
+    "cr": true
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vitoria-brasil-sp-abre-concurso-com-salarios-de-ate-6831",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-22",
+   "nota": "Edital: Agente de Tributos (1 vaga)"
+  }
+ ]
+}

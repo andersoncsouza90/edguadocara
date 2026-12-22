@@ -1,0 +1,92 @@
+{
+ "id": "PM-ES-SD-2026",
+ "orgao": "Polícia Militar do Espírito Santo (Soldado)",
+ "sigla": "PM-ES",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "ES",
+ "cargos": [
+  "Soldado Combatente (QPMP-C)",
+  "Soldado Músico"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Idecan",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-es-inscricoes-passo-a-passo-2026",
+   "data": "2026-06-08",
+   "registrado_em": "2026-12-22",
+   "nota": "Inscrições pelo portal da banca Idecan"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-es-inscricoes-passo-a-passo-2026",
+   "data": "2026-06-08",
+   "registrado_em": "2026-12-22",
+   "nota": "1.008 vagas de Soldado, inscrições pelo Idecan"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Soldado Combatente (QPMP-C)",
+    "vagas": 1000,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-es-inscricoes-passo-a-passo-2026",
+   "data": "2026-06-08",
+   "registrado_em": "2026-12-22",
+   "nota": "Mil vagas para soldados combatentes"
+  },
+  {
+   "campo": "banca",
+   "valor": "Idecan",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-pm-es-inscricoes-prorrogadas-provas-remarcadas",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "lido pelo trecho do buscador; data da verificação"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-08-10",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-pm-es-inscricoes-prorrogadas-provas-remarcadas",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "Prazo prorrogado de 08/07 para 10/08/2026; lido pelo trecho do buscador; data da verificação"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-08-10",
+   "fonte_tipo": "imprensa",
+   "veiculo": "A Gazeta",
+   "url": "https://www.agazeta.com.br/concursos-e-empregos/policia-militar-do-es-prorroga-inscricoes-de-concurso-e-adia-data-da-prova-0726",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "Prazo prorrogado de 08/07 para 10/08/2026; lido pelo trecho do buscador; data da verificação"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-pm-es-inscricoes-prorrogadas-provas-remarcadas",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "Inscrições prorrogadas e provas remarcadas; lido pelo trecho do buscador; data da verificação"
+  }
+ ]
+}

@@ -112,6 +112,16 @@
   },
   {
    "campo": "nota",
+   "valor": "CLDF aprovou em 08/12/2026, em 2º turno, o PL 2.174/2026, que amplia de 90 para 180 dias o prazo mínimo entre edital e 1ª prova no DF; aguarda sanção",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Guruja",
+   "url": "https://guruja.com.br/concurso-sefaz-df-2026-prazo-180-dias-edital-prova/",
+   "data": "2026-12-14",
+   "registrado_em": "2026-12-22",
+   "nota": "Até a sanção valem 90 dias"
+  },
+  {
+   "campo": "nota",
    "valor": "Em 16/12/2026 a SEEC-DF informou que o concurso segue em fase preparatória: edital normativo em elaboração, sem data para publicação no DODF; contrato com o Cebraspe vigente desde nov/2025, aditivo de jun/2026 atualizou conteúdo e taxas",
    "fonte_tipo": "imprensa",
    "veiculo": "Folha Dirigida/Qconcursos",

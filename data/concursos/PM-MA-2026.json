@@ -35,6 +35,46 @@
    "data": "2026-07-10",
    "registrado_em": "2026-11-28",
    "nota": "Edital nº 1 – PMMA, de 10/07/2026 (Soldado QP e QPMus); Edital nº 8 de 09/11/2026 consta nos resultados"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-08-07",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/policia-militar-do-maranhao-abre-inscricoes-em-concurso-publico-com-mil-vagas/",
+   "data": "2026-07-24",
+   "registrado_em": "2026-12-22",
+   "nota": "Notícia da banca"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-07-17",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/policia-militar-do-maranhao-abre-inscricoes-em-concurso-publico-com-mil-vagas/",
+   "data": "2026-07-24",
+   "registrado_em": "2026-12-22",
+   "nota": "Notícia da banca"
+  },
+  {
+   "campo": "salario_max",
+   "valor": 6149.08,
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/policia-militar-do-maranhao-abre-inscricoes-em-concurso-publico-com-mil-vagas/",
+   "data": "2026-07-24",
+   "registrado_em": "2026-12-22",
+   "nota": "Notícia da banca"
+  },
+  {
+   "campo": "vagas",
+   "valor": 1000,
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/policia-militar-do-maranhao-abre-inscricoes-em-concurso-publico-com-mil-vagas/",
+   "data": "2026-07-24",
+   "registrado_em": "2026-12-22",
+   "nota": "Total de imediatas (QP e QPMus)"
   }
  ]
 }

@@ -191,6 +191,16 @@
   },
   {
    "campo": "nota",
+   "valor": "Emenda Constitucional 142/2026 (Segurança Pública), promulgada em 03/12/2026, amplia a atuação da PRF para ferrovias e hidrovias; não autoriza concurso",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/pec-da-seguranca-promulgada-2026",
+   "data": "2026-12-03",
+   "registrado_em": "2026-12-22",
+   "nota": "Não representa autorização automática para novos editais"
+  },
+  {
+   "campo": "nota",
    "valor": "MP 1.405/2026 cria 1.000 cargos de Policial Rodoviário Federal; não equivale a autorização de concurso",
    "fonte_tipo": "imprensa",
    "veiculo": "Nova Concursos",

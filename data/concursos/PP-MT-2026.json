@@ -1,0 +1,27 @@
+{
+ "id": "PP-MT-2026",
+ "orgao": "Polícia Penal de Mato Grosso (Sejus-MT)",
+ "sigla": "PP-MT",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "MT",
+ "cargos": [
+  "Policial Penal"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-penal-mt-2026-anuncio-novo-edital",
+   "data": "2026-06-09",
+   "registrado_em": "2026-12-22",
+   "nota": "Governador anunciou autorização de novo concurso; matéria não cita ato oficial, vagas nem prazo (por isso previsto, não autorizado)"
+  }
+ ]
+}

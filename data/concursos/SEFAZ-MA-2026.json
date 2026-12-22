@@ -1,0 +1,37 @@
+{
+ "id": "SEFAZ-MA-2026",
+ "orgao": "Secretaria da Fazenda do Maranhão",
+ "sigla": "SEFAZ-MA",
+ "area": "fiscal",
+ "esfera": "estadual",
+ "uf": "MA",
+ "cargos": [
+  "Analista Executivo Fazendário"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-ma-pedido-aumento-vagas-2026",
+   "data": "2026-04-30",
+   "registrado_em": "2026-12-22",
+   "nota": "Seleções autorizadas pelo governo, sem identificar o ato; não há previsão de Auditor Fiscal; vagas em discussão"
+  },
+  {
+   "campo": "nota",
+   "valor": "Liminar divulgada em 18/12/2026 permite novos editais no Maranhão, com minuta enviada ao TCE-MA 5 dias antes; Sefaz-MA está na lista de próximas seleções, sem data nem vagas",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-unificado-ma-2026-justica-libera-novos-editais",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "Não cita Auditor Fiscal"
+  }
+ ]
+}

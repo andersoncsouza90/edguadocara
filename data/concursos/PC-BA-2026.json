@@ -84,6 +84,68 @@
    "data": "2026-11-19",
    "registrado_em": "2026-12-08",
    "nota": "Lido no trecho do buscador"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-09-13",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-pc-ba-prazo-inscricoes-prorrogado",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "Prorrogadas até 13/09/2026; lido pelo trecho do buscador; data da verificação"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-09-13",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Aprova Concursos",
+   "url": "https://www.aprovaconcursos.com.br/noticias/inscricoes-prorrogadas-pc-ba/",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "Prorrogadas até 13/09/2026; lido pelo trecho do buscador; data da verificação"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Delegado de Polícia",
+    "vagas": 100,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Aprova Concursos",
+   "url": "https://www.aprovaconcursos.com.br/noticias/inscricoes-prorrogadas-pc-ba/",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "lido pelo trecho do buscador; data da verificação"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Escrivão de Polícia",
+    "vagas": 150,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Aprova Concursos",
+   "url": "https://www.aprovaconcursos.com.br/noticias/inscricoes-prorrogadas-pc-ba/",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "lido pelo trecho do buscador; data da verificação"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Investigador de Polícia",
+    "vagas": 500,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Aprova Concursos",
+   "url": "https://www.aprovaconcursos.com.br/noticias/inscricoes-prorrogadas-pc-ba/",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-22",
+   "nota": "lido pelo trecho do buscador; data da verificação"
   }
  ]
 }
