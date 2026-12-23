@@ -1,0 +1,45 @@
+{
+ "id": "PC-RN-2026",
+ "orgao": "Polícia Civil do Estado do Rio Grande do Norte",
+ "sigla": "PC-RN",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "RN",
+ "cargos": [
+  "Delegado de Polícia",
+  "Agente de Polícia",
+  "Escrivão de Polícia"
+ ],
+ "aliases": [
+  "PC-RN-2027"
+ ],
+ "banca_anterior": {
+  "nome": "FGV",
+  "ano": 2020,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "nota",
+   "valor": "6ª Vara da Fazenda Pública de Natal, em ação do MPRN, determinou ampliar o efetivo a 50% dos cargos até 2027, com novo concurso se o cadastro do edital de 2020 se esgotar",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-rn-novo-edital-ate-2027",
+   "data": "2026-03-26",
+   "registrado_em": "2026-12-23",
+   "nota": "Veículos divergem entre recomendação e determinação"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-policia-civil",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-23",
+   "nota": "Previsto até 2027 após decisão judicial, caso o cadastro atual se esgote; preparativos em estágio inicial. Fonte única"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "PREF-PEDRAS-GRANDES-SC-2026",
+ "orgao": "Prefeitura de Pedras Grandes/SC",
+ "sigla": "PREF-PEDRAS-GRANDES-SC",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "SC",
+ "cargos": [
+  "Fiscal de Tributos e Obras"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Legalle",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/municipio-de-pedras-grandes-sc-abre-processos-seletivos-com-11-vagas-e-cadastro-reserva",
+   "data": "2026-11-27",
+   "registrado_em": "2026-12-23",
+   "nota": "Inscrições exclusivamente pelo site da Legalle Concursos"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-12-26",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/municipio-de-pedras-grandes-sc-abre-processos-seletivos-com-11-vagas-e-cadastro-reserva",
+   "data": "2026-11-27",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-11-27",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/municipio-de-pedras-grandes-sc-abre-processos-seletivos-com-11-vagas-e-cadastro-reserva",
+   "data": "2026-11-27",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/municipio-de-pedras-grandes-sc-abre-processos-seletivos-com-11-vagas-e-cadastro-reserva",
+   "data": "2026-11-27",
+   "registrado_em": "2026-12-23",
+   "nota": "Processo seletivo do Município; prova objetiva prevista para 09/01/2027"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de Tributos e Obras",
+    "vagas": 0,
+    "cr": true
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/municipio-de-pedras-grandes-sc-abre-processos-seletivos-com-11-vagas-e-cadastro-reserva",
+   "data": "2026-11-27",
+   "registrado_em": "2026-12-23",
+   "nota": "PCI lista o cargo sem número de vagas imediatas, em edital com cadastro de reserva"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "PC-GO-2026",
+ "orgao": "Polícia Civil do Estado de Goiás",
+ "sigla": "PC-GO",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "GO",
+ "cargos": [
+  "Delegado de Polícia",
+  "Oficial Investigador de Polícia"
+ ],
+ "aliases": [
+  "PC-GO-2027"
+ ],
+ "banca_anterior": {
+  "nome": "Instituto AOCP",
+  "ano": 2022,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "nota",
+   "valor": "Imprensa fala em pelo menos mil vagas, mas a corporação não tem estimativa consolidada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-go-novo-edital-e-planejado-com-previsao-de-mil-vagas",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-23",
+   "nota": "Não registrado como vagas por não ser número oficial"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Fim de 2027 ou começo de 2028, segundo o delegado-geral",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-go-novo-edital-e-planejado-com-previsao-de-mil-vagas",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-23",
+   "nota": "Sem autorização nem cronograma oficial"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-go-novo-edital-e-planejado-com-previsao-de-mil-vagas",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-23",
+   "nota": "Delegado-geral André Ganga: concurso provavelmente no fim de 2027 ou começo de 2028; cargos finais não confirmados"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://cj.estrategia.com/portal/concurso-delegado-go-previsao-2027/",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": "Data da verificação. Delegado-geral indica novo concurso; lido só pelo resultado de busca"
+  }
+ ]
+}

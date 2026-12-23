@@ -113,6 +113,26 @@
    "data": "2026-10-29",
    "registrado_em": "2026-12-15",
    "nota": "Lido pelo resultado de busca (página retorna 403)."
+  },
+  {
+   "campo": "nota",
+   "valor": "Alese aprovou em 22/12/2026 o PL nº 240/2026, que altera a LDO 2027 para autorizar o concurso do TCE-SE (10 vagas de Auditor I, 10 de Auditor II e CR); falta sanção e publicação",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tce-se-2026-autorizacao-ldo",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-23",
+   "nota": "Sem sanção, a fase segue Previsto. Próximos passos: comissão, banca e edital, sem datas"
+  },
+  {
+   "campo": "nota",
+   "valor": "Alese aprovou em 22/12/2026 o PL nº 240/2026, que altera a LDO 2027 para autorizar o concurso do TCE-SE (10 vagas de Auditor I, 10 de Auditor II e CR); falta sanção e publicação",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Sergipe News Oficial",
+   "url": "https://www.sergipenewsoficial.com/noticia/alese-aprova-aumento-de-icms-reforma-administrativa-e-concurso-para-o-tce-se",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-23",
+   "nota": "Lido só pelo resultado de busca (host bloqueado na sessão); número do PL vem da Folha"
   }
  ]
 }

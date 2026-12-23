@@ -1,0 +1,45 @@
+{
+ "id": "PC-SP-2026",
+ "orgao": "Polícia Civil do Estado de São Paulo",
+ "sigla": "PC-SP",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "SP",
+ "cargos": [
+  "Delegado de Polícia",
+  "Investigador de Polícia",
+  "Escrivão de Polícia"
+ ],
+ "aliases": [
+  "PC-SP-2027"
+ ],
+ "banca_anterior": {
+  "nome": "Vunesp",
+  "ano": 2023,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "nota",
+   "valor": "Cargos do novo concurso ainda não definidos; os listados são os de referência das seleções anteriores",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-sp",
+   "data": "2026-03-18",
+   "registrado_em": "2026-12-23",
+   "nota": "Níveis médio e superior previstos"
+  },
+  {
+   "campo": "status",
+   "valor": "solicitado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-policia-civil",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-23",
+   "nota": "Delegado-geral Artur Dian: concurso solicitado ao governo; vagas, cargos e banca a definir. Fonte única. Distinto da Polícia Científica (PCI-SP-2026)"
+  }
+ ]
+}
