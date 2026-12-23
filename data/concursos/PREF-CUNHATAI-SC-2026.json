@@ -1,0 +1,93 @@
+{
+ "id": "PREF-CUNHATAI-SC-2026",
+ "orgao": "Prefeitura de Cunhataí/SC",
+ "sigla": "PREF-CUNHATAI-SC",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "SC",
+ "cargos": [
+  "Fiscal de tributos"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  298335
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "INEPAM",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cunhatai-sc-abre-processo-seletivo-com-salarios-de-ate-5640",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-23",
+   "nota": "Inscrições pelo site do INEPAM; prova objetiva prevista para 17/01/2027"
+  },
+  {
+   "campo": "nota",
+   "valor": "Processo Seletivo nº 41/2026 para contratação temporária (não é concurso para cargo efetivo)",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cunhatai-sc-abre-processo-seletivo-com-salarios-de-ate-5640",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-23",
+   "nota": "Fiscal de Tributos: só cadastro de reserva"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-07",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cunhatai-sc-abre-processo-seletivo-com-salarios-de-ate-5640",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-23",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cunhatai-sc-abre-processo-seletivo-com-salarios-de-ate-5640",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 22 cargos (2 vagas até R$ 5.640,58 no total); cargos da área: Fiscal de tributos",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cunhatai-sc-abre-processo-seletivo-com-salarios-de-ate-5640",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cunhatai-sc-abre-processo-seletivo-com-salarios-de-ate-5640",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de Tributos",
+    "vagas": 0,
+    "cr": true
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cunhatai-sc-abre-processo-seletivo-com-salarios-de-ate-5640",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": "sem número na lista da notícia: cadastro de reserva"
+  }
+ ]
+}

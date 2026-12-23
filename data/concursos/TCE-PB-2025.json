@@ -1,0 +1,51 @@
+{
+ "id": "TCE-PB-2025",
+ "orgao": "Tribunal de Contas do Estado da Paraíba",
+ "sigla": "TCE-PB",
+ "area": "controle",
+ "esfera": "estadual",
+ "uf": "PB",
+ "cargos": [
+  "Auditor de Controle Externo"
+ ],
+ "aliases": [],
+ "banca_anterior": {
+  "nome": "Cebraspe",
+  "ano": 2022,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "nota",
+   "valor": "Comissão formada em jan/2025 é de estudo de viabilidade (conveniência, oportunidade e cargos), não comissão organizadora; banca e vagas a definir",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tce-pb-2025-comissao-estudos-edital",
+   "data": "2025-01-15",
+   "registrado_em": "2026-12-23",
+   "nota": "Membros divulgados no Diário Oficial do TCE-PB; a Folha segue listando o concurso como 'em estudos'"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital previsto para 2027",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-do-tce-pb-edital-em-2027/amp/",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": "Data da verificação; lido só pelo resultado de busca"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-do-tce-pb-edital-em-2027/amp/",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": "Data da verificação; lido só pelo resultado de busca. Edital de auditor previsto para 2027 após mudanças na comissão. Folha Dirigida trata como 'em estudos': por isso fonte única (sinal)"
+  }
+ ]
+}

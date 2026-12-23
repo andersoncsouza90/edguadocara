@@ -1,0 +1,73 @@
+{
+ "id": "PREF-SANTA-BARBARA-DO-TUGURIO-MG-2027",
+ "orgao": "Prefeitura de Santa Bárbara do Tugúrio/MG",
+ "sigla": "PREF-SANTA-BARBARA-DO-TUGURIO-MG",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "MG",
+ "cargos": [
+  "Fiscal de tributos, obras e posturas"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  298338
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Auctor",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-barbara-do-tugurio-mg-abre-concurso-com-38-vagas-e-salarios-de-ate-10059",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-23",
+   "nota": "Inscrições pelo site da Auctor; prova objetiva prevista para 25/04/2027"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-03-23",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-barbara-do-tugurio-mg-abre-concurso-com-38-vagas-e-salarios-de-ate-10059",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-02-22",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-barbara-do-tugurio-mg-abre-concurso-com-38-vagas-e-salarios-de-ate-10059",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-barbara-do-tugurio-mg-abre-concurso-com-38-vagas-e-salarios-de-ate-10059",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de Tributos, Obras e Posturas",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-barbara-do-tugurio-mg-abre-concurso-com-38-vagas-e-salarios-de-ate-10059",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  }
+ ]
+}

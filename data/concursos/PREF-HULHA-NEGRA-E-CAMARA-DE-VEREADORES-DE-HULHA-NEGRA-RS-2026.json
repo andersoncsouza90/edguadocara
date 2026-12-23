@@ -1,0 +1,83 @@
+{
+ "id": "PREF-HULHA-NEGRA-E-CAMARA-DE-VEREADORES-DE-HULHA-NEGRA-RS-2026",
+ "orgao": "Prefeitura de Hulha Negra e Câmara de Vereadores de Hulha Negra/RS",
+ "sigla": "PREF-HULHA-NEGRA-E-CAMARA-DE-VEREADORES-DE-HULHA-NEGRA-RS",
+ "area": "controle",
+ "esfera": "municipal",
+ "uf": "RS",
+ "cargos": [
+  "Analista de controle interno"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  298328
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Fundatec",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-hulha-negra-rs-abrem-concursos-com-81-vagas-e-salarios-de-ate-10-mil",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": "banca citada na notícia do PCI"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-01",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-hulha-negra-rs-abrem-concursos-com-81-vagas-e-salarios-de-ate-10-mil",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-22",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-hulha-negra-rs-abrem-concursos-com-81-vagas-e-salarios-de-ate-10-mil",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 61 cargos (81 vagas até R$ 10.987,07 no total); cargos da área: Analista de controle interno",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-hulha-negra-rs-abrem-concursos-com-81-vagas-e-salarios-de-ate-10-mil",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-hulha-negra-rs-abrem-concursos-com-81-vagas-e-salarios-de-ate-10-mil",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Analista de Controle Interno",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-hulha-negra-rs-abrem-concursos-com-81-vagas-e-salarios-de-ate-10-mil",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  }
+ ]
+}

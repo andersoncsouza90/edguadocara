@@ -143,6 +143,16 @@
    "nota": "Inscrições pelo site da Cesgranrio a partir de 16/12/2026."
   },
   {
+   "campo": "nota",
+   "valor": "Provas objetiva e discursiva em 20 e 21/02/2027; exige bacharelado em Direito",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pmerj-edital-cfo-2027",
+   "data": "2026-12-15",
+   "registrado_em": "2026-12-23",
+   "nota": "Edital de 15/12/2026, banca Cesgranrio"
+  },
+  {
    "campo": "salario_max",
    "valor": 11544.0,
    "fonte_tipo": "imprensa",

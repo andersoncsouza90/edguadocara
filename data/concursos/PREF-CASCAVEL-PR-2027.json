@@ -1,0 +1,83 @@
+{
+ "id": "PREF-CASCAVEL-PR-2027",
+ "orgao": "Prefeitura de Cascavel/PR",
+ "sigla": "PREF-CASCAVEL-PR",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "PR",
+ "cargos": [
+  "Auditor fiscal de tributos municipais"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  298287
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Fundação Fafipa",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cascavel-pr-abre-concurso-publico-com-salarios-de-ate-27-6-mil",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-23",
+   "nota": "Inscrições pelo site da Fundação FAFIPA; prova objetiva prevista para 28/02/2027; Auditor Fiscal só cadastro de reserva"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-31",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cascavel-pr-abre-concurso-publico-com-salarios-de-ate-27-6-mil",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-01",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cascavel-pr-abre-concurso-publico-com-salarios-de-ate-27-6-mil",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 28 cargos (10 vagas até R$ 27.645,07 no total); cargos da área: Auditor fiscal de tributos municipais",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cascavel-pr-abre-concurso-publico-com-salarios-de-ate-27-6-mil",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cascavel-pr-abre-concurso-publico-com-salarios-de-ate-27-6-mil",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal de Tributos Municipais",
+    "vagas": 0,
+    "cr": true
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cascavel-pr-abre-concurso-publico-com-salarios-de-ate-27-6-mil",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
+  }
+ ]
+}

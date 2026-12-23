@@ -143,6 +143,16 @@
    "data": "2026-12-22",
    "registrado_em": "2026-12-22",
    "nota": "A matéria noticia a suspensão do edital nº 001/2026; auditor fiscal era só cadastro de reserva"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-rio-branco-mt-tem-concurso-publico-suspenso",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-23",
+   "nota": ""
   }
  ]
 }
