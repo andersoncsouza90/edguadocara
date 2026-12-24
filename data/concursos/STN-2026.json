@@ -1,0 +1,37 @@
+{
+ "id": "STN-2026",
+ "orgao": "Secretaria do Tesouro Nacional",
+ "sigla": "STN",
+ "area": "controle",
+ "esfera": "federal",
+ "uf": null,
+ "cargos": [
+  "Auditor Federal de Finanças e Controle"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "solicitado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-stn-pedido-2027",
+   "data": "2026-05-06",
+   "registrado_em": "2026-12-24",
+   "nota": "Data da matéria; pedido de 120 vagas para 2027 em análise no MGI, sem autorização"
+  },
+  {
+   "campo": "status",
+   "valor": "solicitado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-stn-novo-pedido-encaminhado-para-o-preenchimento-de-120-vagas-142388",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Título: novo pedido encaminhado para 120 vagas; data da verificação; Lido só no trecho do buscador"
+  }
+ ]
+}

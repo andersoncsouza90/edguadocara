@@ -1,0 +1,136 @@
+{
+ "id": "PM-RN-2026",
+ "orgao": "Polícia Militar do Rio Grande do Norte (Praças de Saúde e Músicos)",
+ "sigla": "PM-RN",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "RN",
+ "cargos": [
+  "Praça de Saúde",
+  "Praça Músico"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Idecan",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-rn-2026-editais-soldado",
+   "data": "2026-03-11",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-04-13",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-rn-2026-editais-soldado",
+   "data": "2026-03-11",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-03-11",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-rn-2026-editais-soldado",
+   "data": "2026-03-11",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-rn-2026-editais-soldado",
+   "data": "2026-03-11",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Praça de Saúde",
+    "vagas": 125,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-rn-2026-editais-soldado",
+   "data": "2026-03-11",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Praça Músico",
+    "vagas": 21,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-rn-2026-editais-soldado",
+   "data": "2026-03-11",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Prova de 14/06 suspensa por liminar; concurso retomado em 28/08 e TJRN manteve a prova de 20/09",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-rn-2026-provas-mantidas",
+   "data": "2026-09-16",
+   "registrado_em": "2026-12-24",
+   "nota": "Trechos de busca citam nova suspensão da prova de 20/09; aplicação não confirmada"
+  },
+  {
+   "campo": "banca",
+   "valor": "Idecan",
+   "fonte_tipo": "oficial",
+   "veiculo": "Idecan (site da banca)",
+   "url": "https://concurso.idecan.org.br/ConcursoDownloadArquivo.aspx?ID2=1&amp=&ID=8EF7WISAG2YF90AEREIRR7TS557CRRY7TYOM6F411QN41FUXBBAP27LA5QSD4MYMDXWCORE6R7DYE9KD6947.pdf",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Edital hospedado no site da banca; data da verificação; Lido só no trecho do buscador"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-04-13",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-pm-rn-edital-publicado-2026",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Data da verificação; Lido só no trecho do buscador"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-03-11",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-pm-rn-edital-publicado-2026",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Data da verificação; Lido só no trecho do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-pm-rn-edital-publicado-2026/",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "146 vagas (125 saúde, 21 músicos); data da verificação; Lido só no trecho do buscador"
+  }
+ ]
+}

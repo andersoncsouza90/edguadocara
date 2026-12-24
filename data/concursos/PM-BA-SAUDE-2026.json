@@ -1,0 +1,126 @@
+{
+ "id": "PM-BA-SAUDE-2026",
+ "orgao": "Polícia Militar da Bahia (Oficiais de Saúde)",
+ "sigla": "PM-BA",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "BA",
+ "cargos": [
+  "Oficial Médico PM",
+  "Oficial Odontólogo PM"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Instituto AOCP",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-ba-saude-2026-edital",
+   "data": "2026-08-21",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-08-26",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-ba-saude-2026-edital",
+   "data": "2026-08-21",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-ba-saude-2026-edital",
+   "data": "2026-08-21",
+   "registrado_em": "2026-12-24",
+   "nota": "Edital conjunto com o Corpo de Bombeiros; suspenso pela Justiça em outubro/2026"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Oficial Médico PM",
+    "vagas": 12,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-ba-saude-2026-edital",
+   "data": "2026-08-21",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Oficial Odontólogo PM",
+    "vagas": 4,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-ba-saude-2026-edital",
+   "data": "2026-08-21",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-10-13",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-ba-e-bombeiros-ba-prorroga-inscricoes-2026",
+   "data": "2026-09-21",
+   "registrado_em": "2026-12-24",
+   "nota": "Prorrogado; depois interrompido por liminar"
+  },
+  {
+   "campo": "nota",
+   "valor": "Concurso SUSPENSO por liminar da 6ª Vara da Fazenda Pública (ação do MP-BA) até o edital prever 5% das vagas para PcD; inscrições deverão ser reabertas",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-ba-e-bombeiros-ba-suspenso-2026",
+   "data": "2026-10-09",
+   "registrado_em": "2026-12-24",
+   "nota": "Data da matéria; sem novo cronograma localizado até 24/12/2026"
+  },
+  {
+   "campo": "banca",
+   "valor": "Instituto AOCP",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-pm-ba-saude/",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Data da verificação; Lido só no trecho do buscador"
+  },
+  {
+   "campo": "nota",
+   "valor": "Concurso SUSPENSO por liminar da 6ª Vara da Fazenda Pública; edital deve ser retificado para reservar 5% das vagas a PcD",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Aratu On",
+   "url": "https://aratuon.com.br/empregos-concursos/concurso-da-pm-e-dos-bombeiros-na-bahia-e-suspenso-pela-justica-saiba-mais/",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Data da verificação; Lido só no trecho do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-pm-ba-saude/",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Edital Saeb nº 03/2026, suspenso pela Justiça; data da verificação; Lido só no trecho do buscador"
+  }
+ ]
+}

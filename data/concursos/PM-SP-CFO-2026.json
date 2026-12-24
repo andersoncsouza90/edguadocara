@@ -1,0 +1,101 @@
+{
+ "id": "PM-SP-CFO-2026",
+ "orgao": "Polícia Militar — SP (Aluno-Oficial, Barro Branco)",
+ "sigla": "PM-SP",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "SP",
+ "cargos": [
+  "Aluno-Oficial PM"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Vunesp",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-sp-2026-edital-oficial",
+   "data": "2026-05-22",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-07-15",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-sp-2026-edital-oficial",
+   "data": "2026-05-22",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-06-01",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-sp-2026-edital-oficial",
+   "data": "2026-05-22",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "salario_max",
+   "valor": 5460.65,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-sp-2026-edital-oficial",
+   "data": "2026-05-22",
+   "registrado_em": "2026-12-24",
+   "nota": "Durante a formação"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-sp-2026-edital-oficial",
+   "data": "2026-05-22",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Aluno-Oficial PM",
+    "vagas": 200,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-sp-2026-edital-oficial",
+   "data": "2026-05-22",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "banca",
+   "valor": "Vunesp",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Aprova Concursos",
+   "url": "https://www.aprovaconcursos.com.br/concursos/policia-militar-do-estado-de-sao-paulo",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Data da verificação; lido só no trecho do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Próximos Concursos",
+   "url": "https://www.proximosconcursos.com/concurso-pm-sp-oficial-2026-edital-publicado-com-200-vagas-e-provas-em-agosto/",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Data da verificação; lido só no trecho do buscador"
+  }
+ ]
+}

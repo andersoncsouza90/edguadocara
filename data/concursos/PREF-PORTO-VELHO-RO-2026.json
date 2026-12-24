@@ -1,0 +1,111 @@
+{
+ "id": "PREF-PORTO-VELHO-RO-2026",
+ "orgao": "Prefeitura de Porto Velho/RO – Secretaria Municipal de Economia (Semec)",
+ "sigla": "PREF-PORTO-VELHO-RO",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "RO",
+ "cargos": [
+  "Auditor-Fiscal da Receita Municipal"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-porto-velho-ro-editais-2026",
+   "data": "2026-04-28",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-05-25",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-porto-velho-ro-editais-2026",
+   "data": "2026-04-28",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-05-05",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-porto-velho-ro-editais-2026",
+   "data": "2026-04-28",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "salario_max",
+   "valor": 18431.04,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-porto-velho-ro-editais-2026",
+   "data": "2026-04-28",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-porto-velho-ro-editais-2026",
+   "data": "2026-04-28",
+   "registrado_em": "2026-12-24",
+   "nota": "Editais publicados; organização do Cebraspe"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor-Fiscal da Receita Municipal",
+    "vagas": 10,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-porto-velho-ro-editais-2026",
+   "data": "2026-04-28",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital nº 33/2026, de 26/10/2026: convocação para avaliação de títulos do Auditor-Fiscal",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/semec_porto_velho_ro_26",
+   "data": "2026-10-26",
+   "registrado_em": "2026-12-24",
+   "nota": "Lido só no trecho do buscador. Há menção a homologação do resultado final, com data e cargo não confirmados"
+  },
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://cdn.cebraspe.org.br/concursos/semec_porto_velho_ro_26/arquivos/85A2FD86B0C3604A8AB25992EA0DCBAA0416FF600517AD402E4185E1C612107A.html",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Data da verificação; Lido só no trecho do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://cdn.cebraspe.org.br/concursos/semec_porto_velho_ro_26/arquivos/85A2FD86B0C3604A8AB25992EA0DCBAA0416FF600517AD402E4185E1C612107A.html",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Edital nº 1/2026 de abertura (Semec); data da verificação; Lido só no trecho do buscador"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "CGM-PORTO-VELHO-RO-2026",
+ "orgao": "Controladoria-Geral do Município de Porto Velho/RO",
+ "sigla": "CGM-PORTO-VELHO-RO",
+ "area": "controle",
+ "esfera": "municipal",
+ "uf": "RO",
+ "cargos": [
+  "Auditor",
+  "Técnico de Controle Interno"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-porto-velho-ro-editais-2026",
+   "data": "2026-04-28",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-05-25",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-porto-velho-ro-editais-2026",
+   "data": "2026-04-28",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-05-05",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-porto-velho-ro-editais-2026",
+   "data": "2026-04-28",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "salario_max",
+   "valor": 21278.8,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-porto-velho-ro-editais-2026",
+   "data": "2026-04-28",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-porto-velho-ro-editais-2026",
+   "data": "2026-04-28",
+   "registrado_em": "2026-12-24",
+   "nota": "Editais publicados; organização do Cebraspe"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor",
+    "vagas": 2,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-porto-velho-ro-editais-2026",
+   "data": "2026-04-28",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Técnico de Controle Interno",
+    "vagas": 4,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-porto-velho-ro-editais-2026",
+   "data": "2026-04-28",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/controladoria-geral-do-municipio-de-porto-velho-ro-abre-selecao-para-cargos-de-nivel-superior/",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Data da verificação"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/controladoria-geral-do-municipio-de-porto-velho-ro-abre-selecao-para-cargos-de-nivel-superior/",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Data da verificação; seis vagas e cadastro de reserva"
+  }
+ ]
+}

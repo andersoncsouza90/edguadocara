@@ -1,0 +1,71 @@
+{
+ "id": "PM-RN-CAPELAO-2026",
+ "orgao": "Polícia Militar do Rio Grande do Norte (Oficial Capelão)",
+ "sigla": "PM-RN",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "RN",
+ "cargos": [
+  "Oficial Capelão PM"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Selecon",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-pm-rn-oficial-banca-contratada-2026/",
+   "data": "2026-11-26",
+   "registrado_em": "2026-12-24",
+   "nota": "Lido só no trecho do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-pm-rn-oficial-banca-contratada-2026/",
+   "data": "2026-11-26",
+   "registrado_em": "2026-12-24",
+   "nota": "Banca contratada; Lido só no trecho do buscador. Datas divergem entre veículos"
+  },
+  {
+   "campo": "banca",
+   "valor": "Selecon",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-pm-rn-contrato-pncp",
+   "data": "2026-12-03",
+   "registrado_em": "2026-12-24",
+   "nota": "Lido só no trecho do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-pm-rn-contrato-pncp",
+   "data": "2026-12-03",
+   "registrado_em": "2026-12-24",
+   "nota": "Contrato nº 30/2026 no PNCP; Lido só no trecho do buscador"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Oficial Capelão PM",
+    "vagas": 3,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-pm-rn-contrato-pncp",
+   "data": "2026-12-03",
+   "registrado_em": "2026-12-24",
+   "nota": "2 católicos e 1 evangélico; Lido só no trecho do buscador"
+  }
+ ]
+}

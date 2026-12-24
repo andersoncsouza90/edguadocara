@@ -324,6 +324,16 @@
    "data": "2026-12-08",
    "registrado_em": "2026-12-10",
    "nota": "Alguns veículos (Direção Concursos) ainda citam 13/12, data anterior à retificação nº 02/2026"
+  },
+  {
+   "campo": "nota",
+   "valor": "Provas aplicadas em 20/12/2026; gabaritos da FCC em 04/01/2027 (17h); recursos em 05 e 06/01; resultado preliminar previsto para 03/03/2027",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-sp-gabaritos-2026-analista",
+   "data": "2026-12-20",
+   "registrado_em": "2026-12-24",
+   "nota": ""
   }
  ]
 }

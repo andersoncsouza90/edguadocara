@@ -291,6 +291,16 @@
    "nota": ""
   },
   {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://cdn.cebraspe.org.br/concursos/PC_TO_26_DELEGADO/arquivos/20F85C2861FDA6790000B75AB78FB5EB2F52852F2C4A79DD9485CB5CF670254D.pdf",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-24",
+   "nota": "Edital nº 1 – PCTO no site da banca; lido só no trecho do buscador"
+  },
+  {
    "campo": "previsao",
    "valor": "Edital previsto para até 18/12/2026 (governador: até o fim da semana)",
    "fonte_tipo": "imprensa",
@@ -299,6 +309,16 @@
    "data": "2026-12-17",
    "registrado_em": "2026-12-17",
    "nota": "Governador Wanderlei Barbosa (entrevista de 17/12): edital na reta final; prazo anterior de 04/12 não se cumpriu"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://cdn.cebraspe.org.br/concursos/PC_TO_26_DELEGADO/arquivos/20F85C2861FDA6790000B75AB78FB5EB2F52852F2C4A79DD9485CB5CF670254D.pdf",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-24",
+   "nota": "Edital nº 1 – PCTO, de 17/12/2026 (Delegado); lido só no trecho do buscador"
   },
   {
    "campo": "banca",
@@ -399,6 +419,16 @@
    "data": "2026-12-18",
    "registrado_em": "2026-12-19",
    "nota": "Cronograma dos editais"
+  },
+  {
+   "campo": "nota",
+   "valor": "Provas previstas para 18/04/2027 (Delegado e Perito) e 25/04/2027 (Oficial Investigador)",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-to-edital-previsao-2026",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-24",
+   "nota": "Palmas, Araguaína e Gurupi"
   },
   {
    "campo": "salario_max",

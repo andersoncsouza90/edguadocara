@@ -24,6 +24,16 @@
    "nota": "Data da verificação. Governador Mateus Simões prometeu concurso de soldado em 2026 ou início de 2027, sem vagas oficiais; separado do CFO (PM-MG-2026)"
   },
   {
+   "campo": "nota",
+   "valor": "Edital poderá ser aberto no início de 2027; previsão de 2.500 vagas citada pela imprensa, sem número oficial",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-policia-militar",
+   "data": "2026-12-17",
+   "registrado_em": "2026-12-24",
+   "nota": "Banca a definir"
+  },
+  {
    "campo": "status",
    "valor": "previsto",
    "fonte_tipo": "imprensa",

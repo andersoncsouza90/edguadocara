@@ -1,0 +1,40 @@
+{
+ "id": "TCE-AL-2026",
+ "orgao": "Tribunal de Contas do Estado de Alagoas",
+ "sigla": "TCE-AL",
+ "area": "controle",
+ "esfera": "estadual",
+ "uf": "AL",
+ "cargos": [
+  "Auditor de Controle Externo",
+  "Analista de Contas",
+  "Técnico de Contas",
+  "Auditor de Controle Interno"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "nota",
+   "valor": "Projeto enviado à Assembleia cria 198 cargos efetivos (120 Auditor de Controle Externo), a preencher por concurso; não são vagas de edital",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tce-al-2026-criacao-de-cargos",
+   "data": "2026-10-28",
+   "registrado_em": "2026-12-24",
+   "nota": "Data da matéria; votação final e sanção não confirmadas"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-controle",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-24",
+   "nota": "Lista de previstos; projeto de lei prevê criação de cargos por concurso. Sem banca nem vagas"
+  }
+ ]
+}

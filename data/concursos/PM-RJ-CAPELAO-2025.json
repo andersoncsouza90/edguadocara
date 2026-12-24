@@ -1,0 +1,71 @@
+{
+ "id": "PM-RJ-CAPELAO-2025",
+ "orgao": "Polícia Militar do Estado do Rio de Janeiro (Oficial Capelão)",
+ "sigla": "PM-RJ",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "RJ",
+ "cargos": [
+  "Oficial Capelão PM"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pmerj-2025-autorizado-capelaes",
+   "data": "2025-11-03",
+   "registrado_em": "2026-12-24",
+   "nota": "Aval em edição extra do DOERJ para 7 vagas"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Oficial Capelão PM",
+    "vagas": 7,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pmerj-2025-autorizado-capelaes",
+   "data": "2025-11-03",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "banca",
+   "valor": "Instituto IBDO",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pmerj-2026-banca-capelao",
+   "data": "2026-03-05",
+   "registrado_em": "2026-12-24",
+   "nota": "Dispensa de licitação publicada no DOERJ"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_definida",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pmerj-2026-banca-capelao",
+   "data": "2026-03-05",
+   "registrado_em": "2026-12-24",
+   "nota": "Dispensa de licitação publicada no DOERJ"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-pme-rj-assinado-contrato-com-banca-e-edital-de-oficiais-ja-pode-sair-141075",
+   "data": "2026-03-09",
+   "registrado_em": "2026-12-24",
+   "nota": "Contrato publicado no DO; Lido só no trecho do buscador"
+  }
+ ]
+}
