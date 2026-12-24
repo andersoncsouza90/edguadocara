@@ -99,6 +99,36 @@
    "data": "2026-12-12",
    "registrado_em": "2026-12-12",
    "nota": "sem número na lista da notícia: cadastro de reserva"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-21",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-nova-mamore-ro-prorrogam-inscricoes-do-concurso-unificado-com-87-vagas",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-14",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-nova-mamore-ro-prorrogam-inscricoes-do-concurso-unificado-com-87-vagas",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-nova-mamore-ro-prorrogam-inscricoes-do-concurso-unificado-com-87-vagas",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
   }
  ]
 }

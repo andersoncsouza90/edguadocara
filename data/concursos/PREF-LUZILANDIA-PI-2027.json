@@ -1,0 +1,83 @@
+{
+ "id": "PREF-LUZILANDIA-PI-2027",
+ "orgao": "Prefeitura de Luzilândia/PI",
+ "sigla": "PREF-LUZILANDIA-PI",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "PI",
+ "cargos": [
+  "Fiscal de tributos"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  298454
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "COPESE/UFPI",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1657-vagas-em-26-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "SimPIAUÍ: execução técnico-operacional da COPESE/UFPI; inscrições de 06 a 30/01/2027"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-30",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luzilandia-pi-abre-concurso-publico-com-160-vagas-imediatas",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-06",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luzilandia-pi-abre-concurso-publico-com-160-vagas-imediatas",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 36 cargos (160 vagas até R$ 8.883,24 no total); cargos da área: Fiscal de tributos",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luzilandia-pi-abre-concurso-publico-com-160-vagas-imediatas",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luzilandia-pi-abre-concurso-publico-com-160-vagas-imediatas",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos",
+    "vagas": 3,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-prefeitura-luzilandia/",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Data da verificação; lido só pelo resultado de busca (host bloqueado na sessão). Quadro do SimPIAUÍ divulgado antes do edital; falta conferir no edital municipal"
+  }
+ ]
+}

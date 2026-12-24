@@ -1,0 +1,83 @@
+{
+ "id": "PREF-DEMERVAL-LOBAO-PI-2027",
+ "orgao": "Prefeitura de Demerval Lobão/PI",
+ "sigla": "PREF-DEMERVAL-LOBAO-PI",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "PI",
+ "cargos": [
+  "Fiscal de tributos da receita municipal"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  298447
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "COPESE/UFPI",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1657-vagas-em-26-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "SimPIAUÍ: execução técnico-operacional da COPESE/UFPI; inscrições de 06 a 30/01/2027"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-30",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-demerval-lobao-pi-abre-concurso-com-103-vagas-e-salarios-de-ate-8350",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-06",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-demerval-lobao-pi-abre-concurso-com-103-vagas-e-salarios-de-ate-8350",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 26 cargos (103 vagas até R$ 8.350,00 no total); cargos da área: Fiscal de tributos da receita municipal",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-demerval-lobao-pi-abre-concurso-com-103-vagas-e-salarios-de-ate-8350",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-demerval-lobao-pi-abre-concurso-com-103-vagas-e-salarios-de-ate-8350",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos da receita municipal",
+    "vagas": 1,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-prefeitura-demerval-lobao/",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "1 imediata + 5 CR. Data da verificação; lido só pelo resultado de busca (host bloqueado na sessão). Quadro do SimPIAUÍ divulgado antes do edital; falta conferir no edital municipal"
+  }
+ ]
+}

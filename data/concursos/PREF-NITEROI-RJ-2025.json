@@ -1,0 +1,44 @@
+{
+ "id": "PREF-NITEROI-RJ-2025",
+ "orgao": "Prefeitura de Niterói/RJ – Secretaria Municipal de Fazenda (SMF)",
+ "sigla": "PREF-NITEROI-RJ",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "RJ",
+ "cargos": [
+  "Auditor Fiscal"
+ ],
+ "aliases": [
+  "ISS Niterói",
+  "SMF Niterói"
+ ],
+ "banca_anterior": {
+  "nome": "FGV",
+  "ano": 2015,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "nota",
+   "valor": "Prefeitura informou à Folha Dirigida interesse em novo concurso para a Secretaria de Fazenda, sem avanços significativos; pode ficar para 2027",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-fiscais",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-24",
+   "nota": "Panorama fiscal 2027, atualizado em 18/12/2026; interesse não é autorização"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Degrau Cultural",
+   "url": "https://degraucultural.com.br/noticia/concurso-smf-niteroi-rj-tem-previsao-orcamentaria-para-2026",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Data da verificação; lido só pelo resultado de busca. Concurso da SMF com previsão orçamentária para 2026; sem comissão, banca, vagas ou edital"
+  }
+ ]
+}

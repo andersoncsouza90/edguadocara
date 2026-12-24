@@ -1,0 +1,73 @@
+{
+ "id": "PREF-KALORE-PR-2026",
+ "orgao": "Prefeitura de Kaloré/PR",
+ "sigla": "PREF-KALORE-PR",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "PR",
+ "cargos": [
+  "Auditor fiscal de tributos"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  298391
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-01",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-kalore-pr-abre-concurso-com-69-vagas-e-salarios-de-ate-14-mil",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-30",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-kalore-pr-abre-concurso-com-69-vagas-e-salarios-de-ate-14-mil",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 43 cargos (69 vagas até R$ 14.000,00 no total); cargos da área: Auditor fiscal de tributos",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-kalore-pr-abre-concurso-com-69-vagas-e-salarios-de-ate-14-mil",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-kalore-pr-abre-concurso-com-69-vagas-e-salarios-de-ate-14-mil",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal de Tributos",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-kalore-pr-abre-concurso-com-69-vagas-e-salarios-de-ate-14-mil",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  }
+ ]
+}

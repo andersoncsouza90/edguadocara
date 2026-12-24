@@ -1,0 +1,73 @@
+{
+ "id": "PREF-BOA-HORA-PI-2027",
+ "orgao": "Prefeitura de Boa Hora/PI",
+ "sigla": "PREF-BOA-HORA-PI",
+ "area": "controle",
+ "esfera": "municipal",
+ "uf": "PI",
+ "cargos": [
+  "Controlador"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  298444
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "COPESE/UFPI",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1657-vagas-em-26-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "SimPIAUÍ: execução técnico-operacional da COPESE/UFPI; inscrições de 06 a 30/01/2027"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-30",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-hora-pi-abre-concurso-publico-para-o-cargo-de-controlador",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-06",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-hora-pi-abre-concurso-publico-para-o-cargo-de-controlador",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-hora-pi-abre-concurso-publico-para-o-cargo-de-controlador",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Controlador",
+    "vagas": 1,
+    "cr": true
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1657-vagas-em-26-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-24",
+   "nota": "Edital só tem o cargo de Controlador: 1 vaga imediata + 2 CR"
+  }
+ ]
+}
