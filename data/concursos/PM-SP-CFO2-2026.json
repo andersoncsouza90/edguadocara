@@ -1,0 +1,61 @@
+{
+ "id": "PM-SP-CFO2-2026",
+ "orgao": "Polícia Militar do Estado de São Paulo (Barro Branco – novo CFO)",
+ "sigla": "PM-SP",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "SP",
+ "cargos": [
+  "Cadete PM (Curso de Formação de Oficiais)"
+ ],
+ "aliases": [],
+ "banca_anterior": {
+  "nome": "Vunesp",
+  "ano": 2026,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-pm-sp-2026-cadete-autorizado/",
+   "data": "2026-10-01",
+   "registrado_em": "2026-12-25",
+   "nota": "Despacho do governador no DOE-SP de 01/10/2026 autoriza 200 vagas de Cadete, com ingresso em jan/2028. Não é o CFO de maio/2026 (PM-SP-CFO-2026). Lido pelo trecho do buscador."
+  },
+  {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-2027",
+   "data": "2026-10-01",
+   "registrado_em": "2026-12-25",
+   "nota": "Panorama de 22/12/2026: 'PM SP de oficial – edital autorizado, 200 vagas'"
+  },
+  {
+   "campo": "vagas",
+   "valor": 200,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-2027",
+   "data": "2026-10-01",
+   "registrado_em": "2026-12-25",
+   "nota": ""
+  },
+  {
+   "campo": "vagas",
+   "valor": 200,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-pm-sp-2026-cadete-autorizado/",
+   "data": "2026-10-01",
+   "registrado_em": "2026-12-25",
+   "nota": ""
+  }
+ ]
+}

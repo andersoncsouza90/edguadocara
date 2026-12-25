@@ -34,6 +34,16 @@
    "data": "2026-05-27",
    "registrado_em": "2026-12-21",
    "nota": "Portaria Conjunta SMFA/SMPOG nº 2/2026 formou a comissão; sem banca nem vagas"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_em_definicao",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-iss-bh/",
+   "data": "2026-10-27",
+   "registrado_em": "2026-12-25",
+   "nota": "Linha do tempo do Gran: '27 de outubro de 2026: banca em definição' (lido só pelo trecho do buscador). Comissão estaria finalizando o termo de referência; nenhum ato oficial citado. Fica como sinal até sair no DOM-BH."
   }
  ]
 }

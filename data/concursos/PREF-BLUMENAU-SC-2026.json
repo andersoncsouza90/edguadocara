@@ -56,6 +56,26 @@
    "nota": "Prefeitura avança na contratação da FURB; mais de 100 cargos previstos."
   },
   {
+   "campo": "status",
+   "valor": "banca_definida",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Guruja",
+   "url": "https://guruja.com.br/concurso-iss-blumenau-2026-furb-e-confirmada-como-banca-do-auditor-fiscal-tributario/",
+   "data": "2026-08-20",
+   "registrado_em": "2026-12-25",
+   "nota": "Guruja diz que a FURB foi confirmada por dispensa; outras fontes tratam a contratação como em andamento e não há extrato de contrato. Fica como sinal."
+  },
+  {
+   "campo": "nota",
+   "valor": "O edital publicado em Blumenau (nº 001/2026, FURB) é só do Magistério: 18 vagas, sem Auditor Fiscal Tributário. O concurso geral (nº 002/2026, SEDEAD), que inclui o auditor, segue sem edital",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-de-blumenau-sc-abre-concurso-com-18-vagas-na-educacao",
+   "data": "2026-10-30",
+   "registrado_em": "2026-12-25",
+   "nota": "Esclarece a divergência com sites que dizem 'edital publicado'"
+  },
+  {
    "campo": "vagas_cargo",
    "valor": {
     "cargo": "Auditor Fiscal Tributário",

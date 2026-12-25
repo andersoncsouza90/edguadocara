@@ -1,0 +1,47 @@
+{
+ "id": "PREF-PELOTAS-RS-2026",
+ "orgao": "Prefeitura de Pelotas/RS",
+ "sigla": "PREF-PELOTAS-RS",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "RS",
+ "cargos": [
+  "Auditor Fiscal da Receita Municipal"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Legalle",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Guruja",
+   "url": "https://guruja.com.br/concurso-iss-pelotas-legalle-e-a-banca-organizadora/",
+   "data": "2026-09-15",
+   "registrado_em": "2026-12-25",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "banca_definida",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Guruja",
+   "url": "https://guruja.com.br/concurso-iss-pelotas-legalle-e-a-banca-organizadora/",
+   "data": "2026-09-15",
+   "registrado_em": "2026-12-25",
+   "nota": "Legalle confirmada como organizadora. RádioCom (10/09) diz que a contratação ainda dependia de aval jurídico; contrato não localizado, por isso fica como sinal de um só veículo."
+  },
+  {
+   "campo": "nota",
+   "valor": "Em 23/12/2026 os editais estavam em fase final de elaboração; concurso geral com 271 vagas",
+   "fonte_tipo": "imprensa",
+   "veiculo": "RádioCom",
+   "url": "https://www.radiocom.org.br/2026/12/23/funcionalismo-espera-por-concurso-e-plano-de-carreira-em-2027/",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-25",
+   "nota": "Lido pelo trecho do buscador; total de vagas não é do cargo de auditor"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "PM-GO-2026",
+ "orgao": "Polícia Militar do Estado de Goiás",
+ "sigla": "PM-GO",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "GO",
+ "cargos": [
+  "Soldado PM"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-seguranca-go-aumento-efetivo-2027",
+   "data": "2026-11-24",
+   "registrado_em": "2026-12-25",
+   "nota": "Governador Daniel Vilela, em 24/11/2026, disse planejar ampliação do efetivo das forças de segurança em 2027; sem autorização, comissão, banca nem vagas. Pedido de 180 vagas de oficial é da associação, não é número oficial."
+  }
+ ]
+}

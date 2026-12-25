@@ -1,0 +1,27 @@
+{
+ "id": "PM-PB-SD-2026",
+ "orgao": "Polícia Militar da Paraíba (Soldado)",
+ "sigla": "PM-PB",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "PB",
+ "cargos": [
+  "Soldado PM"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pm-pb-2026-sera-solicitado",
+   "data": "2026-10-20",
+   "registrado_em": "2026-12-25",
+   "nota": "Comandante-geral vai apresentar ao governador cronograma de novo concurso, com 1.000 vagas em duas turmas de 500; pedido ainda não enviado. Nova Concursos titula 'solicitado', o que a Folha contradiz."
+  }
+ ]
+}

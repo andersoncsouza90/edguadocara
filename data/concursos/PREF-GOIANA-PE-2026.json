@@ -1,0 +1,71 @@
+{
+ "id": "PREF-GOIANA-PE-2026",
+ "orgao": "Prefeitura de Goiana/PE",
+ "sigla": "PREF-GOIANA-PE",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "PE",
+ "cargos": [
+  "Auditor-Fiscal da Receita Municipal"
+ ],
+ "aliases": [],
+ "banca_anterior": {
+  "nome": "IDIB",
+  "ano": 2020,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "IBAM",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Portal das Cidades PE",
+   "url": "https://portaldascidadespe.com.br/noticia/prefeitura-de-goiana-contrata-ibam-para-organizar-concurso-publico",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-25",
+   "nota": "Extrato do Contrato nº 051/2026 (Dispensa nº 019/2026), assinado em 15/12, no Diário Oficial dos Municípios de PE de 21/12/2026. Lido pelo trecho do buscador."
+  },
+  {
+   "campo": "banca",
+   "valor": "IBAM",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Magistrar Cursos",
+   "url": "https://magistrarcursos.com.br/blog/concurso-iss-goiana-pe-banca-contratada/",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-25",
+   "nota": "Matéria 'banca contratada!'. Lido pelo trecho do buscador."
+  },
+  {
+   "campo": "nota",
+   "valor": "Cargos: Auditor-Fiscal, Procurador e Contador; taxa de R$ 150 para auditor; vagas, inscrições e provas ainda não divulgadas",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Portal das Cidades PE",
+   "url": "https://portaldascidadespe.com.br/noticia/prefeitura-de-goiana-contrata-ibam-para-organizar-concurso-publico",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-25",
+   "nota": "Salário diverge: R$ 4.229 (edital de 2020) x R$ 26.250 (blogs, Lei 2.794/2026); não registrado"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Portal das Cidades PE",
+   "url": "https://portaldascidadespe.com.br/noticia/prefeitura-de-goiana-contrata-ibam-para-organizar-concurso-publico",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-25",
+   "nota": "Extrato do Contrato nº 051/2026 (Dispensa nº 019/2026), assinado em 15/12, no Diário Oficial dos Municípios de PE de 21/12/2026. Lido pelo trecho do buscador."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Magistrar Cursos",
+   "url": "https://magistrarcursos.com.br/blog/concurso-iss-goiana-pe-banca-contratada/",
+   "data": "2026-12-21",
+   "registrado_em": "2026-12-25",
+   "nota": "Matéria 'banca contratada!'. Lido pelo trecho do buscador."
+  }
+ ]
+}

@@ -22,6 +22,16 @@
  "fatos": [
   {
    "campo": "nota",
+   "valor": "Governador disse em 24/11/2026 que planeja ampliar o efetivo da segurança; anúncios esperados para o início de 2027",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-seguranca-go-aumento-efetivo-2027",
+   "data": "2026-11-24",
+   "registrado_em": "2026-12-25",
+   "nota": "Sem autorização formal; o delegado-geral fala em concurso no fim de 2027 ou começo de 2028"
+  },
+  {
+   "campo": "nota",
    "valor": "Imprensa fala em pelo menos mil vagas, mas a corporação não tem estimativa consolidada",
    "fonte_tipo": "imprensa",
    "veiculo": "Folha Dirigida/Qconcursos",

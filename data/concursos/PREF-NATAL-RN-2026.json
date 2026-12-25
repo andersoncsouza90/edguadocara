@@ -1,0 +1,31 @@
+{
+ "id": "PREF-NATAL-RN-2026",
+ "orgao": "Prefeitura de Natal/RN – Secretaria Municipal de Finanças",
+ "sigla": "PREF-NATAL-RN",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "RN",
+ "cargos": [
+  "Auditor Fiscal"
+ ],
+ "aliases": [],
+ "banca_anterior": {
+  "nome": "ESAF",
+  "ano": 2008,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Nova Concursos",
+   "url": "https://www.novaconcursos.com.br/portal/noticias/concurso-iss-natal-rn-secretario/",
+   "data": "2026-12-04",
+   "registrado_em": "2026-12-25",
+   "nota": "Secretário de Finanças disse em entrevista (04/12/2026) que quer concurso para auditor fiscal; sem ato oficial, vagas ou banca. Lido pelo trecho do buscador."
+  }
+ ]
+}
