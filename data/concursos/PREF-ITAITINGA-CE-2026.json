@@ -1,0 +1,113 @@
+{
+ "id": "PREF-ITAITINGA-CE-2026",
+ "orgao": "Prefeitura de Itaitinga/CE",
+ "sigla": "PREF-ITAITINGA-CE",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "CE",
+ "cargos": [
+  "Auditor fiscal de tributos",
+  "Auditor de controle interno",
+  "Fiscal de tributos"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  298527
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Idib",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-25",
+   "nota": "PCI: inscrições pelo site do IDIB (Editais 01, 02 e 03/2026)"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-25",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas",
+   "data": "2026-12-25",
+   "registrado_em": "2026-12-25",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-24",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas",
+   "data": "2026-12-25",
+   "registrado_em": "2026-12-25",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 51 cargos (328 vagas até R$ 8.977,95 no total); cargos da área: Auditor de controle interno, Auditor fiscal de tributos, Fiscal de tributos",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas",
+   "data": "2026-12-25",
+   "registrado_em": "2026-12-25",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas",
+   "data": "2026-12-25",
+   "registrado_em": "2026-12-25",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor de Controle Interno",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas",
+   "data": "2026-12-25",
+   "registrado_em": "2026-12-25",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal de Tributos",
+    "vagas": 4,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas",
+   "data": "2026-12-25",
+   "registrado_em": "2026-12-25",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de Tributos",
+    "vagas": 2,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas",
+   "data": "2026-12-25",
+   "registrado_em": "2026-12-25",
+   "nota": ""
+  }
+ ]
+}

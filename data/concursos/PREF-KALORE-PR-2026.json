@@ -68,6 +68,26 @@
    "data": "2026-12-24",
    "registrado_em": "2026-12-24",
    "nota": ""
+  },
+  {
+   "campo": "banca",
+   "valor": "Instituto Univida",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-kalore-pr-abre-concurso-com-69-vagas-e-salarios-de-ate-14-mil",
+   "data": "2026-12-25",
+   "registrado_em": "2026-12-25",
+   "nota": "PCI: inscrições pelo site da organizadora; data da verificação"
+  },
+  {
+   "campo": "banca",
+   "valor": "Instituto Univida",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-de-kalore-pr-abre-concurso-com-69-vagas",
+   "data": "2026-12-25",
+   "registrado_em": "2026-12-25",
+   "nota": "Instituto Social Univida é responsável pela organização; data da verificação"
   }
  ]
 }

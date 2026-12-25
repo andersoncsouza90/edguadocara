@@ -68,6 +68,16 @@
    "data": "2026-12-15",
    "registrado_em": "2026-12-15",
    "nota": ""
+  },
+  {
+   "campo": "banca",
+   "valor": "Instituto Unicampo",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paicandu-pr-abre-concurso-publico-com-salarios-de-ate-7643",
+   "data": "2026-12-25",
+   "registrado_em": "2026-12-25",
+   "nota": "PCI: inscrições pelo site da organizadora; data da verificação"
   }
  ]
 }

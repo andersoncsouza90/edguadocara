@@ -73,6 +73,16 @@
    "data": "2026-12-19",
    "registrado_em": "2026-12-19",
    "nota": ""
+  },
+  {
+   "campo": "banca",
+   "valor": "Fundação Aroeira",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-silvania-go-abre-concurso-publico-com-261-vagas-imediatas-e-783-em-cadastro-de-reserva",
+   "data": "2026-12-25",
+   "registrado_em": "2026-12-25",
+   "nota": "PCI: inscrições pelo site da organizadora; data da verificação"
   }
  ]
 }

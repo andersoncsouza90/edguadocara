@@ -78,6 +78,16 @@
    "data": "2026-12-21",
    "registrado_em": "2026-12-21",
    "nota": ""
+  },
+  {
+   "campo": "banca",
+   "valor": "Funvapi",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-abre-concurso-publico-com-11-vagas",
+   "data": "2026-12-25",
+   "registrado_em": "2026-12-25",
+   "nota": "PCI: inscrições pelo site da organizadora; data da verificação"
   }
  ]
 }
