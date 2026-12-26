@@ -55,6 +55,34 @@
    "data": "2026-12-24",
    "registrado_em": "2026-12-24",
    "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor fiscal",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-unificado-prefeituras-pi/",
+   "data": "2026-12-26",
+   "registrado_em": "2026-12-26",
+   "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). 1 vaga, sem CR, nível superior, R$ 2.500,00"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor fiscal",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Ache Concursos",
+   "url": "https://www.acheconcursos.com.br/concursos-piaui/concurso-unificado-cnu-do-piaui-2027-e-aberto-veja-cargos-e-vagas-95612",
+   "data": "2026-12-26",
+   "registrado_em": "2026-12-26",
+   "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). 1 vaga, sem CR, nível superior, R$ 2.500,00"
   }
  ]
 }

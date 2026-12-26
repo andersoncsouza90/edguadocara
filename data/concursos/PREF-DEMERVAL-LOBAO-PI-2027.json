@@ -78,6 +78,20 @@
    "data": "2026-12-24",
    "registrado_em": "2026-12-24",
    "nota": "1 imediata + 5 CR. Data da verificação; lido só pelo resultado de busca (host bloqueado na sessão). Quadro do SimPIAUÍ divulgado antes do edital; falta conferir no edital municipal"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos da receita municipal",
+    "vagas": 1,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-demerval-lobao-pi/",
+   "data": "2026-12-26",
+   "registrado_em": "2026-12-26",
+   "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). Edital publicado: 1 vaga imediata, nível médio, R$ 2.431,50 (5 CR em outra página do Gran)"
   }
  ]
 }

@@ -54,6 +54,20 @@
    "data": "2026-12-24",
    "registrado_em": "2026-12-24",
    "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos",
+    "vagas": 1,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-francinopolis-pi/",
+   "data": "2026-12-26",
+   "registrado_em": "2026-12-26",
+   "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). Edital publicado: 1 vaga + 2 CR, R$ 4.200,68"
   }
  ]
 }

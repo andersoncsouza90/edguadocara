@@ -1,0 +1,71 @@
+{
+ "id": "PREF-SAO-GONCALO-DO-PIAUI-PI-2027",
+ "orgao": "Prefeitura de São Gonçalo do Piauí/PI",
+ "sigla": "PREF-SAO-GONCALO-DO-PIAUI-PI",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "PI",
+ "cargos": [
+  "Fiscal de tributos"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "COPESE/UFPI",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-26",
+   "nota": "SimPIAUÍ: execução técnico-operacional da COPESE/UFPI"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-30",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-26",
+   "nota": "Regulamento geral do SimPIAUÍ de 23/12/2026"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-06",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-26",
+   "nota": "Regulamento geral do SimPIAUÍ de 23/12/2026"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-26",
+   "nota": "Edital nº 001/2026 (49 vagas no total) no SimPIAUÍ, conforme notícia do PCI de 24/12/2026"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Ache Concursos",
+   "url": "https://www.acheconcursos.com.br/concursos-piaui/concurso-unificado-cnu-do-piaui-2027-e-aberto-veja-cargos-e-vagas-95612",
+   "data": "2026-12-26",
+   "registrado_em": "2026-12-26",
+   "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). 1 vaga na Secretaria de Finanças, sem CR, nível superior, R$ 2.750,00"
+  }
+ ]
+}

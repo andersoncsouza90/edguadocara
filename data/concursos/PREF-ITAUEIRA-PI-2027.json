@@ -1,0 +1,71 @@
+{
+ "id": "PREF-ITAUEIRA-PI-2027",
+ "orgao": "Prefeitura de Itaueira/PI",
+ "sigla": "PREF-ITAUEIRA-PI",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "PI",
+ "cargos": [
+  "Fiscal de tributos"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "COPESE/UFPI",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-26",
+   "nota": "SimPIAUÍ: execução técnico-operacional da COPESE/UFPI"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-30",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-26",
+   "nota": "Regulamento geral do SimPIAUÍ de 23/12/2026"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-06",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-26",
+   "nota": "Regulamento geral do SimPIAUÍ de 23/12/2026"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-26",
+   "nota": "Edital nº 01/2026 (126 vagas + 105 CR no total) no SimPIAUÍ, conforme notícia do PCI de 24/12/2026"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos",
+    "vagas": 1,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-unificado-prefeituras-pi/",
+   "data": "2026-12-26",
+   "registrado_em": "2026-12-26",
+   "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). Quadro anterior ao edital: 1 vaga + 1 CR, nível médio, R$ 1.650,00; o quadro da UFPI traz linhas divergentes, falta conferir no edital"
+  }
+ ]
+}

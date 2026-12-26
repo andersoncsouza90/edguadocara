@@ -78,6 +78,20 @@
    "data": "2026-12-24",
    "registrado_em": "2026-12-24",
    "nota": "Data da verificação; lido só pelo resultado de busca (host bloqueado na sessão). Quadro do SimPIAUÍ divulgado antes do edital; falta conferir no edital municipal"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos municipais",
+    "vagas": 2,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-bom-jesus-pi/",
+   "data": "2026-12-26",
+   "registrado_em": "2026-12-26",
+   "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). Edital publicado: 2 vagas, 40h, R$ 2.700,00"
   }
  ]
 }
