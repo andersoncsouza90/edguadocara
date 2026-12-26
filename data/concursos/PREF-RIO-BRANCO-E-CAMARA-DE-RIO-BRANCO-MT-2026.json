@@ -153,6 +153,16 @@
    "data": "2026-12-23",
    "registrado_em": "2026-12-23",
    "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Em comunicado de 24/12/2026 a Prefeitura confirmou que a suspensão é temporária; não há determinação judicial de devolver já as taxas pagas nem nova data de inscrição",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-rio-branco-mt-tem-concurso-publico-suspenso",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-26",
+   "nota": "Liminar da Vara Única de Rio Branco segue em vigor: inscrições, taxas e demais etapas paradas"
   }
  ]
 }
