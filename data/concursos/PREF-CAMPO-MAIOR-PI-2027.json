@@ -1,0 +1,71 @@
+{
+ "id": "PREF-CAMPO-MAIOR-PI-2027",
+ "orgao": "Prefeitura de Campo Maior/PI",
+ "sigla": "PREF-CAMPO-MAIOR-PI",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "PI",
+ "cargos": [
+  "Fiscal de tributos"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "COPESE/UFPI",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-27",
+   "nota": "SimPIAUÍ: execução técnico-operacional da COPESE/UFPI"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-30",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-27",
+   "nota": "Período geral do SimPIAUÍ"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-06",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-27",
+   "nota": "Período geral do SimPIAUÍ"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-27",
+   "nota": "SimPIAUÍ: Edital Municipal nº 001/2026 de Campo Maior (139 vagas + 144 CR no total do edital, todos os cargos)"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos",
+    "vagas": 2,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-prefeitura-campo-maior/",
+   "data": "2026-12-27",
+   "registrado_em": "2026-12-27",
+   "nota": "Data da verificação; lido só pelo resultado de busca (host bloqueado). Quadro preliminar, anterior ao edital: 2 vagas + 2 CR, superior, R$ 3.548,28. O total do município caiu de 146 para 139 no quadro de 24/12; conferir no edital"
+  }
+ ]
+}

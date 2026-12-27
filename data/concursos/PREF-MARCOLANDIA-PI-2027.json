@@ -54,6 +54,20 @@
    "data": "2026-12-24",
    "registrado_em": "2026-12-24",
    "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-marcolandia-pi-abre-concurso-com-vencimentos-de-ate-5500",
+   "data": "2026-12-27",
+   "registrado_em": "2026-12-27",
+   "nota": "Data da verificação; lido só pelo resultado de busca, porque a página do PCI hoje responde 404. Por isso fica como fonte única; CR do cargo não informado"
   }
  ]
 }
