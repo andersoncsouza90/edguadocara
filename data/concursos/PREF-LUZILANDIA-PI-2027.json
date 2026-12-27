@@ -78,6 +78,20 @@
    "data": "2026-12-24",
    "registrado_em": "2026-12-24",
    "nota": "Data da verificação; lido só pelo resultado de busca (host bloqueado na sessão). Quadro do SimPIAUÍ divulgado antes do edital; falta conferir no edital municipal"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos",
+    "vagas": 3,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Prof. Bruno Bezerra",
+   "url": "https://profbrunobezerra.com.br/concursos-fiscais/",
+   "data": "2026-12-27",
+   "registrado_em": "2026-12-27",
+   "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). Lista fiscal do SimPIAUÍ: Luzilândia (3 vagas), nível médio"
   }
  ]
 }

@@ -54,6 +54,20 @@
    "data": "2026-12-24",
    "registrado_em": "2026-12-24",
    "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal tributário",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lagoa-do-sitio-pi-abre-concurso-publico-com-61-vagas-e-cadastro-de-reserva",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-27",
+   "nota": "Lido pelo trecho do buscador (notícia de 24/12/2026); a página do PCI responde 404 na sessão. O total do município é igual ao do panorama do SimPIAUÍ no PCI"
   }
  ]
 }

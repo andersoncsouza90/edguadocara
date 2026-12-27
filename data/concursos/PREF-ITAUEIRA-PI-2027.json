@@ -66,6 +66,20 @@
    "data": "2026-12-26",
    "registrado_em": "2026-12-26",
    "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). Quadro anterior ao edital: 1 vaga + 1 CR, nível médio, R$ 1.650,00; o quadro da UFPI traz linhas divergentes, falta conferir no edital"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos",
+    "vagas": 1,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Nova Concursos",
+   "url": "https://www.novaconcursos.com.br/portal/concursos/prefeitura-de-itaueira-pi/",
+   "data": "2026-12-27",
+   "registrado_em": "2026-12-27",
+   "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). 1 vaga + 1 CR, nível médio, R$ 1.650,00"
   }
  ]
 }

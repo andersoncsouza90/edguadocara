@@ -68,6 +68,20 @@
    "data": "2026-12-26",
    "registrado_em": "2026-12-26",
    "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). Edital publicado: 1 vaga + 2 CR, R$ 4.200,68"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos",
+    "vagas": 1,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Lupa1",
+   "url": "https://lupa1.com.br/noticias/concursos/concurso-de-francinopolis-no-piaui-tem-83-vagas-e-salario-de-ate-r-108-mil-86182.html",
+   "data": "2026-12-27",
+   "registrado_em": "2026-12-27",
+   "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). 1 vaga + 2 CR, nível superior"
   }
  ]
 }
