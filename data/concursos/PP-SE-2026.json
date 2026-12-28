@@ -1,0 +1,61 @@
+{
+ "id": "PP-SE-2026",
+ "orgao": "Polícia Penal de Sergipe (Sejuc-SE)",
+ "sigla": "PP-SE",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "SE",
+ "cargos": [
+  "Policial Penal"
+ ],
+ "aliases": [],
+ "banca_anterior": {
+  "nome": "Ibade",
+  "ano": 2018,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "nota",
+   "valor": "Vagas não divulgadas; LC 366/2022 reestruturou a carreira e o novo edital deverá exigir nível superior",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-sergipe-2026-novos-editais",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-28",
+   "nota": ""
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital pode sair em 2027, sem calendário oficial",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-sergipe-2026-novos-editais",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-28",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-sergipe-2026-novos-editais",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-28",
+   "nota": "Secretária da Administração citou a Polícia Penal entre quatro concursos nos planos do governo. Em 21/12 a secretária de Justiça falou em autorização, mas sem ato oficial localizado"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concursos-der-policia-penal-se-editais-previstos/",
+   "data": "2026-12-28",
+   "registrado_em": "2026-12-28",
+   "nota": "Título: concursos DER e Polícia Penal SE estão previstos. Lido só pelo trecho do buscador; data da verificação"
+  }
+ ]
+}

@@ -97,6 +97,16 @@
    "nota": "Data da verificação. Inscrições de 11/11 a 14/12/2026 exclusivamente pelo site do Idecan"
   },
   {
+   "campo": "nota",
+   "valor": "Provas objetivas e discursivas remarcadas para 28/02/2027",
+   "fonte_tipo": "imprensa",
+   "veiculo": "ac24horas",
+   "url": "https://ac24horas.com/2026/12/11/provas-do-concurso-da-policia-civil-do-ac-sao-remarcadas-para-28-de-fevereiro/",
+   "data": "2026-12-11",
+   "registrado_em": "2026-12-28",
+   "nota": "Lido só pelo título/trecho do buscador"
+  },
+  {
    "campo": "inscricoes_fim",
    "valor": "2027-01-14",
    "fonte_tipo": "agregador",
@@ -105,6 +115,16 @@
    "data": "2026-12-13",
    "registrado_em": "2026-12-13",
    "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Provas objetivas e discursivas remarcadas para 28/02/2027",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-policia-civil",
+   "data": "2026-12-22",
+   "registrado_em": "2026-12-28",
+   "nota": "Panorama de 22/12/2026; antes a prova era em 24/01/2027"
   }
  ]
 }
