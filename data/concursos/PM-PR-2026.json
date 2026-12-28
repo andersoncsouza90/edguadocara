@@ -110,6 +110,16 @@
   },
   {
    "campo": "nota",
+   "valor": "Dispensa para contratar a FGV autorizada em 14/12/2026; segundo a fonte, a autorização não equivale à assinatura do contrato",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-pm-pr-fgv-contratacao-autorizada",
+   "data": "2026-12-14",
+   "registrado_em": "2026-12-28",
+   "nota": "Lido só pelo resultado de busca (host bloqueado na sessão). A Folha Dirigida (21/12) fala em banca contratada, sem citar contrato ou extrato; fase mantida em banca definida"
+  },
+  {
+   "campo": "nota",
    "valor": "Termo de dispensa com a FGV detalha as provas: objetiva de 60 questões e discursiva de 20 a 25 linhas no mesmo dia; edital previsto para janeiro/2027",
    "fonte_tipo": "imprensa",
    "veiculo": "Folha Dirigida/Qconcursos",

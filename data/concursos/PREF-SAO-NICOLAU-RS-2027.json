@@ -1,0 +1,98 @@
+{
+ "id": "PREF-SAO-NICOLAU-RS-2027",
+ "orgao": "Prefeitura de São Nicolau/RS",
+ "sigla": "PREF-SAO-NICOLAU-RS",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "RS",
+ "cargos": [
+  "Controlador interno",
+  "Fiscal tributário"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  298613
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Objetiva Concursos",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-nicolau-rs-abre-concurso-com-salarios-de-ate-14770",
+   "data": "2026-12-28",
+   "registrado_em": "2026-12-28",
+   "nota": "PCI: inscrições exclusivamente pelo site do Instituto Objetiva"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-04",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-nicolau-rs-abre-concurso-com-salarios-de-ate-14770",
+   "data": "2026-12-28",
+   "registrado_em": "2026-12-28",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-06",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-nicolau-rs-abre-concurso-com-salarios-de-ate-14770",
+   "data": "2026-12-28",
+   "registrado_em": "2026-12-28",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 31 cargos (63 vagas até R$ 14.770,60 no total); cargos da área: Controlador interno, Fiscal tributário",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-nicolau-rs-abre-concurso-com-salarios-de-ate-14770",
+   "data": "2026-12-28",
+   "registrado_em": "2026-12-28",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-nicolau-rs-abre-concurso-com-salarios-de-ate-14770",
+   "data": "2026-12-28",
+   "registrado_em": "2026-12-28",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal Tributário",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-nicolau-rs-abre-concurso-com-salarios-de-ate-14770",
+   "data": "2026-12-28",
+   "registrado_em": "2026-12-28",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Controlador Interno",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-nicolau-rs-abre-concurso-com-salarios-de-ate-14770",
+   "data": "2026-12-28",
+   "registrado_em": "2026-12-28",
+   "nota": ""
+  }
+ ]
+}

@@ -60,6 +60,20 @@
     "vagas": 1,
     "cr": false
    },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-goncalo-do-piaui-pi-abre-concurso-com-salarios-de-ate-8000",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-28",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos",
+    "vagas": 1,
+    "cr": false
+   },
    "fonte_tipo": "imprensa",
    "veiculo": "Ache Concursos",
    "url": "https://www.acheconcursos.com.br/concursos-piaui/concurso-unificado-cnu-do-piaui-2027-e-aberto-veja-cargos-e-vagas-95612",

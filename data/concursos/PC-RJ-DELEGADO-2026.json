@@ -88,6 +88,16 @@
    "nota": "Data da matéria; edição e número do ato não informados. Não muda a fase"
   },
   {
+   "campo": "nota",
+   "valor": "Seis servidores designados para fiscalizar o contrato com a Cesgranrio",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Nova Concursos",
+   "url": "https://www.novaconcursos.com.br/portal/noticias/concurso-delegado-rj-fiscais-do-contrato/",
+   "data": "2026-12-16",
+   "registrado_em": "2026-12-28",
+   "nota": "Lido só pelo resultado de busca (host bloqueado na sessão)"
+  },
+  {
    "campo": "previsao",
    "valor": "Edital só em 2027; cronograma será definido pela nova gestão (posse em 06/01/2027)",
    "fonte_tipo": "imprensa",

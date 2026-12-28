@@ -277,6 +277,16 @@
    "data": "2026-12-14",
    "registrado_em": "2026-12-16",
    "nota": "Previsão da imprensa após o extrato do contrato"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital nas próximas semanas ou, no máximo, em 2027",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-fiscais",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-28",
+   "nota": "Data da atualização da página; expectativa do veículo, sem data oficial"
   }
  ]
 }

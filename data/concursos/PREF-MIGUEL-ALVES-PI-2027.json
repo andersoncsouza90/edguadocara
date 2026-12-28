@@ -68,6 +68,20 @@
    "data": "2026-12-24",
    "registrado_em": "2026-12-24",
    "nota": "Data da verificação; lido só pelo resultado de busca (host bloqueado na sessão). Quadro do SimPIAUÍ divulgado antes do edital; falta conferir no edital municipal"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-miguel-alves-pi-abre-concurso-publico-com-117-vagas-efetivas",
+   "data": "2026-12-24",
+   "registrado_em": "2026-12-28",
+   "nota": ""
   }
  ]
 }

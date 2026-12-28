@@ -238,6 +238,16 @@
    "data": "2026-12-14",
    "registrado_em": "2026-12-19",
    "nota": "Lido pelo trecho do buscador (host bloqueado na sessão); não muda a fase"
+  },
+  {
+   "campo": "nota",
+   "valor": "PRF divulgou em 23/12/2026 vídeo da nova academia com a legenda 'Vem aí ANPRF 2027'; não há autorização, vagas, banca nem datas",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Direção Concursos",
+   "url": "https://www.direcaoconcursos.com.br/noticias/concurso-prf-video-nova-academia-anprf-2027",
+   "data": "2026-12-23",
+   "registrado_em": "2026-12-28",
+   "nota": "Lido só pelo resultado de busca (host bloqueado na sessão)"
   }
  ]
 }
