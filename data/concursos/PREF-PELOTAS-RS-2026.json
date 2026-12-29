@@ -24,6 +24,16 @@
    "nota": ""
   },
   {
+   "campo": "banca",
+   "valor": "Legalle",
+   "fonte_tipo": "oficial",
+   "veiculo": "Prefeitura de Pelotas/RS (site oficial)",
+   "url": "https://www.pelotas.rs.gov.br/index.php/noticia/legalle-realizara-o-concurso-da-prefeitura",
+   "data": "2026-09-15",
+   "registrado_em": "2026-12-29",
+   "nota": "Prefeita em exercício homologou em 15/09/2026 o resultado da licitação, vencida pela Legalle, após parecer favorável da PGM (documento nº 176/2026, 66 cargos). Lido pelo resultado de busca (host bloqueado na sessão)"
+  },
+  {
    "campo": "status",
    "valor": "banca_definida",
    "fonte_tipo": "imprensa",
@@ -32,6 +42,36 @@
    "data": "2026-09-15",
    "registrado_em": "2026-12-25",
    "nota": "Legalle confirmada como organizadora. RádioCom (10/09) diz que a contratação ainda dependia de aval jurídico; contrato não localizado, por isso fica como sinal de um só veículo."
+  },
+  {
+   "campo": "status",
+   "valor": "banca_definida",
+   "fonte_tipo": "oficial",
+   "veiculo": "Prefeitura de Pelotas/RS (site oficial)",
+   "url": "https://www.pelotas.rs.gov.br/index.php/noticia/legalle-realizara-o-concurso-da-prefeitura",
+   "data": "2026-09-15",
+   "registrado_em": "2026-12-29",
+   "nota": "Prefeita em exercício homologou em 15/09/2026 o resultado da licitação, vencida pela Legalle, após parecer favorável da PGM (documento nº 176/2026, 66 cargos). Lido pelo resultado de busca (host bloqueado na sessão)"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "oficial",
+   "veiculo": "Prefeitura de Pelotas/RS (site oficial)",
+   "url": "https://www.pelotas.com.br/noticia/municipio-e-legalle-criam-cronograma-do-concurso",
+   "data": "2026-10-05",
+   "registrado_em": "2026-12-29",
+   "nota": "Nota da Prefeitura: Município e Legalle celebraram contrato em setembro para o concurso de 66 cargos e fizeram a 1ª reunião de trabalho. Nota sem data visível; usada a data da matéria da RádioCom sobre a mesma reunião. Lido pelo resultado de busca (host bloqueado na sessão)"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_contratada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "RádioCom",
+   "url": "https://www.radiocom.org.br/2026/10/05/quatro-editais-de-concurso-devem-abrir-oportunidades-em-educacao-saude-e-transito/",
+   "data": "2026-10-05",
+   "registrado_em": "2026-12-29",
+   "nota": "Legalle contratada em setembro para organizar o certame; quatro editais previstos. Lido pelo resultado de busca (host bloqueado na sessão)"
   },
   {
    "campo": "nota",
