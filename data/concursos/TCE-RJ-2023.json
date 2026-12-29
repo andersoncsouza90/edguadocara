@@ -104,6 +104,16 @@
    "data": "2026-12-16",
    "registrado_em": "2026-12-16",
    "nota": "Data da verificação. Título da JC: comissão formada para 40 vagas de Auditor de Controle Externo (mesmo ciclo da Resolução de 2023); página deu 403, só o título foi lido"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Contratação da nova banca estimada para 01/10/2027 (PCA 2027 do TCE-RJ); edital sem data",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-tce-rj-2027-previsao-nova-banca",
+   "data": "2026-12-29",
+   "registrado_em": "2026-12-29",
+   "nota": "Data do PCA 2027 no PNCP refere-se à banca, não ao edital; as 40 vagas estão sujeitas a revisão"
   }
  ]
 }

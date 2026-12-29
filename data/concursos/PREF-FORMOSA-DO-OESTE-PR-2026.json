@@ -1,0 +1,81 @@
+{
+ "id": "PREF-FORMOSA-DO-OESTE-PR-2026",
+ "orgao": "Prefeitura de Formosa do Oeste/PR",
+ "sigla": "PREF-FORMOSA-DO-OESTE-PR",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "PR",
+ "cargos": [
+  "Fiscal de Tributos, Obras e Posturas Públicas"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Instituto Unicampo",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-formosa-do-oeste-pr-abre-concurso-publico-com-23-vagas-e-salarios-de-ate-15484",
+   "data": "2026-12-29",
+   "registrado_em": "2026-12-29",
+   "nota": "Inscrições pelo site do Instituto Unicampo"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-31",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-formosa-do-oeste-pr-abre-concurso-publico-com-23-vagas-e-salarios-de-ate-15484",
+   "data": "2026-12-29",
+   "registrado_em": "2026-12-29",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-29",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-formosa-do-oeste-pr-abre-concurso-publico-com-23-vagas-e-salarios-de-ate-15484",
+   "data": "2026-12-29",
+   "registrado_em": "2026-12-29",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Prova objetiva prevista para 07/03/2027",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-formosa-do-oeste-pr-abre-concurso-publico-com-23-vagas-e-salarios-de-ate-15484",
+   "data": "2026-12-29",
+   "registrado_em": "2026-12-29",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-formosa-do-oeste-pr-abre-concurso-publico-com-23-vagas-e-salarios-de-ate-15484",
+   "data": "2026-12-29",
+   "registrado_em": "2026-12-29",
+   "nota": "Edital aberto com 23 vagas no total (todas as áreas)"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de Tributos, Obras e Posturas Públicas",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-formosa-do-oeste-pr-abre-concurso-publico-com-23-vagas-e-salarios-de-ate-15484",
+   "data": "2026-12-29",
+   "registrado_em": "2026-12-29",
+   "nota": ""
+  }
+ ]
+}

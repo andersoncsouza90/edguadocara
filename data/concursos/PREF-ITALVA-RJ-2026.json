@@ -161,6 +161,36 @@
    "data": "2026-12-06",
    "registrado_em": "2026-12-06",
    "nota": ""
+  },
+  {
+   "campo": "banca",
+   "valor": "Instituto Ação",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132",
+   "data": "2026-12-29",
+   "registrado_em": "2026-12-29",
+   "nota": "Inscrições pelo site do Instituto Ação"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-07",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132",
+   "data": "2026-12-29",
+   "registrado_em": "2026-12-29",
+   "nota": "Edital republicado com quadro de vagas retificado; inscrições prorrogadas até 07/01/2027"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-07",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/prefeitura-de-italva-rj-republica-edital-de-concurso-com-137-vagas",
+   "data": "2026-12-29",
+   "registrado_em": "2026-12-29",
+   "nota": "Inscrições seguem até 07/01/2027, com pagamento até 08/01"
   }
  ]
 }
