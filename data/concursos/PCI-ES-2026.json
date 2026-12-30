@@ -143,6 +143,16 @@
    "nota": "Data da verificação (matéria de fim de nov/2026); A Gazeta traz a mesma divisão 80/40/160 da Folha Dirigida; lido pelo trecho do buscador (host bloqueado na sessão)"
   },
   {
+   "campo": "previsao",
+   "valor": "Edital esperado para 2027, sem data específica",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-es-2027-comissao",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-30",
+   "nota": "Expectativa da matéria; a Polícia Científica não informou data"
+  },
+  {
    "campo": "status",
    "valor": "comissao_formada",
    "fonte_tipo": "imprensa",
@@ -161,6 +171,16 @@
    "data": "2026-12-30",
    "registrado_em": "2026-12-30",
    "nota": "Comissão saiu no Diário Oficial de 30/12/2026; sem banca nem data de edital. Lido só no trecho do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-policia-cientifica-es-2027-comissao",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-30",
+   "nota": "Instrução de Serviço nº 317/2026 no Diário Oficial do ES forma a comissão; 280 vagas (160/80/40); banca a definir"
   }
  ]
 }

@@ -24,6 +24,16 @@
    "nota": "Data da verificação. Anunciada como banca, mas sem extrato de contrato localizado; aguarda ato oficial. Lido só no trecho do buscador"
   },
   {
+   "campo": "banca_cotada",
+   "valor": "Instituto ADM&TEC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Prof. Bruno Bezerra",
+   "url": "https://profbrunobezerra.com.br/concursos-fiscais/",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-30",
+   "nota": "Data da verificação. Anunciada pelo prefeito, contrato ainda não publicado; notícias de meados de 2026 cotavam a Funvapi. Lido só no resultado do buscador"
+  },
+  {
    "campo": "status",
    "valor": "previsto",
    "fonte_tipo": "imprensa",

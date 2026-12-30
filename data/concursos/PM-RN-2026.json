@@ -93,6 +93,26 @@
    "nota": "Trechos de busca citam nova suspensão da prova de 20/09; aplicação não confirmada"
   },
   {
+   "campo": "nota",
+   "valor": "Prova objetiva aplicada em 20/09/2026; gabarito preliminar do Idecan divulgado em 21/09/2026",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Portal N10",
+   "url": "https://portaln10.com.br/concursos/gabarito-concurso-pmrn-146-vagas-2026-353041/",
+   "data": "2026-09-21",
+   "registrado_em": "2026-12-30",
+   "nota": "Lido só no resultado do buscador; esclarece a dúvida sobre a aplicação da prova"
+  },
+  {
+   "campo": "nota",
+   "valor": "Prova objetiva aplicada em 20/09/2026; gabarito preliminar do Idecan divulgado em 21/09/2026",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Revolução Concursos",
+   "url": "https://revolucao.com.br/k/blog/gabarito-pm-rn-2026-quando-sai-e-como-recorrer/",
+   "data": "2026-09-21",
+   "registrado_em": "2026-12-30",
+   "nota": "Lido só no resultado do buscador"
+  },
+  {
    "campo": "banca",
    "valor": "Idecan",
    "fonte_tipo": "oficial",
