@@ -1,0 +1,108 @@
+{
+ "id": "PREF-CAFELANDIA-PR-2027",
+ "orgao": "Prefeitura de Cafelândia/PR",
+ "sigla": "PREF-CAFELANDIA-PR",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "PR",
+ "cargos": [
+  "Auditor fiscal da receita municipal",
+  "Auditor tributário da receita municipal"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  298671
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Unioeste",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cafelandia-pr-abre-concurso-publico-com-166-vagas-e-salarios-de-ate-26-mil",
+   "data": "2026-12-29",
+   "registrado_em": "2026-12-30",
+   "nota": "Inscrições exclusivamente pelo site da Unioeste"
+  },
+  {
+   "campo": "nota",
+   "valor": "Prova objetiva prevista para 21/02/2027",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cafelandia-pr-abre-concurso-publico-com-166-vagas-e-salarios-de-ate-26-mil",
+   "data": "2026-12-29",
+   "registrado_em": "2026-12-30",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-04",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cafelandia-pr-abre-concurso-publico-com-166-vagas-e-salarios-de-ate-26-mil",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-30",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-07",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cafelandia-pr-abre-concurso-publico-com-166-vagas-e-salarios-de-ate-26-mil",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-30",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 52 cargos (166 vagas + CR até R$ 26.563,08 no total); cargos da área: Auditor fiscal da receita municipal, Auditor tributário da receita municipal",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cafelandia-pr-abre-concurso-publico-com-166-vagas-e-salarios-de-ate-26-mil",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-30",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cafelandia-pr-abre-concurso-publico-com-166-vagas-e-salarios-de-ate-26-mil",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-30",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Fiscal da Receita Municipal",
+    "vagas": 1,
+    "cr": true
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cafelandia-pr-abre-concurso-publico-com-166-vagas-e-salarios-de-ate-26-mil",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-30",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor Tributário da Receita Municipal",
+    "vagas": 1,
+    "cr": true
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cafelandia-pr-abre-concurso-publico-com-166-vagas-e-salarios-de-ate-26-mil",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-30",
+   "nota": ""
+  }
+ ]
+}

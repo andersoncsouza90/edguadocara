@@ -6,11 +6,14 @@
  "esfera": "municipal",
  "uf": "PR",
  "cargos": [
-  "Fiscal de Tributos, Obras e Posturas Públicas"
+  "Fiscal de Tributos, Obras e Posturas Públicas",
+  "Fiscal de tributos, obras e posturas públicas"
  ],
  "aliases": [],
  "banca_anterior": null,
- "pci_ids": [],
+ "pci_ids": [
+  298656
+ ],
  "encerrado": false,
  "fatos": [
   {

@@ -66,6 +66,20 @@
    "data": "2026-12-27",
    "registrado_em": "2026-12-27",
    "nota": "Data da verificação; lido só pelo resultado de busca (host bloqueado). Quadro preliminar, anterior ao edital: 2 vagas + 2 CR, superior, R$ 3.548,28. O total do município caiu de 146 para 139 no quadro de 24/12; conferir no edital"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos",
+    "vagas": 2,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-campo-maior-pi/",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-30",
+   "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). Edital publicado: C010, 2 vagas + 2 CR, superior, R$ 3.548,28"
   }
  ]
 }

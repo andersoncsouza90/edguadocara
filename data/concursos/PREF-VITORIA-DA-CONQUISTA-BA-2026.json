@@ -1,0 +1,49 @@
+{
+ "id": "PREF-VITORIA-DA-CONQUISTA-BA-2026",
+ "orgao": "Prefeitura de Vitória da Conquista/BA – Secretaria Municipal de Finanças",
+ "sigla": "PREF-VITORIA-DA-CONQUISTA-BA",
+ "area": "fiscal",
+ "esfera": "municipal",
+ "uf": "BA",
+ "cargos": [
+  "Auditor Fiscal",
+  "Técnico Fazendário",
+  "Atendente Fazendário"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "nota",
+   "valor": "24 vagas + CR no total para Atendente, Técnico e Auditor Fiscal; divisão por cargo não confirmada em fonte oficial",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-iss-vitoria-da-conquista/",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-30",
+   "nota": "Data da verificação. Salário também diverge entre as fontes. Lido só no trecho do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-iss-vitoria-da-conquista/",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-30",
+   "nota": "Data da verificação: ato do 1º semestre de 2026, com data divergente entre as fontes (fev. ou mar.). Portaria nº 083/2026. Lido só no trecho do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Método 4.2",
+   "url": "https://metodo4ponto2.com.br/concurso-iss-vitoria-da-conquista-comissao-formada-vagas-salarios/",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-30",
+   "nota": "Data da verificação. Lido só no trecho do buscador"
+  }
+ ]
+}

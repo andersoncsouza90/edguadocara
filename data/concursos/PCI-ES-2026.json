@@ -141,6 +141,26 @@
    "data": "2026-12-19",
    "registrado_em": "2026-12-19",
    "nota": "Data da verificação (matéria de fim de nov/2026); A Gazeta traz a mesma divisão 80/40/160 da Folha Dirigida; lido pelo trecho do buscador (host bloqueado na sessão)"
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "JC Concursos",
+   "url": "https://jcconcursos.com.br/noticia/concursos/concurso-pci-es-formada-comissao-para-280-vagas-147368",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-30",
+   "nota": "Comissão organizadora com presidente, seis titulares e dois suplentes, para 280 vagas; ainda sem banca. Lido só no trecho do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "comissao_formada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha do ES",
+   "url": "https://folhadoes.com/policia-cientifica-es-comissao-concurso-280-vagas/",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-30",
+   "nota": "Comissão saiu no Diário Oficial de 30/12/2026; sem banca nem data de edital. Lido só no trecho do buscador"
   }
  ]
 }

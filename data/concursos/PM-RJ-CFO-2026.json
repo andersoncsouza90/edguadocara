@@ -275,6 +275,26 @@
    "data": "2026-12-28",
    "registrado_em": "2026-12-28",
    "nota": "Retificação ou suspensão é opinião de professor citado na matéria, não ato da PMERJ"
+  },
+  {
+   "campo": "nota",
+   "valor": "Retificação publicada no Diário Oficial em 29/12/2026 amplia a idade máxima de 32 para 35 anos, medida na data de publicação do edital (15/12/2026); PMs da ativa não têm limite",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pmerj-2027-limite-de-idade",
+   "data": "2026-12-29",
+   "registrado_em": "2026-12-30",
+   "nota": "Lei nº 15.598/2026; substitui o limite de 32 anos noticiado antes"
+  },
+  {
+   "campo": "nota",
+   "valor": "Retificação publicada no Diário Oficial em 29/12/2026 amplia a idade máxima de 32 para 35 anos, medida na data de publicação do edital (15/12/2026); PMs da ativa não têm limite",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Gran Cursos Online",
+   "url": "https://blog.grancursosonline.com.br/concurso-pmerj-oficial-idade-maxima-sobe-2026/",
+   "data": "2026-12-29",
+   "registrado_em": "2026-12-30",
+   "nota": "Lido só no trecho do buscador"
   }
  ]
 }
