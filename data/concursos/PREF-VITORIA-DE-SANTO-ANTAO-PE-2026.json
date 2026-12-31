@@ -52,6 +52,26 @@
    "data": "2026-12-30",
    "registrado_em": "2026-12-30",
    "nota": "Data da verificação. Câmara aprovou o PL nº 232/2026 (mais de 2.600 cargos), que inclui Auditor Fiscal; sanção não localizada. Lido só no trecho do buscador"
+  },
+  {
+   "campo": "banca",
+   "valor": "Instituto ADM&TEC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Carreiras Educação",
+   "url": "https://carreiraseducacao.com.br/noticias/concurso-vitoria-de-santo-antao-pe-2026-banca-instituto-adm-tec/",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": "Data da verificação. Fonte única de propósito: banca anunciada pelo prefeito, mas outro site não localizou o extrato no DOM-PE; o buscador atribui ao site da ADM&TEC publicação em 21/12/2026, não confirmada. Lido só no resultado do buscador"
+  },
+  {
+   "campo": "status",
+   "valor": "banca_definida",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Carreiras Educação",
+   "url": "https://carreiraseducacao.com.br/noticias/concurso-vitoria-de-santo-antao-pe-2026-banca-instituto-adm-tec/",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": "Data da verificação. Fonte única de propósito: banca anunciada pelo prefeito, mas outro site não localizou o extrato no DOM-PE; o buscador atribui ao site da ADM&TEC publicação em 21/12/2026, não confirmada. Lido só no resultado do buscador"
   }
  ]
 }

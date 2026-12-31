@@ -66,6 +66,16 @@
    "data": "2026-12-02",
    "registrado_em": "2026-12-02",
    "nota": "Data da verificação. Estratégia diz que o TCE-BA está selecionando a banca, com edital de licitação esperado até o fim de 2026 e abertura no 1º sem/2027; banca a definir."
+  },
+  {
+   "campo": "nota",
+   "valor": "Imprensa noticia a FGV como banca do concurso de Auditor Substituto (2 vagas imediatas), com edital no 1º semestre de 2027; não se refere a Auditor Estadual de Controle Externo",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-tce-ba-fgv-banca-auditor-substituto/",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-31",
+   "nota": "Ato oficial não localizado; Gran ainda trata a banca como a definir. Lido só no resultado do buscador"
   }
  ]
 }

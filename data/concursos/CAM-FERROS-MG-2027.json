@@ -1,0 +1,83 @@
+{
+ "id": "CAM-FERROS-MG-2027",
+ "orgao": "Câmara Municipal de Ferros/MG",
+ "sigla": "CAM-FERROS-MG",
+ "area": "controle",
+ "esfera": "municipal",
+ "uf": "MG",
+ "cargos": [
+  "Controlador interno"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [
+  298726
+ ],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Instituto Evo",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-ferros-mg-abre-concurso-publico-com-salarios-de-ate-4-3-mil",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-31",
+   "nota": "Inscrições exclusivamente pelo site do Instituto Evo"
+  },
+  {
+   "campo": "nota",
+   "valor": "Prova objetiva prevista para 02/05/2027; inscrição sem taxa",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-ferros-mg-abre-concurso-publico-com-salarios-de-ate-4-3-mil",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-04-07",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-ferros-mg-abre-concurso-publico-com-salarios-de-ate-4-3-mil",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-03-08",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-ferros-mg-abre-concurso-publico-com-salarios-de-ate-4-3-mil",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-ferros-mg-abre-concurso-publico-com-salarios-de-ate-4-3-mil",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Controlador Interno",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-ferros-mg-abre-concurso-publico-com-salarios-de-ate-4-3-mil",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  }
+ ]
+}

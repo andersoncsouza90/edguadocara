@@ -88,6 +88,46 @@
    "data": "2026-12-25",
    "registrado_em": "2026-12-25",
    "nota": "PCI: inscrições pelo site da organizadora; data da verificação"
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital republicado com novo cronograma: inscrições de 04/01 a 04/02/2027 (antes: 21/12/2026 a 21/01/2027)",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-republica-edital-de-concurso-publico-com-11-vagas",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-04",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-republica-edital-de-concurso-publico-com-11-vagas",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-04",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-republica-edital-de-concurso-publico-com-11-vagas",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-republica-edital-de-concurso-publico-com-11-vagas",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": ""
   }
  ]
 }

@@ -129,6 +129,16 @@
    "data": "2026-12-16",
    "registrado_em": "2026-12-18",
    "nota": "Matéria de 16/12/2026 (atualizada 17/12). Status segue Banca contratada"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital deve sair em 2027; sem data oficial",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-fiscais",
+   "data": "2026-12-18",
+   "registrado_em": "2026-12-31",
+   "nota": "Inferência do veículo (panorama atualizado em 18/12/2026), não declaração da SEEC-DF"
   }
  ]
 }

@@ -155,6 +155,26 @@
    "data": "2026-12-03",
    "registrado_em": "2026-12-03",
    "nota": "Data da verificação; lido só no trecho do buscador. Substitui a previsão anterior do comandante (edital até dezembro/2026)."
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital de Soldado (2.500 vagas) até março de 2027, segundo o comandante-geral",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Bahia Notícias",
+   "url": "https://www.bahianoticias.com.br/noticia/325205-concurso-da-pm-ba-edital-para-25-mil-vagas-de-soldados-deve-ser-publicado-ate-marco",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-31",
+   "nota": "Entrevista do comandante-geral em 30/12/2026: edital passou por ajustes após a lei do limite de 35 anos; banca ainda em contratação. Substitui a previsão do governador (fev/2027). Lido só no resultado do buscador"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital de Soldado (2.500 vagas) até março de 2027, segundo o comandante-geral",
+   "fonte_tipo": "imprensa",
+   "veiculo": "iGuanambi",
+   "url": "https://www.iguanambi.com.br/noticias/estadual/2026/12/30/pm-da-bahia-preve-novo-concurso-para-marco-de-2027-e-confirma-limite-de-idade-de-35-anos/",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-31",
+   "nota": "Repercute a mesma entrevista; confirma limite de idade de 35 anos. Lido só no resultado do buscador"
   }
  ]
 }

@@ -67,6 +67,20 @@
    "nota": "Página do concurso no Cebraspe: Edital nº 1 SEAP/MA Inspetor e Monitor de 21/07/2026, retificado pelo Edital nº 2 de 24/09/2026."
   },
   {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Inspetor de Polícia Penal",
+    "vagas": 305,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-seap-ma-abre-755-vagas-imediatas-para-niveis-medio-e-superior",
+   "data": "2026-07-21",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
    "campo": "nota",
    "valor": "Edital nº 3 SEAP/MA divulga locais de prova: provas em 13/12/2026 em São Luís (Inspetor de manhã, Monitor à tarde); gabaritos preliminares de 15 a 17/12.",
    "fonte_tipo": "oficial",
