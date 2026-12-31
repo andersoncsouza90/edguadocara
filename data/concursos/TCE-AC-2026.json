@@ -1,0 +1,101 @@
+{
+ "id": "TCE-AC-2026",
+ "orgao": "Tribunal de Contas do Estado do Acre",
+ "sigla": "TCE-AC",
+ "area": "controle",
+ "esfera": "estadual",
+ "uf": "AC",
+ "cargos": [
+  "Auditor – Conselheiro Substituto"
+ ],
+ "aliases": [],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "Cebraspe",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/tribunal-de-contas-do-estado-do-acre-abre-selecao-para-auditor-conselheiro-substituto/",
+   "data": "2026-06-09",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/tribunal-de-contas-do-estado-do-acre-abre-selecao-para-auditor-conselheiro-substituto/",
+   "data": "2026-06-09",
+   "registrado_em": "2026-12-31",
+   "nota": "Notícia da banca na abertura das inscrições (09 a 30/06/2026)"
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-10-26",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/tce-ac-reabre-inscricoes-em-selecao-para-auditor-conselheiro-substituto/",
+   "data": "2026-10-01",
+   "registrado_em": "2026-12-31",
+   "nota": "Inscrições reabertas"
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-10-05",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/tce-ac-reabre-inscricoes-em-selecao-para-auditor-conselheiro-substituto/",
+   "data": "2026-10-01",
+   "registrado_em": "2026-12-31",
+   "nota": "Inscrições reabertas; 1º período foi de 09 a 30/06/2026"
+  },
+  {
+   "campo": "nota",
+   "valor": "Provas objetiva e discursiva previstas para 17/01/2027",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/tce-ac-reabre-inscricoes-em-selecao-para-auditor-conselheiro-substituto/",
+   "data": "2026-10-01",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
+   "campo": "salario_max",
+   "valor": 39753.22,
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/tce-ac-reabre-inscricoes-em-selecao-para-auditor-conselheiro-substituto/",
+   "data": "2026-10-01",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Auditor – Conselheiro Substituto",
+    "vagas": 1,
+    "cr": true
+   },
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/tce-ac-reabre-inscricoes-em-selecao-para-auditor-conselheiro-substituto/",
+   "data": "2026-10-01",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Convocação para as provas de 17/01/2027; consulta aos locais a partir de 08/01/2027",
+   "fonte_tipo": "imprensa",
+   "veiculo": "ac24horas",
+   "url": "https://ac24horas.com/2026/12/30/tce-do-acre-divulga-cronograma-de-provas-do-concurso-para-auditor-conselheiro-substituto/",
+   "data": "2026-12-30",
+   "registrado_em": "2026-12-31",
+   "nota": "Lido só no resultado do buscador"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "id": "SEFAZ-MT-2025",
+ "orgao": "Secretaria de Estado de Fazenda de Mato Grosso",
+ "sigla": "SEFAZ-MT",
+ "area": "fiscal",
+ "esfera": "estadual",
+ "uf": "MT",
+ "cargos": [
+  "Fiscal de Tributos Estaduais"
+ ],
+ "aliases": [
+  "SEFAZ-MT-2026"
+ ],
+ "banca_anterior": null,
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "banca",
+   "valor": "FCC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-mt-2026-edital",
+   "data": "2025-12-19",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2026-01-27",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-mt-2026-edital",
+   "data": "2025-12-19",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-01-05",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-mt-2026-edital",
+   "data": "2025-12-19",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
+   "campo": "salario_max",
+   "valor": 32971.87,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-mt-2026-edital",
+   "data": "2025-12-19",
+   "registrado_em": "2026-12-31",
+   "nota": "Salário inicial"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-mt-2026-edital",
+   "data": "2025-12-19",
+   "registrado_em": "2026-12-31",
+   "nota": "Edital com 30 vagas"
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "oficial",
+   "veiculo": "Sefaz-MT (site do órgão)",
+   "url": "https://www5.sefaz.mt.gov.br/en/w/governo-de-mato-grosso-publica-edital-do-concurso-para-fiscal-de-tributos-estaduais-com-30-vagas",
+   "data": "2025-12-19",
+   "registrado_em": "2026-12-31",
+   "nota": "Edital para Fiscal de Tributos Estaduais com 30 vagas. Data alinhada à da matéria da Folha. Lido só no resultado do buscador"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de Tributos Estaduais",
+    "vagas": 30,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-mt-2026-edital",
+   "data": "2025-12-19",
+   "registrado_em": "2026-12-31",
+   "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Concurso suspenso pela 2ª vez por decisão do TJMT, comunicada em 13/07/2026, até o Estado convocar 15 candidatos do concurso de 2001; provas objetivas de 15/03/2026 seguem válidas; sem previsão de retomada",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-mt-2026-suspenso-segunda-vez",
+   "data": "2026-07-14",
+   "registrado_em": "2026-12-31",
+   "nota": "Nenhuma retomada localizada até 31/12/2026"
+  },
+  {
+   "campo": "nota",
+   "valor": "Justiça suspende o concurso da Sefaz-MT pela 2ª vez em 2026",
+   "fonte_tipo": "imprensa",
+   "veiculo": "CBN Cuiabá",
+   "url": "https://www.cbncuiaba.com.br/2026/07/14/justica-suspende-concurso-da-sefaz-mt-pela-segunda-vez-em-2026/",
+   "data": "2026-07-14",
+   "registrado_em": "2026-12-31",
+   "nota": "Lido só no resultado do buscador"
+  }
+ ]
+}

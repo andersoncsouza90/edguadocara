@@ -136,6 +136,16 @@
    "data": "2026-11-10",
    "registrado_em": "2026-11-10",
    "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Gabarito preliminar da prova de 13/12/2026 divulgado pelo IBGP",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-prefeitura-sao-joao-del-rei/",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": "Data da verificação. Lido só no resultado do buscador"
   }
  ]
 }

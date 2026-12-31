@@ -152,6 +152,16 @@
   },
   {
    "campo": "nota",
+   "valor": "Plenário do TCE-MA confirmou em 16/12/2026 a cautelar que suspende os editais do unificado; mérito não julgado; inscrições não podem ser feitas",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Blog do Irmão Inaldo",
+   "url": "https://www.irmaoinaldo.com.br/2026/12/tce-mantem-suspenso-concurso-do-governo.html",
+   "data": "2026-12-16",
+   "registrado_em": "2026-12-31",
+   "nota": "Lido só no resultado do buscador"
+  },
+  {
+   "campo": "nota",
    "valor": "Liminar de 18/12/2026 libera novos editais no Maranhão, mas mantém suspensos os dois editais do concurso unificado (2.763 vagas), que incluem os Auditores da STC",
    "fonte_tipo": "imprensa",
    "veiculo": "Gilberto Léda",
