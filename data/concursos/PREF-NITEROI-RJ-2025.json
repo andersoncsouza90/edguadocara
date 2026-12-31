@@ -22,6 +22,16 @@
  "fatos": [
   {
    "campo": "nota",
+   "valor": "Guruja (25/08/2026) trata o concurso como previsto, por constar na LOA 2025, sem edital, banca ou comissão",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Guruja",
+   "url": "https://guruja.com.br/concurso-iss-niteroi-visao-geral-e-como-se-preparar/",
+   "data": "2026-08-25",
+   "registrado_em": "2026-12-31",
+   "nota": "Mantido como sinal: a Folha (18/12/2026) fala só em interesse, sem avanços"
+  },
+  {
+   "campo": "nota",
    "valor": "Prefeitura informou à Folha Dirigida interesse em novo concurso para a Secretaria de Fazenda, sem avanços significativos; pode ficar para 2027",
    "fonte_tipo": "imprensa",
    "veiculo": "Folha Dirigida/Qconcursos",

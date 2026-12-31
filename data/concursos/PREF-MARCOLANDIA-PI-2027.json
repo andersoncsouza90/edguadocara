@@ -82,6 +82,20 @@
    "data": "2026-12-30",
    "registrado_em": "2026-12-30",
    "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). 1 vaga + 1 CR, R$ 2.500,00"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos",
+    "vagas": 1,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Ache Concursos",
+   "url": "https://www.acheconcursos.com.br/concursos-piaui/concurso-marcolandia-pi-prefeitura-69-vagas-95736",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). 1 vaga + 1 CR, R$ 2.500,00"
   }
  ]
 }

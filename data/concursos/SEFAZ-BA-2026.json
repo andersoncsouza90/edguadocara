@@ -279,6 +279,16 @@
    "nota": "Previsão da imprensa após o extrato do contrato"
   },
   {
+   "campo": "vagas",
+   "valor": 187,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-sefaz-ba-banca-extrato-contrato-2026",
+   "data": "2026-12-14",
+   "registrado_em": "2026-12-31",
+   "nota": "100 vagas de Auditor Fiscal e 87 de Agente de Tributos Estaduais"
+  },
+  {
    "campo": "previsao",
    "valor": "Edital nas próximas semanas ou, no máximo, em 2027",
    "fonte_tipo": "imprensa",

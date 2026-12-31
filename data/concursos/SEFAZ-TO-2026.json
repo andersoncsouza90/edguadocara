@@ -55,6 +55,16 @@
   },
   {
    "campo": "nota",
+   "valor": "Governo do Tocantins publicou o anúncio do governador: concurso para Auditor Fiscal com 200 vagas (100 imediatas + 100 CR)",
+   "fonte_tipo": "oficial",
+   "veiculo": "Governo do Tocantins",
+   "url": "https://www.to.gov.br/noticias/governador-wanderlei-barbosa-anuncia-concurso-publico-para-auditor-fiscal-com-200-vagas/794vc6kookv1",
+   "data": "2026-02-21",
+   "registrado_em": "2026-12-31",
+   "nota": "Lido só pelo resultado de busca. É anúncio, sem ato de autorização no DOE; fase segue Previsto"
+  },
+  {
+   "campo": "nota",
    "valor": "Governo teria criado comissão para tratar de questões administrativas do concurso (citando AF Notícias), sem portaria citada",
    "fonte_tipo": "imprensa",
    "veiculo": "Folha Dirigida/Qconcursos",

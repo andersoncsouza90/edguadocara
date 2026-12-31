@@ -6,7 +6,8 @@
  "esfera": "municipal",
  "uf": "PI",
  "cargos": [
-  "Fiscal de tributos"
+  "Fiscal de tributos",
+  "Controlador Geral"
  ],
  "aliases": [],
  "banca_anterior": null,
@@ -80,6 +81,20 @@
    "data": "2026-12-27",
    "registrado_em": "2026-12-27",
    "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). 1 vaga + 1 CR, nível médio, R$ 1.650,00"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Controlador Geral",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Ache Concursos",
+   "url": "https://www.acheconcursos.com.br/concursos-piaui/concurso-itaueira-pi-2027-prefeitura-abre-126-vagas-de-ate-r-5-mil-95723",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). 1 vaga, sem CR, nível superior, R$ 5.000,00"
   }
  ]
 }

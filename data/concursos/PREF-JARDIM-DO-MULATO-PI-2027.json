@@ -68,6 +68,20 @@
    "data": "2026-12-26",
    "registrado_em": "2026-12-26",
    "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). Edital publicado: 1 vaga, sem CR, R$ 1.621,00"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos",
+    "vagas": 1,
+    "cr": false
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Ache Concursos",
+   "url": "https://www.acheconcursos.com.br/concursos-piaui/concurso-jardim-do-mulato-pi-prefeitura-abre-23-vagas-95702",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). 1 vaga, sem CR, R$ 1.621,00"
   }
  ]
 }

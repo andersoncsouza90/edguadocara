@@ -78,6 +78,20 @@
    "data": "2026-12-26",
    "registrado_em": "2026-12-26",
    "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). Edital publicado: 1 vaga + 1 CR, R$ 2.200,00"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Fiscal de tributos municipal",
+    "vagas": 1,
+    "cr": true
+   },
+   "fonte_tipo": "imprensa",
+   "veiculo": "Ache Concursos",
+   "url": "https://www.acheconcursos.com.br/concursos-piaui/concurso-arraial-pi-prefeitura-abre-5-vagas-95661",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": "Data da verificação. Lido só pelo resultado de busca (host bloqueado na sessão). 1 vaga + 1 CR, R$ 2.200,00"
   }
  ]
 }

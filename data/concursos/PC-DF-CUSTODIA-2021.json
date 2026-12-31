@@ -14,6 +14,106 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "banca_cotada",
+   "valor": "Instituto Access",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-agente-de-custodia-2026-bancas-na-disputa",
+   "data": "2026-07-13",
+   "registrado_em": "2026-12-31",
+   "nota": "Uma das dez instituições na disputa; propostas até 30/06/2026, organizadora não definida"
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "IBFC",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-agente-de-custodia-2026-bancas-na-disputa",
+   "data": "2026-07-13",
+   "registrado_em": "2026-12-31",
+   "nota": "Uma das dez instituições na disputa; propostas até 30/06/2026, organizadora não definida"
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "Instituto AOCP",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-agente-de-custodia-2026-bancas-na-disputa",
+   "data": "2026-07-13",
+   "registrado_em": "2026-12-31",
+   "nota": "Uma das dez instituições na disputa; propostas até 30/06/2026, organizadora não definida"
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "Iades",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-agente-de-custodia-2026-bancas-na-disputa",
+   "data": "2026-07-13",
+   "registrado_em": "2026-12-31",
+   "nota": "Uma das dez instituições na disputa; propostas até 30/06/2026, organizadora não definida"
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "Cebraspe",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-agente-de-custodia-2026-bancas-na-disputa",
+   "data": "2026-07-13",
+   "registrado_em": "2026-12-31",
+   "nota": "Uma das dez instituições na disputa; propostas até 30/06/2026, organizadora não definida"
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "FGV",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-agente-de-custodia-2026-bancas-na-disputa",
+   "data": "2026-07-13",
+   "registrado_em": "2026-12-31",
+   "nota": "Uma das dez instituições na disputa; propostas até 30/06/2026, organizadora não definida"
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "Instituto Verbena",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-agente-de-custodia-2026-bancas-na-disputa",
+   "data": "2026-07-13",
+   "registrado_em": "2026-12-31",
+   "nota": "Uma das dez instituições na disputa; propostas até 30/06/2026, organizadora não definida"
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "Instituto Avalia",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-agente-de-custodia-2026-bancas-na-disputa",
+   "data": "2026-07-13",
+   "registrado_em": "2026-12-31",
+   "nota": "Uma das dez instituições na disputa; propostas até 30/06/2026, organizadora não definida"
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "Idecan",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-agente-de-custodia-2026-bancas-na-disputa",
+   "data": "2026-07-13",
+   "registrado_em": "2026-12-31",
+   "nota": "Uma das dez instituições na disputa; propostas até 30/06/2026, organizadora não definida"
+  },
+  {
+   "campo": "banca_cotada",
+   "valor": "Cesgranrio",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-df-agente-de-custodia-2026-bancas-na-disputa",
+   "data": "2026-07-13",
+   "registrado_em": "2026-12-31",
+   "nota": "Uma das dez instituições na disputa; propostas até 30/06/2026, organizadora não definida"
+  },
+  {
    "campo": "status",
    "valor": "banca_em_definicao",
    "fonte_tipo": "imprensa",

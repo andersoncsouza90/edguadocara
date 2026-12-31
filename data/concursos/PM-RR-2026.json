@@ -133,6 +133,26 @@
    "data": "2026-12-12",
    "registrado_em": "2026-12-17",
    "nota": "Soldado: escolha da banca em análise de impacto financeiro (Seplan); depois a PM abre a licitação; editais previstos para fev/2027"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Editais previstos para fevereiro de 2027, segundo a imprensa; sem data oficial",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://www.estrategiaconcursos.com.br/blog/concurso-pm-rr/",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": "Data da verificação; lido só pelo resultado de busca"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Editais previstos para fevereiro de 2027, segundo a imprensa; sem data oficial",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Nova Concursos",
+   "url": "https://www.novaconcursos.com.br/portal/noticias/concurso-pm-rr-novo-edital/",
+   "data": "2026-12-31",
+   "registrado_em": "2026-12-31",
+   "nota": "Data da verificação; lido só pelo resultado de busca"
   }
  ]
 }
