@@ -1,11 +1,11 @@
 {
  "dou": {
   "erro": "",
-  "lidos": 6369,
+  "lidos": 3024,
   "nome": "Diário Oficial da União (seções 1 e 3)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-31T23:45Z",
+  "ultima_ok": "2027-01-01T08:34Z",
   "via": "INLABS"
  },
  "fcc": {
@@ -14,7 +14,7 @@
   "nome": "Fundação Carlos Chagas (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-31T23:45Z"
+  "ultima_ok": "2027-01-01T08:34Z"
  },
  "fgv": {
   "erro": "",
@@ -22,7 +22,7 @@
   "nome": "FGV Conhecimento (banca)",
   "ok": true,
   "relevantes": 1,
-  "ultima_ok": "2026-12-31T23:45Z"
+  "ultima_ok": "2027-01-01T08:34Z"
  },
  "ibgp": {
   "erro": "",
@@ -30,6 +30,6 @@
   "nome": "IBGP (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2026-12-31T23:45Z"
+  "ultima_ok": "2027-01-01T08:34Z"
  }
 }
