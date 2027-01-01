@@ -213,6 +213,16 @@
    "data": "2026-12-15",
    "registrado_em": "2026-12-18",
    "nota": "Lido no trecho do buscador; outro site cita 18/12 para os gabaritos"
+  },
+  {
+   "campo": "nota",
+   "valor": "Cebraspe prorrogou o prazo de recursos contra os gabaritos preliminares (comunicado de 17/12/2026)",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/cgu_26_affc",
+   "data": "2026-12-17",
+   "registrado_em": "2027-01-01",
+   "nota": "O novo prazo não aparece no trecho. Lido só no trecho do buscador."
   }
  ]
 }

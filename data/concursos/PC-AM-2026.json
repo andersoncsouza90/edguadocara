@@ -1,0 +1,41 @@
+{
+ "id": "PC-AM-2026",
+ "orgao": "Polícia Civil do Estado do Amazonas",
+ "sigla": "PC-AM",
+ "area": "policial",
+ "esfera": "estadual",
+ "uf": "AM",
+ "cargos": [
+  "Policial Civil (cargos a definir)"
+ ],
+ "aliases": [],
+ "banca_anterior": {
+  "nome": "FGV",
+  "ano": 2021,
+  "url": null
+ },
+ "pci_ids": [],
+ "encerrado": false,
+ "fatos": [
+  {
+   "campo": "nota",
+   "valor": "Promessa de 5 mil vagas soma PM e PC, sem divisão entre as corporações; não há autorização, banca nem prazo",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-seguranca-am-2026-omar-aziz",
+   "data": "2026-10-27",
+   "registrado_em": "2027-01-01",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-seguranca-am-2026-omar-aziz",
+   "data": "2026-10-27",
+   "registrado_em": "2027-01-01",
+   "nota": "Governador eleito Omar Aziz promete concurso para 5 mil policiais militares e civis; preparativos ainda não começaram. Fonte única: fica como sinal"
+  }
+ ]
+}

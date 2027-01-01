@@ -108,6 +108,16 @@
    "data": "2026-11-05",
    "registrado_em": "2026-11-17",
    "nota": "Edital nº 3 de 05/11/2026 marca a prova objetiva para 22/11/2026"
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital nº 4: resultado provisório das provas objetivas divulgado em 23/12/2026",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/tc_df_26_analista",
+   "data": "2026-12-23",
+   "registrado_em": "2027-01-01",
+   "nota": "Lido só no trecho do buscador."
   }
  ]
 }

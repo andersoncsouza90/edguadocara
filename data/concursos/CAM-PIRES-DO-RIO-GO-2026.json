@@ -68,6 +68,36 @@
    "data": "2026-11-10",
    "registrado_em": "2026-11-10",
    "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-22",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-pires-do-rio-go-reabre-inscricoes-de-concurso-publico-com-12-vagas",
+   "data": "2027-01-01",
+   "registrado_em": "2027-01-01",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-02-01",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-pires-do-rio-go-reabre-inscricoes-de-concurso-publico-com-12-vagas",
+   "data": "2027-01-01",
+   "registrado_em": "2027-01-01",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/camara-de-pires-do-rio-go-reabre-inscricoes-de-concurso-publico-com-12-vagas",
+   "data": "2027-01-01",
+   "registrado_em": "2027-01-01",
+   "nota": ""
   }
  ]
 }

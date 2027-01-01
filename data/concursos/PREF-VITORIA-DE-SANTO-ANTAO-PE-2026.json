@@ -72,6 +72,16 @@
    "data": "2026-12-31",
    "registrado_em": "2026-12-31",
    "nota": "Data da verificação. Fonte única de propósito: banca anunciada pelo prefeito, mas outro site não localizou o extrato no DOM-PE; o buscador atribui ao site da ADM&TEC publicação em 21/12/2026, não confirmada. Lido só no resultado do buscador"
+  },
+  {
+   "campo": "nota",
+   "valor": "Site do Instituto ADM&TEC se diz confirmado como organizador, com publicação no Diário Oficial dos Municípios de PE em 21/12/2026; o ato não foi localizado e o edital não saiu",
+   "fonte_tipo": "imprensa",
+   "veiculo": "ADM&TEC (site da banca)",
+   "url": "https://admtec.org.br/",
+   "data": "2027-01-01",
+   "registrado_em": "2027-01-01",
+   "nota": "Data da verificação. Lido só no trecho do buscador; site cita 3.034 vagas no concurso geral, e a imprensa, mais de 2.600 cargos. Banca segue como sinal"
   }
  ]
 }

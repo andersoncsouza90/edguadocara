@@ -48,6 +48,16 @@
    "data": "2026-12-30",
    "registrado_em": "2026-12-30",
    "nota": "Data da verificação. Lido só no trecho do buscador"
+  },
+  {
+   "campo": "nota",
+   "valor": "Lei Municipal nº 14.339/2025 criou 15 cargos de Auditor de Controle Interno; número de vagas do concurso ainda não definido",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Magistrar Cursos",
+   "url": "https://magistrarcursos.com.br/blog/concurso-cgm-porto-alegre/",
+   "data": "2027-01-01",
+   "registrado_em": "2027-01-01",
+   "nota": "Data da verificação. Lido só no trecho do buscador. Criação de cargos não é vaga de edital"
   }
  ]
 }

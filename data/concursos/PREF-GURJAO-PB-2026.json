@@ -113,6 +113,36 @@
    "data": "2026-12-21",
    "registrado_em": "2026-12-21",
    "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-07",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-retifica-concurso-publico-com-42-vagas-e-salarios-de-ate-6400",
+   "data": "2027-01-01",
+   "registrado_em": "2027-01-01",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-07",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-retifica-concurso-publico-com-42-vagas-e-salarios-de-ate-6400",
+   "data": "2027-01-01",
+   "registrado_em": "2027-01-01",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-retifica-concurso-publico-com-42-vagas-e-salarios-de-ate-6400",
+   "data": "2027-01-01",
+   "registrado_em": "2027-01-01",
+   "nota": ""
   }
  ]
 }

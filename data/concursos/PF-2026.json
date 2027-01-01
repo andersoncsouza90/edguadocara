@@ -56,6 +56,16 @@
   },
   {
    "campo": "nota",
+   "valor": "Área administrativa: PF planeja pedir em 2027 novo concurso para o Plano Especial de Cargos (PEC/PF); demanda ainda não formalizada, sem vagas nem cargos definidos",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pf-2027-diretor-espera-novo-edital",
+   "data": "2026-12-20",
+   "registrado_em": "2027-01-01",
+   "nota": "Concurso à parte do policial; criar PF-ADM quando houver pedido formal. Matéria de 15/09/2026 do mesmo veículo cita o documento de subsídio à Mensagem Presidencial de 2027"
+  },
+  {
+   "campo": "nota",
    "valor": "PF pediu a nomeação de mais 447 excedentes do concurso de 2025, com ingresso previsto para junho/2027",
    "fonte_tipo": "imprensa",
    "veiculo": "Folha Dirigida/Qconcursos",

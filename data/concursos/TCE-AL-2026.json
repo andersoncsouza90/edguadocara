@@ -27,6 +27,16 @@
    "nota": "Data da matéria; votação final e sanção não confirmadas"
   },
   {
+   "campo": "nota",
+   "valor": "PL nº 2.161/2026 cria 198 cargos efetivos no TCE-AL (120 Auditor de Controle Externo, 42 Analista de Contas, 32 Técnico de Contas, 3 Auditor de Controle Interno e 1 Contabilista); depende de aprovação e sanção",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Guruja",
+   "url": "https://guruja.com.br/concurso-tce-al-2027-projeto-cria-198-vagas-120-para-auditor-de-controle-externo-guruja/",
+   "data": "2026-10-29",
+   "registrado_em": "2027-01-01",
+   "nota": "PL protocolado em 22/10/2026; no projeto, Auditor de Controle Externo vai de R$ 11.185,51 a R$ 18.903,72. Não são vagas de edital"
+  },
+  {
    "campo": "status",
    "valor": "previsto",
    "fonte_tipo": "imprensa",

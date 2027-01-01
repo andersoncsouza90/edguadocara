@@ -301,6 +301,36 @@
    "nota": "Edital nº 1 – PCTO no site da banca; lido só no trecho do buscador"
   },
   {
+   "campo": "edital_url",
+   "valor": "https://cdn.cebraspe.org.br/concursos/PC_TO_26_DELEGADO/arquivos/20F85C2861FDA6790000B75AB78FB5EB2F52852F2C4A79DD9485CB5CF670254D.pdf",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://cdn.cebraspe.org.br/concursos/PC_TO_26_DELEGADO/arquivos/20F85C2861FDA6790000B75AB78FB5EB2F52852F2C4A79DD9485CB5CF670254D.pdf",
+   "data": "2026-12-17",
+   "registrado_em": "2027-01-01",
+   "nota": "Edital nº 1 (Delegado) no site da banca; há editais separados para Perito e Oficial Investigador. Lido só no trecho do buscador."
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-02-01",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/pc_to_26_delegado",
+   "data": "2026-12-17",
+   "registrado_em": "2027-01-01",
+   "nota": "Delegado: até 18h. Lido só no trecho do buscador."
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2027-01-11",
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/pc_to_26_delegado",
+   "data": "2026-12-17",
+   "registrado_em": "2027-01-01",
+   "nota": "Delegado. Lido só no trecho do buscador."
+  },
+  {
    "campo": "previsao",
    "valor": "Edital previsto para até 18/12/2026 (governador: até o fim da semana)",
    "fonte_tipo": "imprensa",
@@ -311,6 +341,16 @@
    "nota": "Governador Wanderlei Barbosa (entrevista de 17/12): edital na reta final; prazo anterior de 04/12 não se cumpriu"
   },
   {
+   "campo": "salario_max",
+   "valor": 21901.7,
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/pc_to_26_delegado",
+   "data": "2026-12-17",
+   "registrado_em": "2027-01-01",
+   "nota": "Delegado. Lido só no trecho do buscador."
+  },
+  {
    "campo": "status",
    "valor": "edital_publicado",
    "fonte_tipo": "oficial",
@@ -319,6 +359,34 @@
    "data": "2026-12-17",
    "registrado_em": "2026-12-24",
    "nota": "Edital nº 1 – PCTO, de 17/12/2026 (Delegado); lido só no trecho do buscador"
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Delegado de Polícia Civil",
+    "vagas": 69,
+    "cr": false
+   },
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://cdn.cebraspe.org.br/concursos/PC_TO_26_DELEGADO/arquivos/20F85C2861FDA6790000B75AB78FB5EB2F52852F2C4A79DD9485CB5CF670254D.pdf",
+   "data": "2026-12-17",
+   "registrado_em": "2027-01-01",
+   "nota": "Edital nº 1: 69 vagas no total. Lido só no trecho do buscador."
+  },
+  {
+   "campo": "vagas_cargo",
+   "valor": {
+    "cargo": "Oficial Investigador de Polícia Civil",
+    "vagas": 323,
+    "cr": false
+   },
+   "fonte_tipo": "oficial",
+   "veiculo": "Cebraspe (site da banca)",
+   "url": "https://www.cebraspe.org.br/concursos/pc_to_26_oficial",
+   "data": "2026-12-17",
+   "registrado_em": "2027-01-01",
+   "nota": "Página do concurso: 323 vagas, até R$ 7.917,97. Lido só no trecho do buscador."
   },
   {
    "campo": "banca",

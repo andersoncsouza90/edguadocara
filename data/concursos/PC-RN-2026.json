@@ -40,6 +40,16 @@
    "data": "2026-12-22",
    "registrado_em": "2026-12-23",
    "nota": "Previsto até 2027 após decisão judicial, caso o cadastro atual se esgote; preparativos em estágio inicial. Fonte única"
+  },
+  {
+   "campo": "status",
+   "valor": "previsto",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://portal.estrategia.com/concursos/concurso-pc-rn-2027-novo-edital-previsto/",
+   "data": "2027-01-01",
+   "registrado_em": "2027-01-01",
+   "nota": "Data da verificação. Novo concurso previsto na LOA 2026 e no PPA 2024-2027, sem obrigação de publicar edital. Lido só no trecho do buscador"
   }
  ]
 }

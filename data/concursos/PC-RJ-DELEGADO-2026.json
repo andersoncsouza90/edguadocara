@@ -14,6 +14,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "nota",
+   "valor": "Termo de referência: Cesgranrio faz a revisão técnica e a execução; bancas examinadoras próprias elaboram as provas objetiva, discursiva e oral",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-pc-rj-como-treinar-questoes",
+   "data": "2026-04-27",
+   "registrado_em": "2027-01-01",
+   "nota": "Data da última atualização da matéria"
+  },
+  {
    "campo": "banca",
    "valor": "Cesgranrio",
    "fonte_tipo": "imprensa",
