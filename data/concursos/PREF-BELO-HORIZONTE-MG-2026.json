@@ -44,6 +44,16 @@
    "data": "2026-10-27",
    "registrado_em": "2026-12-25",
    "nota": "Linha do tempo do Gran: '27 de outubro de 2026: banca em definição' (lido só pelo trecho do buscador). Comissão estaria finalizando o termo de referência; nenhum ato oficial citado. Fica como sinal até sair no DOM-BH."
+  },
+  {
+   "campo": "nota",
+   "valor": "A contratação do Cebraspe pela Prefeitura de BH é para outro concurso (analista de planejamento e gestão, engenheiro e arquiteto); não inclui Analista Fazendário, que segue sem banca",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concurso-bh-banca-contratada-2026",
+   "data": "2027-01-01",
+   "registrado_em": "2027-01-01",
+   "nota": "Data da verificação"
   }
  ]
 }

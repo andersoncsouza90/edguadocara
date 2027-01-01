@@ -297,6 +297,16 @@
    "data": "2026-12-18",
    "registrado_em": "2026-12-28",
    "nota": "Data da atualização da página; expectativa do veículo, sem data oficial"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital listado entre os previstos para janeiro de 2027 pela Folha Dirigida; sem data oficial",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-previstos-janeiro-2027",
+   "data": "2026-12-30",
+   "registrado_em": "2027-01-01",
+   "nota": "Panorama 'Concursos previstos em janeiro'; estimativa do veículo, sem ato do órgão"
   }
  ]
 }

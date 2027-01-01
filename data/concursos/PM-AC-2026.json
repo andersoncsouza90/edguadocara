@@ -172,6 +172,16 @@
    "data": "2026-12-23",
    "registrado_em": "2026-12-28",
    "nota": "Declaração da comandante-geral à TV Gazeta: faltam só trâmites burocráticos. Lido só pelo trecho do buscador; edital não localizado como publicado"
+  },
+  {
+   "campo": "previsao",
+   "valor": "Edital listado entre os previstos para janeiro de 2027 pela Folha Dirigida; sem data oficial",
+   "fonte_tipo": "imprensa",
+   "veiculo": "Folha Dirigida/Qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-previstos-janeiro-2027",
+   "data": "2026-12-30",
+   "registrado_em": "2027-01-01",
+   "nota": "Panorama 'Concursos previstos em janeiro'; estimativa do veículo, sem ato do órgão"
   }
  ]
 }
