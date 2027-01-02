@@ -68,6 +68,46 @@
    "data": "2026-12-09",
    "registrado_em": "2026-12-09",
    "nota": ""
+  },
+  {
+   "campo": "nota",
+   "valor": "Retificação (editais nº 418/2026 e 419/2026): Auditor de Controle Interno passa a admitir também graduação em Gestão Pública, mantida a exigência de CNH B",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-vera-cruz-rs-retificam-concurso-com-30-vagas-e-salarios-de-ate-8487",
+   "data": "2027-01-01",
+   "registrado_em": "2027-01-02",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_fim",
+   "valor": "2027-01-07",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-vera-cruz-rs-retificam-concurso-com-30-vagas-e-salarios-de-ate-8487",
+   "data": "2027-01-02",
+   "registrado_em": "2027-01-02",
+   "nota": ""
+  },
+  {
+   "campo": "inscricoes_inicio",
+   "valor": "2026-12-09",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-vera-cruz-rs-retificam-concurso-com-30-vagas-e-salarios-de-ate-8487",
+   "data": "2027-01-02",
+   "registrado_em": "2027-01-02",
+   "nota": ""
+  },
+  {
+   "campo": "status",
+   "valor": "edital_publicado",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-vera-cruz-rs-retificam-concurso-com-30-vagas-e-salarios-de-ate-8487",
+   "data": "2027-01-02",
+   "registrado_em": "2027-01-02",
+   "nota": ""
   }
  ]
 }

@@ -6,7 +6,8 @@
  "esfera": "municipal",
  "uf": "CE",
  "cargos": [
-  "Controlador Interno"
+  "Controlador Interno",
+  "Controlador interno"
  ],
  "aliases": [],
  "banca_anterior": {
@@ -14,7 +15,9 @@
   "ano": 2025,
   "url": null
  },
- "pci_ids": [],
+ "pci_ids": [
+  298820
+ ],
  "encerrado": false,
  "fatos": [
   {

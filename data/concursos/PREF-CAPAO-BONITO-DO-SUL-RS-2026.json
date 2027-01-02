@@ -78,6 +78,16 @@
    "data": "2026-12-24",
    "registrado_em": "2026-12-24",
    "nota": "sem número na lista da notícia: cadastro de reserva"
+  },
+  {
+   "campo": "nota",
+   "valor": "Edital com 27 cargos (28 vagas até R$ 8.177,09 no total); cargos da área: Auditor fiscal",
+   "fonte_tipo": "agregador",
+   "veiculo": "PCI Concursos",
+   "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capao-bonito-do-sul-rs-abre-concurso-e-processo-seletivo-com-28-vagas-totais",
+   "data": "2027-01-02",
+   "registrado_em": "2027-01-02",
+   "nota": ""
   }
  ]
 }

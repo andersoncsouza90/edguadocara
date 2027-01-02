@@ -61,6 +61,16 @@
    "nota": "Previsão de publicação em janeiro de 2027."
   },
   {
+   "campo": "salario_max",
+   "valor": 6856.06,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Sociedade Militar",
+   "url": "https://www.sociedademilitar.com.br/2026/11/policia-militar-do-parana-escolhe-fgv-para-concurso-com-mil-vagas-e-subsidio-de-r-6-856-apos-formacao-edital-e-previsto-para-janeiro-nbd.html",
+   "data": "2026-11-27",
+   "registrado_em": "2027-01-02",
+   "nota": "Subsídio após a formação, sem o auxílio-alimentação; lido pelo título e trecho do buscador. Paraná Jornal cita R$ 7,7 mil, valor que soma o auxílio"
+  },
+  {
    "campo": "status",
    "valor": "banca_definida",
    "fonte_tipo": "imprensa",

@@ -182,6 +182,16 @@
    "data": "2026-12-30",
    "registrado_em": "2027-01-01",
    "nota": "Panorama 'Concursos previstos em janeiro'; estimativa do veículo, sem ato do órgão"
+  },
+  {
+   "campo": "vagas",
+   "valor": 232,
+   "fonte_tipo": "imprensa",
+   "veiculo": "Estratégia Concursos",
+   "url": "https://concursos.estrategia.com/portal/concurso-pm-ac-2027-vagas-sao-alteradas/",
+   "data": "2027-01-02",
+   "registrado_em": "2027-01-02",
+   "nota": "Data da verificação; lido pelo título e trecho do buscador. Outros sites ainda citam 260 ou 262"
   }
  ]
 }

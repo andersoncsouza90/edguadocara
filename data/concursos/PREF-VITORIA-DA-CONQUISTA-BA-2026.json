@@ -16,6 +16,16 @@
  "encerrado": false,
  "fatos": [
   {
+   "campo": "status",
+   "valor": "autorizado",
+   "fonte_tipo": "oficial",
+   "veiculo": "Prefeitura de Vitória da Conquista",
+   "url": "https://www.pmvc.ba.gov.br/prefeitura-de-vitoria-da-conquista-autoriza-realizacao-de-concurso-publico-na-secretaria-municipal-de-financas/?format=pdf",
+   "data": "2026-04-29",
+   "registrado_em": "2027-01-02",
+   "nota": "Termo de Autorização do concurso da Secretaria de Finanças (24 vagas + CR), DOM de 29/04/2026; lido pelo trecho do buscador"
+  },
+  {
    "campo": "nota",
    "valor": "24 vagas + CR no total para Atendente, Técnico e Auditor Fiscal; divisão por cargo não confirmada em fonte oficial",
    "fonte_tipo": "imprensa",
