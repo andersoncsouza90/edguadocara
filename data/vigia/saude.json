@@ -1,12 +1,12 @@
 {
  "dou": {
-  "erro": "",
-  "lidos": 3024,
+  "erro": "a página respondeu, mas nenhum item foi lido (layout mudou?)",
+  "falhou_em": "2027-01-02T07:54Z",
+  "lidos": 0,
   "nome": "Diário Oficial da União (seções 1 e 3)",
-  "ok": true,
+  "ok": false,
   "relevantes": 0,
-  "ultima_ok": "2027-01-01T23:53Z",
-  "via": "INLABS"
+  "ultima_ok": "2027-01-01T23:53Z"
  },
  "fcc": {
   "erro": "",
@@ -14,7 +14,7 @@
   "nome": "Fundação Carlos Chagas (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2027-01-01T23:53Z"
+  "ultima_ok": "2027-01-02T07:54Z"
  },
  "fgv": {
   "erro": "",
@@ -22,7 +22,7 @@
   "nome": "FGV Conhecimento (banca)",
   "ok": true,
   "relevantes": 1,
-  "ultima_ok": "2027-01-01T23:53Z"
+  "ultima_ok": "2027-01-02T07:54Z"
  },
  "ibgp": {
   "erro": "",
@@ -30,6 +30,6 @@
   "nome": "IBGP (banca)",
   "ok": true,
   "relevantes": 0,
-  "ultima_ok": "2027-01-01T23:53Z"
+  "ultima_ok": "2027-01-02T07:54Z"
  }
 }
